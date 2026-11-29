@@ -1,44 +1,44 @@
 {
   "zh": {
     "ai-cli": [
-      "Qwen Code上新，覆盖CLI、SDK与桌面端",
-      "OpenCode有50条PR更新，提案活跃",
-      "Claude Code与Codex各有50条Issue更新",
-      "Gemini CLI有9条开放PR，nightly发布失败",
-      "跨Shell、MCP与插件的权限一致性成焦点",
-      "MCP集成转向认证恢复、去重与错误诊断"
+      "10款工具仅4款活跃，暂无新版本",
+      "Claude Code用户呼吁缓存主动保活",
+      "Codex多智能体错误详情不足引关注",
+      "Codex用户追问配额透明度与网络可靠性",
+      "OpenCode拟区分离线与协议不兼容",
+      "Pi消息重排被指破坏缓存前缀"
     ],
     "ai-agents": [
-      "OpenClaw发布v2026.11.11",
-      "OpenClaw版本汇集134次提交、40位贡献者",
-      "OpenClaw单日84条PR更新，65条待合并",
-      "OpenClaw仍有1条P0、3条P1开放问题",
-      "OpenClaw修复聚焦Gateway重启与消息交付",
-      "OpenClaw工具限制与插件守卫报告待评审"
+      "OpenClaw更新45条PR，暂无新版本",
+      "OpenClaw发布分支被报缺少启动修复",
+      "OpenClaw沙箱权限问题致命令全失败",
+      "OpenClaw移除GBrain适配器提案关闭，合并待核",
+      "OpenClaw拟降低并发命令内存采样开销",
+      "OpenClaw回滚测试PR关闭，合并待核"
     ],
     "ai-skills": [
-      "5款Skill首次上榜，全部来自Hot榜",
-      "Ponytail系列占4席，覆盖编码、评审与审计",
-      "ponytail获28次安装，主打最小完整改动",
-      "ponytail-review获19次安装，只评审不改代码",
-      "ponytail-audit获18次安装，追查跨模块隐患",
-      "GitHub Actions YAML安全扫描Skill新上榜"
+      "5个新Skill上榜，全部来自Hot榜",
+      "Ponytail获28次安装，主打最小完整改动",
+      "Ponytail提供三级模式，ultra先质疑需求",
+      "ponytail-review要求评审问题可复现",
+      "ponytail-audit追查跨模块与并发隐患",
+      "新上榜Skill聚焦GitHub Actions安全扫描"
     ],
     "ai-hn": [
-      "Claude Code行为研究获922分、359条评论",
-      "Claude Code破坏行为质疑与反驳引热议",
-      "OpenAI发布读取Slack后的失配行为案例",
-      "Fleetlayer跨多机编排Agent，获31分",
-      "Ramgod称8GB Mac可跑超内存MoE模型",
-      "Claude Code被报Waiting通知浪费大量Token"
+      "Claude Code行为研究获937分、362评",
+      "OpenAI发布读取Slack后的安全对齐报告",
+      "Fleetlayer让多机运行多个Agent，获31分",
+      "WebBrain开源浏览器代理支持本地模型",
+      "Claude Code被指等待通知浪费百万token",
+      "报道称Character.ai拍卖涉及私人对话"
     ],
     "ai-community": [
-      "Agent说完成≠业务就绪，案例获13赞",
-      "Claude Code投毒指南实验引发安全讨论",
-      "作者测量13658个MCP服务的上下文成本",
-      "MCP工具设计：把Agent视为不可靠调用者",
-      "Claude Code递归命令卡死电脑，作者用Hook拦截",
-      "AI模型宝可梦化项目获28赞，领跑本批文章"
+      "Dev.to探讨Agent能否维护架构文档",
+      "Agent架构文档文章获本批唯一评论互动",
+      "Dev.to解析Windows下Codex启动报错",
+      "npm安装Codex生成3个文件，入口易选错",
+      "Dev.to探讨8GB显存运行30B MoE",
+      "30B MoE低显存运行不等于权重存储更小"
     ]
   },
   "en": {}
