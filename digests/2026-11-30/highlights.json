@@ -63,7 +63,24 @@
       "Dev.to探讨企业现代化Agent架构",
       "Dev.to用运行循环辨析AI Agent",
       "Dev.to三篇聚焦Agent，互动仍有限"
+    ],
+    "ai-weekly": [
+      "Copilot CLI发布v1.0.116-4，修复权限规则",
+      "Codex两款Alpha亮相，具体变更尚未披露",
+      "OpenClaw累计342条PR更新，尚无新版本",
+      "OpenCode推进MCP故障隔离与异步工具结果",
+      "Qwen Code出现allow覆盖阻断规则问题",
+      "Claude Code任务表述研究获HN 937分"
     ]
   },
-  "en": {}
+  "en": {
+    "ai-weekly": [
+      "Copilot CLI v1.0.116-4 upgrades permissions and trust",
+      "Copilot CLI adds extension manifest schemas",
+      "Claude Code users flag background work after interrupts",
+      "OpenClaw reports target /stop cleanup and timeouts",
+      "OpenClaw logs 342 PR updates, with no new release",
+      "AI-assisted math and science draw community interest"
+    ]
+  }
 }
