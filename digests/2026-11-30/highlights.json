@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenCode发布v2.4.3",
+      "Qwen Code同步推进CLI、桌面与SDK发布",
+      "Codex有9条PR关闭，合并状态待核",
+      "Gemini CLI夜间版发布失败",
+      "Claude Code更新50条Issue，可靠性受关注",
+      "AI CLI加速转向多代理与远程执行平台"
+    ],
+    "ai-agents": [
+      "OpenClaw窗口内发布2个版本、更新84条PR",
+      "OpenClaw v2026.11.12含122次提交",
+      "OpenClaw仍有46条PR待合并",
+      "OpenClaw存在P0级接入与升级问题",
+      "OpenClaw用户报告调度后会话持续报错",
+      "OpenClaw用户报告DeepSeek工具续接400"
+    ],
+    "ai-skills": [
+      "飞书来源5个Skill首次收录，均登Hot榜",
+      "lark-drive列示214次安装，具体能力待核",
+      "lark-sheets列示213次安装，文档待核",
+      "lark-im登Hot榜，列示209次安装",
+      "lark-event登Hot榜，列示209次安装",
+      "lark-slides列示208次安装，功能待核"
+    ],
+    "ai-trending": [
+      "dsh-Go总星数34,664，今日增量未知",
+      "dsh-Go主打手机端DeepSeek Harness",
+      "dsh-Go宣称支持手机遥控电脑",
+      "dsh-Go跨设备操作的权限机制值得核验",
+      "dsh-Go称可本机运行，不等于端侧推理",
+      "GitHub Trending抓取失败，仅1个搜索样本"
+    ],
+    "ai-web": [
+      "Anthropic工具设计文章被新增收录，非新发布",
+      "Anthropic：工具数量不等于Agent任务能力",
+      "Claude Code可参与工具自动优化闭环",
+      "Anthropic建议用命名空间划分工具边界",
+      "Anthropic强调工具响应的上下文与token效率",
+      "OpenAI无新增抓取，不代表当日无发布"
+    ],
+    "ai-hn": [
+      "MIT讨论Anthropic结果，获283分",
+      "Anthropic密码分析突破主张引207条评论",
+      "RSA-2048已破解？现有帖子不足以证明",
+      "TrojanMaxxing植入VLM后门，获200分",
+      "Claude辅助发现矮行星候选体，获178分",
+      "论文称文本生成最高提速7.5倍，条件待核"
+    ],
+    "ai-hf": [
+      "Ming-Image-0.2-Design以290赞领跑样本",
+      "GigaAM-v4获3,352次下载，高于Ming",
+      "Ming-Image定位文生图，带Diffusers标签",
+      "GigaAM-v4主打语音识别，接入Transformers",
+      "HF本期仅2个模型，周榜热度非当日发布",
+      "Safetensors只是格式，不代表模型已量化"
+    ],
+    "ai-community": [
+      "Agent规则与违规日志文章获23赞、19评论",
+      "Quint与Lean用于核验AI代码硬约束",
+      "OpenWeight Forensics聚焦模型供应链审计",
+      "LLM故障切换实践：遇到400不盲目换服务",
+      "谁来验证AI代码质量门禁？引发6条评论",
+      "Chrome WebMCP演示结合类型、测试与Agent"
+    ]
+  },
+  "en": {}
+}
