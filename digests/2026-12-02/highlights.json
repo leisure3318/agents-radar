@@ -1,0 +1,22 @@
+{
+  "zh": {
+    "ai-monthly": [
+      "Claude Code连更4版，扩展多Agent治理",
+      "Codex发布0.171.0，推进沙箱与线程建设",
+      "OpenClaw发布11.6，升级恢复仍存问题",
+      "本地听写hex单日新增1179星",
+      "据公告，Anthropic IPO募资约935亿美元",
+      "Claude Code任务表述研究获HN 937分"
+    ]
+  },
+  "en": {
+    "ai-monthly": [
+      "AI coding tools expand into desktop and remote sessions.",
+      "Agent reliability takes center stage in November.",
+      "Cancellation and recovery become key agent tests.",
+      "Delegated permissions emerge as a governance concern.",
+      "Local speech tools and professional Skills gain focus.",
+      "Tool selection shifts toward auditability and cost."
+    ]
+  }
+}
