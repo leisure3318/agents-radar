@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-01T12:13:55.570Z",
+  "generated": "2026-12-01T18:49:50.377Z",
   "dates": [
+    {
+      "date": "2026-12-02",
+      "reports": [
+        "ai-monthly",
+        "ai-monthly-en"
+      ]
+    },
     {
       "date": "2026-12-01",
       "reports": [
