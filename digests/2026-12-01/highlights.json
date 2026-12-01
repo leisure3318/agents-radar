@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.333支持停止单个Agent",
+      "Codex连发5个0.174.0 Alpha预发布",
+      "Copilot CLI v1.0.118-3精简工具记录",
+      "Gemini CLI聚焦MCP结构化结果保真",
+      "Qwen Code推进Managed Agent",
+      "OpenCode关注ACP事件同步与工具状态"
+    ],
+    "ai-agents": [
+      "OpenClaw更新30条Issue、66条PR",
+      "OpenClaw发布v2026.12.1-beta.3",
+      "OpenClaw安全模式下保持Webhook可用",
+      "OpenClaw新版涉及Claude分叉会话隔离",
+      "OpenClaw待合并PR达53条，落地待验证",
+      "OpenClaw集中处理WhatsApp断连反馈"
+    ],
+    "ai-skills": [
+      "5个Skill首次进入日报，均来自Hot榜",
+      "perfect-docs获36次安装，主打文档审计",
+      "perfect-docs要求五类CI文档检查",
+      "ego-browser获11次安装，可利用登录会话",
+      "ego-browser任务前须读取版本匹配指南",
+      "ego-browser清理状态或影响整个配置档案"
+    ],
+    "ai-web": [
+      "Anthropic披露研究模型发现EDK II远程执行漏洞",
+      "Claude生成固件补丁，调整后获维护者合入",
+      "固件研究模型尚未发布，勿等同公开Claude",
+      "Anthropic研究多Agent协调与目标冲突",
+      "Anthropic受访企业更看重扩产，多数减少招聘",
+      "OpenAI新增人类控制权页面，仅有元数据"
+    ],
+    "ai-hn": [
+      "Anthropic格密码三帖获1475分、1211评论",
+      "格密码初评获656分，勿将理论进展当实用破解",
+      "Anthropic论文标题泄露帖引来756条评论",
+      "格密码量子算法论文获270分，实用性待核",
+      "GPT-6 Astra安全任务失配报告引关注",
+      "同态加密Llama 3.1 8B宣称每秒1.7 Token"
+    ],
+    "ai-arxiv": [
+      "Muon论文尝试从复杂度理论解释胜过SGD",
+      "Sampler Replay从采样端缓解RLVR不一致",
+      "新论文称LLM可通过无关输出泄漏秘密",
+      "AI水印研究质疑假阳性率控制有效性",
+      "EnvOpt将可执行环境纳入Agent后训练",
+      "MExAS评估Agent能否找全所有相关答案"
+    ],
+    "ai-hf": [
+      "Xing4.1 NVFP4获511赞、1592次下载",
+      "百度Unlimited-SVG获355赞，聚焦矢量表达",
+      "IBM Docling v2 2B瞄准文档理解与转换",
+      "Mistral 1B多模态嵌入瞄准视频文本检索",
+      "Looped-Qwen3.8-27B循环架构实验获104赞",
+      "Inkling两个适配版本进入热门模型观察名单"
+    ],
+    "ai-community": [
+      "Dev.to热文The Third Cup获97赞47评论",
+      "LiteLLM Rust与Bifrost生产网关对比引关注",
+      "Dev.to讨论多账号薅AI额度与隐私权衡",
+      "Agent自主性竞赛之外，开发者开始造刹车",
+      "Google Cloud探讨Agent推理与执行分离",
+      "PR审查案例追问：测试通过就代表可靠吗"
+    ]
+  },
+  "en": {}
+}
