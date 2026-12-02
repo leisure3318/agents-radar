@@ -1,10 +1,10 @@
 # Official AI Content Report 2026-12-03
 
-> Today's update | New content: 44 articles | Generated: 2026-12-02 17:16 UTC
+> Today's update | New content: 1 articles | Generated: 2026-12-02 18:28 UTC
 
 Sources:
-- Anthropic: [anthropic.com](https://www.anthropic.com) — 41 new articles (sitemap total: 506)
-- OpenAI: [openai.com](https://openai.com) — 3 new articles (sitemap total: 1155)
+- Anthropic: [anthropic.com](https://www.anthropic.com) — 1 new articles (sitemap total: 507)
+- OpenAI: [openai.com](https://openai.com) — 0 new articles (sitemap total: 1155)
 
 ---
 

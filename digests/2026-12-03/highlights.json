@@ -1,76 +1,76 @@
 {
   "zh": {
     "ai-cli": [
-      "Claude Code发布v2.1.334",
-      "Codex发布0.173.0及9个Alpha版本",
-      "Gemini CLI v0.72.0聚焦沙箱与凭据",
-      "Copilot CLI更新会话恢复与企业权限",
-      "Qwen Code探索多副本与持久REPL",
-      "OpenCode聚焦V2会话可靠性"
+      "OpenCode贡献7条PR，占本期87.5%",
+      "Claude Code反馈聚焦会话恢复与安全检测",
+      "Codex关注沙箱权限与工作区可靠性",
+      "Gemini CLI提出MCP认证失效回退修复",
+      "Qwen Code预览版发布流程失败",
+      "本期29条更新，未见可确认新版本"
     ],
     "ai-agents": [
-      "OpenClaw发布v2026.12.1正式版",
-      "OpenClaw窗口内79条PR更新",
-      "beta.4重启保留已接受消息队列",
-      "beta.4重试提示警示任务可能已执行",
-      "OpenClaw仍有P0暂停与P1进程风暴",
-      "2026.9.x跨版迁移报告数据库风险"
+      "OpenClaw更新42条PR，36条仍待合并",
+      "OpenClaw关闭CLI任务等待超时问题",
+      "OpenClaw默认模型与切换问题已关闭",
+      "OpenClaw关闭Windows会话发现问题",
+      "OpenClaw修复聚焦会话生命周期与技能加载",
+      "OpenClaw暂无新版本，发布链路值得关注"
     ],
     "ai-skills": [
       "5个新收录Skill全部来自Hot榜",
-      "fix-layout-shift获36次安装",
-      "布局排查覆盖390与1440像素宽度",
-      "布局Skill交付CLS对比与并排视频",
+      "fix-layout-shift覆盖交互后页面偏移",
+      "fix-layout-shift输出CLS对比与视频",
+      "布局偏移Skill要求慢网双端实测",
       "华为云Skill自动切换OpenViking向量模型",
-      "向量维度变更触发索引重建流程"
+      "向量维度变更触发索引删除，失败回滚配置"
     ],
     "ai-trending": [
-      "LibreChat累计获47,766颗星",
+      "LibreChat累计47,766星，成唯一样本",
       "LibreChat统一接入商业与本地模型",
-      "LibreChat集成Agents与子智能体",
-      "LibreChat兼容MCP与Skills",
+      "LibreChat集成Agent、MCP与Skills",
       "LibreChat支持代码执行与定时聊天",
-      "Trending抓取失败，仅收录LibreChat"
+      "LibreChat主打自托管与多用户访问",
+      "GitHub趋势榜抓取失败，无法判断日增热度"
     ],
     "ai-web": [
-      "Anthropic新研究瞄准代码逻辑漏洞",
-      "21个历史漏洞构成逻辑审查基准",
-      "Anthropic测试中简单代理审查表现最佳",
-      "Cyber Mission布局软件防御服务",
-      "Anthropic收录41篇，多数非当日首发",
-      "OpenAI收录3页，正文缺失待核实"
+      "Anthropic研究调查约2,000名Claude用户",
+      "约600名Claude用户接受半年后随访",
+      "Anthropic研究关注使用动机，而非只看时长",
+      "Claude福祉研究区分自主与强迫性使用",
+      "Anthropic观察性研究不支持因果结论",
+      "OpenAI本次官网追踪未发现新增内容"
     ],
     "ai-hn": [
-      "AI中期准备获50分、44条评论",
-      "OpenAI模型据报5小时完成高难网络测试",
-      "Gemini 4 Live及实时翻译亮相HN",
-      "Tau-Voice基准被质疑脱离现实",
+      "Gemini 4 Live相关发布获38分领跑",
+      "微软AI CEO批评Anthropic引15条评论",
+      "报道称OpenAI模型五小时完成高难度网安测试",
+      "SubQSavant宣称支持400万token上下文",
       "Interlock推出开放Shell命令安全分类器",
-      "Kuriko主打自有云SSO与细粒度权限"
+      "IBM解读Anthropic后量子密码安全研究"
     ],
     "ai-arxiv": [
-      "序列级分数中心化瞄准LLM强化学习漂移",
-      "Taught Alike研究模型共同犯错",
-      "PAC理论探讨后训练能力如何形成",
-      "Freehand重新审视Agent人工约束",
-      "InSite-Bench用802任务评估证据获取",
-      "Lumine 2挑战完整AAA游戏长程任务"
+      "InSite-Bench用802项任务评估证据获取",
+      "Freehand重新审视Agent框架的人工约束",
+      "Lumine 2探索从像素操控完整AAA游戏",
+      "新研究用序列级分数中心化稳定离策略强化学习",
+      "Taught Alike揭示模型与评分器的共同错误",
+      "PAC理论分析后训练能力提升与内化边界"
     ],
     "ai-hf": [
-      "Amazon Ergo以1,337赞领跑样本",
+      "Amazon Ergo以1,337赞领跑三模型榜单",
       "Ergo下载3,035次，主打对话生成",
-      "谷歌cellgemma-e4b获255赞",
-      "cellgemma-e4b聚焦生物学领域",
-      "caveling-2-mini支持图文输入",
+      "谷歌cellgemma-e4b获255赞，聚焦生物学",
+      "cellgemma-e4b下载量达1,544次",
+      "caveling-2-mini支持图文输入、文本输出",
       "caveling-2-mini获126赞、867次下载"
     ],
     "ai-community": [
-      "Agent Engineering职业讨论获16赞",
-      "AI生成SQL：从能运行走向可审计",
-      "TorchTPU指南提供CUDA迁移参考",
-      "AWS诊断Agent神准背后竟有答案泄漏",
-      "作者称Claude Code重构致性能慢300倍",
-      "SDK重试引发Agent重复执行关注"
+      "Kiro工作流成本实录获9赞、2条评论",
+      "Batch API重试方案配套58项合成测试",
+      "Batch重试工具按custom_id核对请求结果",
+      "Gemma 4实测8GB显卡上的Agent选型",
+      "Ollama与MLX之争：端侧交付如何选运行时",
+      "Claude到Codex交接：别把规划猜测当事实"
     ]
   },
   "en": {}
