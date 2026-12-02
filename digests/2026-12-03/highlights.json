@@ -1,0 +1,77 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code发布v2.1.334",
+      "Codex发布0.173.0及9个Alpha版本",
+      "Gemini CLI v0.72.0聚焦沙箱与凭据",
+      "Copilot CLI更新会话恢复与企业权限",
+      "Qwen Code探索多副本与持久REPL",
+      "OpenCode聚焦V2会话可靠性"
+    ],
+    "ai-agents": [
+      "OpenClaw发布v2026.12.1正式版",
+      "OpenClaw窗口内79条PR更新",
+      "beta.4重启保留已接受消息队列",
+      "beta.4重试提示警示任务可能已执行",
+      "OpenClaw仍有P0暂停与P1进程风暴",
+      "2026.9.x跨版迁移报告数据库风险"
+    ],
+    "ai-skills": [
+      "5个新收录Skill全部来自Hot榜",
+      "fix-layout-shift获36次安装",
+      "布局排查覆盖390与1440像素宽度",
+      "布局Skill交付CLS对比与并排视频",
+      "华为云Skill自动切换OpenViking向量模型",
+      "向量维度变更触发索引重建流程"
+    ],
+    "ai-trending": [
+      "LibreChat累计获47,766颗星",
+      "LibreChat统一接入商业与本地模型",
+      "LibreChat集成Agents与子智能体",
+      "LibreChat兼容MCP与Skills",
+      "LibreChat支持代码执行与定时聊天",
+      "Trending抓取失败，仅收录LibreChat"
+    ],
+    "ai-web": [
+      "Anthropic新研究瞄准代码逻辑漏洞",
+      "21个历史漏洞构成逻辑审查基准",
+      "Anthropic测试中简单代理审查表现最佳",
+      "Cyber Mission布局软件防御服务",
+      "Anthropic收录41篇，多数非当日首发",
+      "OpenAI收录3页，正文缺失待核实"
+    ],
+    "ai-hn": [
+      "AI中期准备获50分、44条评论",
+      "OpenAI模型据报5小时完成高难网络测试",
+      "Gemini 4 Live及实时翻译亮相HN",
+      "Tau-Voice基准被质疑脱离现实",
+      "Interlock推出开放Shell命令安全分类器",
+      "Kuriko主打自有云SSO与细粒度权限"
+    ],
+    "ai-arxiv": [
+      "序列级分数中心化瞄准LLM强化学习漂移",
+      "Taught Alike研究模型共同犯错",
+      "PAC理论探讨后训练能力如何形成",
+      "Freehand重新审视Agent人工约束",
+      "InSite-Bench用802任务评估证据获取",
+      "Lumine 2挑战完整AAA游戏长程任务"
+    ],
+    "ai-hf": [
+      "Amazon Ergo以1,337赞领跑样本",
+      "Ergo下载3,035次，主打对话生成",
+      "谷歌cellgemma-e4b获255赞",
+      "cellgemma-e4b聚焦生物学领域",
+      "caveling-2-mini支持图文输入",
+      "caveling-2-mini获126赞、867次下载"
+    ],
+    "ai-community": [
+      "Agent Engineering职业讨论获16赞",
+      "AI生成SQL：从能运行走向可审计",
+      "TorchTPU指南提供CUDA迁移参考",
+      "AWS诊断Agent神准背后竟有答案泄漏",
+      "作者称Claude Code重构致性能慢300倍",
+      "SDK重试引发Agent重复执行关注"
+    ]
+  },
+  "en": {}
+}
