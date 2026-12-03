@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T21:32:16.869Z",
+  "generated": "2026-12-03T22:23:19.817Z",
   "dates": [
     {
       "date": "2026-12-04",
@@ -13,6 +13,8 @@
         "ai-skills",
         "ai-hn",
         "ai-hn-en",
+        "ai-arxiv",
+        "ai-arxiv-en",
         "ai-hf",
         "ai-hf-en",
         "ai-community",
