@@ -1,0 +1,61 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code连发v2.1.335、v2.1.336",
+      "Codex更新10个Alpha，远程会话问题突出",
+      "Gemini CLI夜版v0.73.0聚焦搜索修复",
+      "OpenCode v2.4.4加入插件HTTP Hook",
+      "Pi v1.8.0引入新版无状态MCP",
+      "Qwen Code聚焦Managed Agent并发恢复"
+    ],
+    "ai-agents": [
+      "OpenClaw发布v2026.12.2，强化升级可靠性",
+      "OpenClaw升级不再完整复制用户状态",
+      "OpenClaw插件提示不再阻塞升级收尾",
+      "OpenClaw完善服务账户文件所有权指引",
+      "OpenClaw现P1插件依赖缺失报告",
+      "OpenClaw更新83条PR，多数修复仍待合并"
+    ],
+    "ai-skills": [
+      "Remotion可视化编辑Skill获8,912次安装",
+      "Remotion路径关键帧可编辑，但写法受限",
+      "tdd登上Hot榜，主打低成本回归测试",
+      "tdd要求先验证失败，再最小化修复",
+      "Gmail命令行Skill强调发送前用户确认",
+      "5个首次收录Skill涵盖代码教学与邮件操作"
+    ],
+    "ai-web": [
+      "Anthropic用诱饵数据检测Agent越界",
+      "Anthropic结合推理钩子尝试阻止沙箱逃逸",
+      "Anthropic：低关注选举更易出现AI决策求助",
+      "Anthropic福祉研究强调动机与使用方式",
+      "Anthropic、OpenAI等八家公司支持后量子迁移",
+      "OpenAI新增3个URL，正文缺失尚难解读"
+    ],
+    "ai-hn": [
+      "后量子迁移4帖合计529分、435条评论",
+      "AI攻破椭圆曲线密码？相关声明尚待验证",
+      "Flux 3.1 Image获43分，图像模型受关注",
+      "PS3跑LLM宣称150.7 tok/s，基线待核",
+      "Kioxia与英伟达测试1.1PB SSD显存扩展",
+      "自动替Claude Code点同意工具引发11条评论"
+    ],
+    "ai-hf": [
+      "MiniCPM5-15B-A2.5B获265赞，主打MoE",
+      "Lumine2获283赞，瞄准游戏与键鼠交互",
+      "flint-v1.1对话模型获133赞、693次下载",
+      "Looped-Qwen获249赞，下载仍为零",
+      "Ergo-Uncensored以1,637次下载领跑样本",
+      "HF样本关注MoE与循环架构，高赞未必高采用"
+    ],
+    "ai-community": [
+      "Intel集显跑Gemma 4：四种推理后端对比",
+      "AMD集显跑Gemma 4，探索推测解码",
+      "MCP只是电话簿？热门文章追问Agent授权",
+      "WebMCP工具描述能否改善选择？受控评估说话",
+      "Agnes为何不自动修代码？聚焦开发者控制权",
+      "Agent记忆故事教程获26赞、7条评论"
+    ]
+  },
+  "en": {}
+}
