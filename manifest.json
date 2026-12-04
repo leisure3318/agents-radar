@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T22:23:19.817Z",
+  "generated": "2026-12-04T11:47:57.519Z",
   "dates": [
     {
       "date": "2026-12-04",
@@ -10,6 +10,8 @@
         "ai-agents-en",
         "ai-web",
         "ai-web-en",
+        "ai-trending",
+        "ai-trending-en",
         "ai-skills",
         "ai-hn",
         "ai-hn-en",
