@@ -1,6 +1,6 @@
 # OpenClaw Ecosystem Digest 2026-12-04
 
-> Issues: 10 | PRs: 41 | Projects covered: 13 | Generated: 2026-12-03 22:17 UTC
+> Issues: 63 | PRs: 76 | Projects covered: 13 | Generated: 2026-12-04 11:39 UTC
 
 - [OpenClaw](https://github.com/openclaw/openclaw)
 - [NanoBot](https://github.com/HKUDS/nanobot)
@@ -35,7 +35,7 @@ _(English digest skipped to save LLM tokens — see the Chinese report for full 
 <details>
 <summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
 
-No activity in the last 24 hours.
+_(English digest skipped to save LLM tokens — see the Chinese report for full details.)_
 
 </details>
 
@@ -49,14 +49,14 @@ _(English digest skipped to save LLM tokens — see the Chinese report for full 
 <details>
 <summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
 
-No activity in the last 24 hours.
+_(English digest skipped to save LLM tokens — see the Chinese report for full details.)_
 
 </details>
 
 <details>
 <summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
 
-No activity in the last 24 hours.
+_(English digest skipped to save LLM tokens — see the Chinese report for full details.)_
 
 </details>
 
@@ -77,7 +77,7 @@ No activity in the last 24 hours.
 <details>
 <summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
 
-No activity in the last 24 hours.
+_(English digest skipped to save LLM tokens — see the Chinese report for full details.)_
 
 </details>
 
@@ -98,7 +98,7 @@ No activity in the last 24 hours.
 <details>
 <summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
 
-No activity in the last 24 hours.
+_(English digest skipped to save LLM tokens — see the Chinese report for full details.)_
 
 </details>
 

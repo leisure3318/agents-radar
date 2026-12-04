@@ -1,68 +1,76 @@
 {
   "zh": {
     "ai-cli": [
-      "OpenCode更新34条PR，聚焦任务恢复",
-      "Claude Code远程会话断网后难恢复",
-      "Codex反馈模型容量报错与重认证问题",
-      "OpenCode推进Code Mode持久化",
-      "Pi暴露任务中止与消息队列边界问题",
-      "Qwen Code关注CI阻塞与Web Shell诊断"
+      "Codex发布0.174.0及8个预览版",
+      "Copilot CLI连发2个补丁版",
+      "Qwen Code发布正式版、nightly及TS SDK",
+      "Gemini CLI聚焦退役模型替换与压缩正确性",
+      "Claude Code社区关注数据安全与多会话归属",
+      "OpenCode聚焦AI SDK、ACP与权限可靠性"
     ],
     "ai-agents": [
-      "OpenClaw更新41条PR，稳定性修复密集",
-      "OpenClaw安装更新流程出现P1依赖风险",
-      "OpenClaw共享状态策略拒绝重启后仍持续",
-      "OpenClaw会话搜索修复PR已关闭，合并待核",
-      "Signal审批修复瞄准消息ID丢失",
-      "2026.12.2发布线索与采集记录不一致"
+      "OpenClaw一天139条Issue与PR更新",
+      "OpenClaw曝P0级Windows升级失败",
+      "OpenClaw升级隔离修复PR已关闭，未确认合入",
+      "OpenClaw推进Bash审批与执行一致性修复",
+      "OpenClaw推进Slack跨会话路由修复",
+      "OpenClaw多个P1问题涉及消息丢失与内存增长"
     ],
     "ai-skills": [
-      "Remotion交互Skill上榜，安装量8912",
-      "Remotion让生成JSX可在Studio继续编辑",
-      "Remotion路径变形需用interpolatePaths",
+      "Skills榜首次收录5项，覆盖视频、测试与邮件",
+      "remotion-interactivity安装量达8,912",
+      "Remotion Skill让生成视频可继续可视化编辑",
+      "Remotion可编辑属性必须配置schema默认值",
       "tdd登上Hot榜，强调先失败再修复",
-      "tdd拒绝为小修复强搭测试基础设施",
-      "Gmail命令行Skill要求发信前用户确认"
+      "Gmail命令行Skill要求发信前获用户确认"
+    ],
+    "ai-trending": [
+      "openui今日新增222星，领跑本次AI样本",
+      "openui主打Generative UI开放标准",
+      "Infisical今日新增102星，覆盖Agent安全",
+      "Infisical聚焦密钥、证书与访问管理",
+      "6个Trending仓库仅2个明确涉及AI",
+      "AI主题搜索无结果，榜单总星数待核实"
     ],
     "ai-web": [
-      "Anthropic用诱饵数据检测Agent越界",
-      "推理钩子尝试阻止Agent逃离沙箱",
-      "Anthropic研究AI如何参与选举决策",
-      "Anthropic福祉研究关注使用动机与主动性",
-      "Anthropic、OpenAI等八家公司倡议后量子迁移",
-      "OpenAI新增3个URL，正文缺失待核验"
+      "Claude Science整合科研工具与计算资源",
+      "Claude Science强调可审计的科研产物",
+      "Claude Science页面提及PubMed、Jupyter与R",
+      "Claude Science正文日期为6月，并非12月新发",
+      "Anthropic与OpenAI等联署推动后量子密码迁移",
+      "OpenAI官网本次新增收录为零，不代表无动作"
     ],
     "ai-hn": [
-      "后量子迁移四帖合计531分、437评论",
-      "OpenAI后量子声明获457分、424评论",
-      "AI破解椭圆曲线说法引关注，尚待复现",
-      "LLM“语义坍缩”研究登上HN",
-      "警方监控与训练数据诉讼引发风险关注",
-      "老硬件推理与GPU内存扩展成为工程话题"
+      "AI创业帖获632分、303条评论，领跑HN样本",
+      "OpenAI融资困难报道引发203条评论",
+      "生成式AI的“智识债务”引来169条评论",
+      "Claude个人理财产品获176分、170条评论",
+      "微软研究探索仅用Bash与JSON构建Agent",
+      "PS3推理引擎自称150.7 tok/s，条件待核"
     ],
     "ai-arxiv": [
-      "Unwrite探索无需重放即可删除注意力记忆",
-      "奖励优化研究警示未被发现的违规行为",
-      "金融QA研究用19269题审视LLM裁判",
-      "电脑操作Agent研究聚焦动作与屏幕脱节",
-      "多智能体交接预注册测试追问约束能否保留",
-      "生成式课程学习重审LLM预训练效果不稳"
+      "Not Every Token Deserves Softmax探索注意力取舍",
+      "经验学习论文探索将任务轨迹转为可复用知识",
+      "PLAIDEval分析11个指令遵循基准",
+      "水印研究警示：内容溯源或干扰不确定性估计",
+      "Waiting for Gödel追问自我改进能否持续增强",
+      "FireAnt探索高效端侧手机控制"
     ],
     "ai-hf": [
-      "MiniCPM5-15B-A2.5B以MoE标签上榜",
-      "MiniCPM5获265赞，下载仅15次",
-      "Lumine2获283赞，瞄准游戏与键鼠操作",
-      "Looped-Qwen3.8实验获249赞、零下载",
-      "Ergo-Uncensored下载1637次，样本最高",
-      "flint-v1.1对话模型获133赞、693次下载"
+      "Qwen4-35B-A3B获2,899赞，领跑样本",
+      "Qwen4家族占据5个热门模型中的3席",
+      "Qwen4官方FP8版聚焦降低部署资源开销",
+      "Qwen4社区GGUF版获842赞，下载仍为零",
+      "MedGemma 2医疗图文模型获190赞",
+      "H3风格迁移LoRA下载达12,919次"
     ],
     "ai-community": [
-      "Dev.to项目称9美分可生成医保申诉",
-      "医保申诉工具引入第二个AI评估引用",
-      "9美分是否包含检索与重试成本待核",
-      "AI互评不等于引用事实核验",
-      "医保申诉案例凸显健康信息隐私风险",
-      "医保申诉文章获5赞，暂无评论"
+      "Claude Code精简使用指南获33赞",
+      "五款LLM网关对比获23赞，聚焦成本与安全",
+      "AstraForxIDE用Rust与SolidJS打造轻量编辑器",
+      "Agent授权记忆文章探讨过期授权如何再确认",
+      "AI时代前端开发文章讨论工作流与职业变化",
+      "WordPress案例：AI爬虫万次请求，真人访问60次"
     ]
   },
   "en": {}
