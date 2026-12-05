@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="从低星 GitHub 项目和真实用户反馈中发现适合独立开发者的付费机会。">
+  <title>GitHub 商机雷达 · Agents Radar</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: light-dark(#fff, #161a20);
+      --text: light-dark(#263343, #dce2e9);
+      --muted: light-dark(#526274, #a0acba);
+      --border: light-dark(#e3e8ee, #303943);
+      --link: light-dark(#286294, #9dc4f3);
+    }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.75 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    h1, h2 { line-height: 1.3; }
+    h1 { margin-bottom: .5rem; }
+    h2 { margin: 0 0 .5rem; font-size: 1.35rem; }
+    a { color: var(--link); text-underline-offset: .17em; }
+    .meta { margin-top: 0; color: var(--muted); }
+    article { border-top: 1px solid var(--border); padding: 1.5rem 0 .75rem; }
+    article p { margin: .65rem 0; }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="站点导航"><a href="../">← 返回 Agents Radar</a></nav>
+  <h1>GitHub 商机雷达</h1>
+  <p class="meta"><time datetime="2026-12-05">2026 年 12 月 5 日</time> · 5 个独立开发者可以试单的机会</p>
+  <p>每个机会都从低星仓库和公开用户反馈出发。星数为本期查询时的快照。报价是用来测试付费意愿的起点。</p>
+  <p><strong>建议先试 Paperless。</strong> 有用户每月手工处理约 500 份文档。用现有工具做一份会计能直接用的样包，就可以为完整月份报价。</p>
+
+  <article>
+    <h2>Paperless-ngx 月度凭证交付</h2>
+    <p><a href="https://github.com/Ildana-ai/paperless-export">Ildana-ai/paperless-export</a> · 13 ★。支持按保存的视图导出 Excel、自定义字段和对应 PDF。</p>
+    <p><strong>用户痛点</strong> · 一位用户每月处理约 500 份凭证，要手动合并 API 分页、转换 CSV 和重排日期。另一位用户明确需要把净额、税额及汇总交给税务顾问。<a href="https://github.com/paperless-ngx/paperless-ngx/discussions/5179">月度处理记录</a> · <a href="https://github.com/paperless-ngx/paperless-ngx/discussions/1796">导出需求</a></p>
+    <p><strong>付费试单</strong> · 让一家已用 Paperless-ngx 的小企业给 20 份脱敏样本，交付会计指定列顺序的 Excel、对应 PDF 和缺字段清单。样包确认后，报价 <strong>¥299／完整月份</strong>，看对方是否购买下一期。</p>
+  </article>
+
+  <article>
+    <h2>n8n 恢复演练</h2>
+    <p><a href="https://github.com/aleksnero/n8n-backup-manager">aleksnero/n8n-backup-manager</a> · 77 ★。提供自托管 n8n 的自动备份。</p>
+    <p><strong>用户痛点</strong> · 一支团队丢失了工作流和凭证，旧备份也没恢复成功。另一位用户在 VPS 迁移后遇到工作流回滚。<a href="https://github.com/n8n-io/n8n/issues/21627">恢复失败报告</a> · <a href="https://github.com/n8n-io/n8n/issues/32284">工作流回滚报告</a></p>
+    <p><strong>付费试单</strong> · 给维护自托管 n8n 的工作室报价 <strong>¥699／实例</strong>。在隔离环境恢复备份，现场跑两条约定的工作流，记录耗时、依赖和失败项。完成后问对方是否购买季度复测。</p>
+  </article>
+
+  <article>
+    <h2>Stripe 月末对账差异表</h2>
+    <p><a href="https://github.com/navfa/stripe-payout-reconciler">navfa/stripe-payout-reconciler</a> · 1 ★。CLI 可按打款批次导出余额交易明细。</p>
+    <p><strong>用户痛点</strong> · 有 QuickBooks 用户每月手动录入销售、手续费和退款。另一位用户说，一笔银行入账对应约 50 张发票，要逐笔匹配。<a href="https://quickbooks.intuit.com/community/banking-4/stripe-refunds-28204?fid=4&amp;tid=28204">QuickBooks 社区</a> · <a href="https://www.reddit.com/r/Accounting/comments/1oriuup/venting_reconciling_my_stripe_payouts_bank/">会计用户的对账经历</a></p>
+    <p><strong>付费试单</strong> · 找一家服务多位 Stripe 客户的记账机构，用脱敏的打款明细、银行流水和账务导出解释三笔差额。交付能追溯原始行号的 Excel，标出退款、拒付、手续费和跨月项，报 <strong>¥399／账户月</strong>，争取对方为真实关账周期下单。</p>
+  </article>
+
+  <article>
+    <h2>Google Photos 到 Immich 的迁移验收</h2>
+    <p><a href="https://github.com/cpaulik/immich-cleanup">cpaulik/immich-cleanup</a> · 11 ★。用户自己写的迁移后清理脚本，可用来了解原片与编辑版的问题。</p>
+    <p><strong>用户痛点</strong> · 一位用户导入 46,557 个媒体文件后，汇总显示零错误，日志却记录了 84 条错误，涉及标签、照片堆叠和相册。<a href="https://github.com/simulot/immich-go/issues/1384">导入报告问题</a></p>
+    <p><strong>付费试单</strong> · 在客户本机验收一个相册，列出文件数、缺失日期、相册成员差异和疑似重复。给看过样例的客户报价 <strong>¥399／全库</strong>，用订金测试需求。</p>
+  </article>
+
+  <article>
+    <h2>Restic 网站恢复报告</h2>
+    <p><a href="https://github.com/Mariomarquezt/restic-verify">Mariomarquezt/restic-verify</a> · 1 ★。演示从快照恢复、启动站点、运行 HTTP 检查和生成截图。</p>
+    <p><strong>用户痛点</strong> · 有用户已经把定期完整性抽检接入自己的界面。另有用户在新机器上恢复 Backrest 配置时需要指导。现有反馈支持恢复验证需求，WordPress 代维商的付费意愿仍需单独验证。<a href="https://github.com/restic/restic/issues/21955">实际抽检流程</a> · <a href="https://github.com/garethgeorge/backrest/issues/1041">恢复配置请求</a></p>
+    <p><strong>付费试单</strong> · 找一家已经用 Restic 的 WordPress 代维商，报 <strong>¥499／站点</strong>。在隔离环境恢复一站，核对首页、数据库和抽样附件，交付一页可转发给客户的报告。</p>
+  </article>
+</main>
+</body>
+</html>
