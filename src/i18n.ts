@@ -162,6 +162,7 @@ export const REPORT_LABELS: Record<string, string> = {
   "ai-web-en": "Official AI Content Report",
   "ai-trending": "AI 开源趋势日报",
   "ai-trending-en": "AI Open Source Trends",
+  "ai-opportunities": "GitHub 商机",
   "ai-skills": "AI Skills 新上榜",
   "ai-hn": "Hacker News AI 社区动态日报",
   "ai-hn-en": "Hacker News AI Community Digest",

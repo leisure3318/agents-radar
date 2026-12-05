@@ -64,7 +64,9 @@ jobs:
           # A Vercel OIDC-backed proxy for skills.sh. See README.zh.md.
           SKILLS_PROXY_URL: ${{ secrets.SKILLS_PROXY_URL }}
           DIGEST_REPO: ${{ github.repository }}
-        run: pnpm start
+        run: |
+          pnpm start
+          pnpm exec tsx src/opportunities.ts
 
       - name: Commit digest files
         if: steps.published.outputs.skip != 'true'

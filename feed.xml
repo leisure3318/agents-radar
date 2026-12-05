@@ -2,15 +2,15 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>agents-radar</title>
-    <link>https://duanyytop.github.io/agents-radar</link>
+    <link>https://leisure3318.github.io/agents-radar</link>
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
-    <atom:link href="https://duanyytop.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 09:30:53 +0000</lastBuildDate>
+    <atom:link href="https://leisure3318.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 05 Dec 2026 09:46:49 +0000</lastBuildDate>
     <item>
       <title>AI CLI 工具社区动态日报 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-cli</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-cli</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-cli</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-cli</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI CLI 工具社区动态日报 2026-12-05 生成时间: 2026-12-05 09:25 UTC | 覆盖工具: 9 个 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code DeepSeek TUI Claude Code Skills 横向对比 AI CLI 工具生态横向分析报告 日期：2026-12-05｜基于所提供的过去 24 小时社区数据 **统计说明：**Issue、PR 数均指窗口内有更新的条目，不等于新增数量；关闭不代表已修复或已合并。各项目样本完整度不同，单日活动量不能直接代表用户规模、产品质量或长期成熟度。 1. 生态全景 当前 AI CLI 的竞争正在从“能否生成代码”扩展到能否可靠、可控地持续执行开发任务，成本归属、权限边界、会话恢复和异常处理成为共同关注点。产品形态也在超出终端，向桌面端、IDE、云会话和远程控制延伸，但不同入口之间的能力与状态一致性仍有明显摩擦。多 Agent 需求开始细化到资源锁、上下文隔离、任务状态保留...</description>
       <content:encoded><![CDATA[<h1>AI CLI 工具社区动态日报 2026-12-05</h1>
@@ -1065,8 +1065,8 @@
     </item>
     <item>
       <title>AI CLI Tools Digest 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-cli-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-cli-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-cli-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-cli-en</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI CLI Tools Community Digest 2026-12-05 Generated: 2026-12-05 09:25 UTC | Tools covered: 9 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code DeepSeek TUI Claude Code Skills Cross-Tool Comparison (English digest skipped to save LLM tokens — see the Chinese report for full details.) Per-Tool Reports Claude Code — anthropics/claude-code Claude Code Skills Highlights Source: anthropics/skills (English digest skipped to save LLM tokens — see the Chinese repor...</description>
       <content:encoded><![CDATA[<h1>AI CLI Tools Community Digest 2026-12-05</h1>
@@ -1156,8 +1156,8 @@
     </item>
     <item>
       <title>AI Agents 生态日报 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-agents</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-agents</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-agents</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-agents</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>OpenClaw 生态日报 2026-12-05 Issues: 43 | PRs: 69 | 覆盖项目: 13 个 | 生成时间: 2026-12-05 09:25 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw 项目深度报告 OpenClaw 项目动态日报｜2026-12-05 数据范围：过去 24 小时，43 条 Issue 更新、69 条 PR 更新；PR 明细仅覆盖所提供的 30 条。PR 的 CLOSED 状态不等于已合并，本文统一称“已关闭”，不推定修复已进入主线。数据未提供评论正文，用户反馈依据 Issue 描述提炼。 1. 今日速览 今日 OpenClaw 保持较高开发活跃度：Issues 更新 43 条，其中新开/活跃 26 条、关闭 17 条；PR 更新 69 条，其中待合并 41 条、合并/关闭 28 条。工作重点集中在 Gateway 生命周期、SQL...</description>
       <content:encoded><![CDATA[<h1>OpenClaw 生态日报 2026-12-05</h1>
@@ -2143,8 +2143,8 @@
     </item>
     <item>
       <title>AI Agents Ecosystem Digest 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-agents-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-agents-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-agents-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-agents-en</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>OpenClaw Ecosystem Digest 2026-12-05 Issues: 43 | PRs: 69 | Projects covered: 13 | Generated: 2026-12-05 09:25 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw Deep Dive (English digest skipped to save LLM tokens — see the Chinese report for full details.) Cross-Ecosystem Comparison (English digest skipped to save LLM tokens — see the Chinese report for full details.) Peer Project Reports NanoBot — HKUDS/nanobot (En...</description>
       <content:encoded><![CDATA[<h1>OpenClaw Ecosystem Digest 2026-12-05</h1>
@@ -2252,8 +2252,8 @@
     </item>
     <item>
       <title>AI 官方内容追踪报告 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-web</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-web</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-web</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-web</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI 官方内容追踪报告 2026-12-05 今日更新 | 新增内容: 3 篇 | 生成时间: 2026-12-05 03:22 UTC 数据来源: Anthropic: anthropic.com — 新增 3 篇（sitemap 共 511 条） OpenAI: openai.com — 新增 0 篇（sitemap 共 1158 条） AI 官方内容追踪报告 追踪日期：2026 年 12 月 5 日范围：Anthropic / Claude、OpenAI 官网今日增量内容 口径说明：本报告依据所提供的抓取记录与正文节选分析，未对未展示的全文作补充推断。“今日新增”指本次抓取新增收录，不等同于官网当天首次发布。本次 Anthropic 共新增收录 3 条，抓取记录均标记发布或更新于 12 月 4 日，但其中包含既有产品文章和研究团队页面；OpenAI 无新增内容。 一、今日速览 最重要的新研究动向，是 Anthropic 将“前沿模型发展节奏”推进到可测量指标的讨论。 首席科学家 Jared Kaplan 发布文章，回应 OpenAI 首席科学家此前关于预训练损失与能力发展节奏的提...</description>
       <content:encoded><![CDATA[<h1>AI 官方内容追踪报告 2026-12-05</h1>
@@ -2387,8 +2387,8 @@
     </item>
     <item>
       <title>Official AI Content Report 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-web-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-web-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-web-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-web-en</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>Official AI Content Report 2026-12-05 Today&amp;#39;s update | New content: 3 articles | Generated: 2026-12-05 03:22 UTC Sources: Anthropic: anthropic.com — 3 new articles (sitemap total: 511) OpenAI: openai.com — 0 new articles (sitemap total: 1158) (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
       <content:encoded><![CDATA[<h1>Official AI Content Report 2026-12-05</h1>
@@ -2408,8 +2408,8 @@
     </item>
     <item>
       <title>AI 开源趋势日报 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-trending</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-trending</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-trending</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-trending</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI 开源趋势日报 2026-12-05 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-05 03:22 UTC AI 开源趋势日报 日期：2026-12-05 数据口径：本次输入仅含 1 个 Trending 仓库，AI 主题搜索结果为空。以下分析仅基于所给数据；不补充未提供的项目，也不将单项目表现外推为全行业趋势。 1. 今日速览 今日样本中，唯一的 Trending 项目 BitterSecurity/Decepticon 描述为“面向红队的自主攻击 Agent”，可归入 AI 智能体相关项目。它今日新增 28 stars，体现出社区对自主 Agent 在网络安全垂直场景中应用的一定兴趣。其主要类别为 AI 智能体/工作流，同时属于 AI 应用。由于主题搜索无结果、热榜样本极少，目前不足以判断是否出现爆发性增长、新技术栈首次登榜，或与近期模型发布形成关联。 2. 各维度热门项目 筛选结果：保留 1 个 AI 相关项目，未发现需要排除的非 AI 项目。 实际项目数不足，以下按真实数量展示，不为满足每类 3～8 项...</description>
       <content:encoded><![CDATA[<h1>AI 开源趋势日报 2026-12-05</h1>
@@ -2483,8 +2483,8 @@
     </item>
     <item>
       <title>AI Open Source Trends 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-trending-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-trending-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-trending-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-trending-en</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI Open Source Trends 2026-12-05 Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-05 03:22 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
       <content:encoded><![CDATA[<h1>AI Open Source Trends 2026-12-05</h1>
@@ -2498,9 +2498,39 @@
 ]]></content:encoded>
     </item>
     <item>
+      <title>GitHub 商机 2026-12-05</title>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-opportunities</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-opportunities</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>GitHub 商机 · 2026-12-05 首期收录 5 个独立开发者可试单的机会。星数是本期查询时的快照，报价用于测试付费意愿。 Paperless-ngx 月度凭证交付 仓库 · Ildana-ai/paperless-export · 13 ★。支持按保存的视图导出 Excel、自定义字段和对应 PDF。 用户痛点 · 一位用户每月处理约 500 份凭证，要手动合并 API 分页、转换 CSV 和重排日期。另一位用户明确需要把净额、税额及汇总交给税务顾问。月度处理记录 · 导出需求 付费试单 · 让一家已用 Paperless-ngx 的小企业给 20 份脱敏样本，交付会计指定列顺序的 Excel、对应 PDF 和缺字段清单。样包确认后，报价 ¥299／完整月份，看对方是否购买下一期。 n8n 恢复演练 仓库 · aleksnero/n8n-backup-manager · 77 ★。提供自托管 n8n 的自动备份。 用户痛点 · 一支团队丢失了工作流和凭证，旧备份也没恢复成功。另一位用户在 VPS 迁移后遇到工作流回滚。恢复失败报告 · 工作流回滚报告 付费试单 · 给维护自...</description>
+      <content:encoded><![CDATA[<h1>GitHub 商机 · 2026-12-05</h1>
+<p>首期收录 5 个独立开发者可试单的机会。星数是本期查询时的快照，报价用于测试付费意愿。</p>
+<h2>Paperless-ngx 月度凭证交付</h2>
+<p><strong>仓库</strong> · <a href="https://github.com/Ildana-ai/paperless-export">Ildana-ai/paperless-export</a> · 13 ★。支持按保存的视图导出 Excel、自定义字段和对应 PDF。</p>
+<p><strong>用户痛点</strong> · 一位用户每月处理约 500 份凭证，要手动合并 API 分页、转换 CSV 和重排日期。另一位用户明确需要把净额、税额及汇总交给税务顾问。<a href="https://github.com/paperless-ngx/paperless-ngx/discussions/5179">月度处理记录</a> · <a href="https://github.com/paperless-ngx/paperless-ngx/discussions/1796">导出需求</a></p>
+<p><strong>付费试单</strong> · 让一家已用 Paperless-ngx 的小企业给 20 份脱敏样本，交付会计指定列顺序的 Excel、对应 PDF 和缺字段清单。样包确认后，报价 <strong>¥299／完整月份</strong>，看对方是否购买下一期。</p>
+<h2>n8n 恢复演练</h2>
+<p><strong>仓库</strong> · <a href="https://github.com/aleksnero/n8n-backup-manager">aleksnero/n8n-backup-manager</a> · 77 ★。提供自托管 n8n 的自动备份。</p>
+<p><strong>用户痛点</strong> · 一支团队丢失了工作流和凭证，旧备份也没恢复成功。另一位用户在 VPS 迁移后遇到工作流回滚。<a href="https://github.com/n8n-io/n8n/issues/21627">恢复失败报告</a> · <a href="https://github.com/n8n-io/n8n/issues/32284">工作流回滚报告</a></p>
+<p><strong>付费试单</strong> · 给维护自托管 n8n 的工作室报价 <strong>¥699／实例</strong>。在隔离环境恢复备份，现场跑两条约定的工作流，记录耗时、依赖和失败项。完成后问对方是否购买季度复测。</p>
+<h2>Stripe 月末对账差异表</h2>
+<p><strong>仓库</strong> · <a href="https://github.com/navfa/stripe-payout-reconciler">navfa/stripe-payout-reconciler</a> · 1 ★。CLI 可按打款批次导出余额交易明细。</p>
+<p><strong>用户痛点</strong> · 有 QuickBooks 用户每月手动录入销售、手续费和退款。另一位用户说，一笔银行入账对应约 50 张发票，要逐笔匹配。<a href="https://quickbooks.intuit.com/community/banking-4/stripe-refunds-28204?fid=4&tid=28204">QuickBooks 社区</a> · <a href="https://www.reddit.com/r/Accounting/comments/1oriuup/venting_reconciling_my_stripe_payouts_bank/">会计用户的对账经历</a></p>
+<p><strong>付费试单</strong> · 找一家服务多位 Stripe 客户的记账机构，用脱敏的打款明细、银行流水和账务导出解释三笔差额。交付能追溯原始行号的 Excel，标出退款、拒付、手续费和跨月项，报 <strong>¥399／账户月</strong>，争取对方为真实关账周期下单。</p>
+<h2>Google Photos 到 Immich 的迁移验收</h2>
+<p><strong>仓库</strong> · <a href="https://github.com/cpaulik/immich-cleanup">cpaulik/immich-cleanup</a> · 11 ★。用户自己写的迁移后清理脚本，可用来了解原片与编辑版的问题。</p>
+<p><strong>用户痛点</strong> · 一位用户导入 46,557 个媒体文件后，汇总显示零错误，日志却记录了 84 条错误，涉及标签、照片堆叠和相册。<a href="https://github.com/simulot/immich-go/issues/1384">导入报告问题</a></p>
+<p><strong>付费试单</strong> · 在客户本机验收一个相册，列出文件数、缺失日期、相册成员差异和疑似重复。给看过样例的客户报价 <strong>¥399／全库</strong>，用订金测试需求。</p>
+<h2>Restic 网站恢复报告</h2>
+<p><strong>仓库</strong> · <a href="https://github.com/Mariomarquezt/restic-verify">Mariomarquezt/restic-verify</a> · 1 ★。演示从快照恢复、启动站点、运行 HTTP 检查和生成截图。</p>
+<p><strong>用户痛点</strong> · 有用户已经把定期完整性抽检接入自己的界面。另有用户在新机器上恢复 Backrest 配置时需要指导。现有反馈支持恢复验证需求，WordPress 代维商的付费意愿仍需单独验证。<a href="https://github.com/restic/restic/issues/21955">实际抽检流程</a> · <a href="https://github.com/garethgeorge/backrest/issues/1041">恢复配置请求</a></p>
+<p><strong>付费试单</strong> · 找一家已经用 Restic 的 WordPress 代维商，报 <strong>¥499／站点</strong>。在隔离环境恢复一站，核对首页、数据库和抽样附件，交付一页可转发给客户的报告。</p>
+]]></content:encoded>
+    </item>
+    <item>
       <title>AI Skills 新上榜 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-skills</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-skills</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-skills</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-skills</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI Skills 新上榜日报 2026-12-05 数据来源: skills.sh Trending + Hot（仅首次发现的 Skill） | 新发现: 5 个 | 生成时间: 2026-12-05 03:22 UTC 今日发现：2026-12-05 的 5 个首次收录条目均来自 Hot（小时爆发）榜，重点集中在架构与代码同步、执行前多代理评审，以及从现有代码重建可信文档。以下安装量均为所给榜单数据，不代表今日新增；其中一个条目缺少来源说明，暂不推断其功能。 outclass-design 它做什么：给定资料未提供原始说明，也未读取到 SKILL.md。目前无法确认其具体工作流、能力或产出，不宜仅凭名称判断。 适合谁用：目标使用者和前置条件尚不明确，建议先查看原页面及来源仓库。 为什么现在值得看：进入 Hot（小时爆发）榜，所给安装量为 62，是本批条目中最高的；这是关注信号，不是功能或质量证明。 如何使用：请在原页面查看安装方式。 注意：未读取到 SKILL.md，请先审阅来源仓库。 eidos 它做什么：让 eidos/ 中的活架构规格、源代码和测试同步演进，通过上下文切片、代...</description>
       <content:encoded><![CDATA[<h1>AI Skills 新上榜日报 2026-12-05</h1>
@@ -2562,8 +2592,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>Hacker News AI 社区动态日报 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-hn</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-hn</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-hn</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-hn</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hacker News AI 社区动态日报 2026-12-05 数据来源: Hacker News | 共 30 条 | 生成时间: 2026-12-05 09:25 UTC Hacker News AI 社区动态日报 2026 年 12 月 5 日｜过去 24 小时 阅读说明：本报依据所提供的标题、分数与评论数整理，未核验文章全文或读取评论正文。“讨论焦点”属于基于标题的分析，不代表已确认的社区共识；重大数学突破、安全事件及市场归因均需进一步核实。同一事件的重复帖子合并观察，弱 AI 相关内容不作为重点。 一、今日速览 今日 HN 的 AI 热点围绕三条主线展开：主动型 AI 的能力边界、AI 数学研究的突破宣称，以及商业增长与安全治理压力。“OpenAI Dot 未经请求作出发现”以 559 分、248 条评论领跑，Claude 越狱问题紧随其后，显示能力惊喜与可控性焦虑同时受到关注。OpenAI 数学论文引发明显兴趣，但重大结果仍须与独立验证区分，尤其不能把 P=BQP 传闻直接等同于现实密码系统已被攻破。与此同时，营收目标与科技股抛售相关报道进入前三，商业兑现能力成为与技术进...</description>
       <content:encoded><![CDATA[<h1>Hacker News AI 社区动态日报 2026-12-05</h1>
@@ -2667,8 +2697,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>Hacker News AI Community Digest 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-hn-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-hn-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-hn-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-hn-en</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hacker News AI Community Digest 2026-12-05 Source: Hacker News | 30 stories | Generated: 2026-12-05 09:25 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
       <content:encoded><![CDATA[<h1>Hacker News AI Community Digest 2026-12-05</h1>
@@ -2683,8 +2713,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>Hugging Face 热门模型日报 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-hf</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-hf</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-hf</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-hf</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hugging Face 热门模型日报 2026-12-05 数据来源: Hugging Face Hub | 共 1 个模型 | 生成时间: 2026-12-05 09:25 UTC Hugging Face 热门模型日报 日期：2026-12-05｜口径：所提供的周点赞榜样本，共 1 个模型 今日速览 今日样本中唯一上榜的模型是 Black Forest Labs 的 flung-8b，获得 138 次点赞、223 次下载。其任务标注为 text-generation，并带有 feature-extraction、language-flow 标签，值得关注其语言生成与特征提取定位。模型同时标注 transformers 和 safetensors，提供了接入常见工具链的线索，但实际架构、权重开放情况与使用许可仍需核查模型卡。由于样本仅有一个模型，本日报不据此推断全站趋势，也不将上榜等同于当日发布。 热门模型 🧠 语言模型（LLM、对话模型、指令微调） black-forest-labs/flung-8b 作者： black-forest-labs 点赞数： 138 下载数： 22...</description>
       <content:encoded><![CDATA[<h1>Hugging Face 热门模型日报 2026-12-05</h1>
@@ -2728,8 +2758,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>Hugging Face Trending Models Digest 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-hf-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-hf-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-hf-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-hf-en</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hugging Face Trending Models Digest 2026-12-05 Source: Hugging Face Hub | 1 models | Generated: 2026-12-05 09:25 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
       <content:encoded><![CDATA[<h1>Hugging Face Trending Models Digest 2026-12-05</h1>
@@ -2744,8 +2774,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>技术社区 AI 动态日报 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-community</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-community</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-community</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-community</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>技术社区 AI 动态日报 2026-12-05 数据来源: Dev.to (9 篇) + Lobste.rs (0 条) | 生成时间: 2026-12-05 09:25 UTC 技术社区 AI 动态日报 2026-12-05｜数据范围：Dev.to 9 篇，Lobste.rs 0 条 今日速览 今日 Dev.to 的 AI 内容主要围绕 Agent 安全、人工审批的有效性，以及 AI 项目的工程落地 展开。就业、思考与创造力话题获得最高点赞数（12），而人工审批疲劳文章以 11 条评论成为样本中讨论最活跃的内容。技术实践方面，双 Agent 安全审计、MCP 权限边界、硬件推理方案复核值得关注。本次未提供 Lobste.rs 内容，因此无法判断两个平台的共同热点。 Dev.to 精选 以下按开发者参考价值排序；说明基于所提供的标题与摘要，不代表对全文结论的验证。 1. Human in the Loop Breaks at the Fiftieth Approval 点赞：3｜评论：11 核心价值：指出高频审批可能让人工监督流于形式，并提供八条审批设计规则，适合设计 Agent 授权...</description>
       <content:encoded><![CDATA[<h1>技术社区 AI 动态日报 2026-12-05</h1>
@@ -2805,8 +2835,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>Tech Community AI Digest 2026-12-05</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-05/ai-community-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-05/ai-community-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-05/ai-community-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-05/ai-community-en</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>Tech Community AI Digest 2026-12-05 Sources: Dev.to (9 articles) + Lobste.rs (0 stories) | Generated: 2026-12-05 09:25 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
       <content:encoded><![CDATA[<h1>Tech Community AI Digest 2026-12-05</h1>
@@ -2821,8 +2851,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>AI CLI 工具社区动态日报 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-cli</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-cli</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-cli</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-cli</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI CLI 工具社区动态日报 2026-12-04 生成时间: 2026-12-04 11:39 UTC | 覆盖工具: 9 个 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code DeepSeek TUI Claude Code Skills 横向对比 AI CLI 工具生态横向分析报告 日期：2026-12-04｜基于所提供的社区动态摘要 **口径说明：**以下分析未独立核验仓库。部分工具提供全天更新总量，部分仅提供样本数量，不能直接视为统一口径排名；PR 的 CLOSED 状态不等于已合并，Issue 关闭也不代表修复已发布。Pi、DeepSeek TUI 的来源名称与条目目标仓库不一致，相关归属需进一步核实。 一、生态全景 AI CLI 正从单一终端助手，扩展为连接 IDE、桌面端、云环境和多代理任务的开发入口。功能竞争仍在继续，但今日社区反馈更集中于可靠性：任务能否启动、状态是否可信、权限是否生效，以及失败后能否恢复。MCP、ACP、SDK 与结...</description>
       <content:encoded><![CDATA[<h1>AI CLI 工具社区动态日报 2026-12-04</h1>
@@ -4174,8 +4204,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>AI CLI Tools Digest 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-cli-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-cli-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-cli-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-cli-en</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI CLI Tools Community Digest 2026-12-04 Generated: 2026-12-04 11:39 UTC | Tools covered: 9 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code DeepSeek TUI Claude Code Skills Cross-Tool Comparison (English digest skipped to save LLM tokens — see the Chinese report for full details.) Per-Tool Reports Claude Code — anthropics/claude-code Claude Code Skills Highlights Source: anthropics/skills (English digest skipped to save LLM tokens — see the Chinese repor...</description>
       <content:encoded><![CDATA[<h1>AI CLI Tools Community Digest 2026-12-04</h1>
@@ -4265,8 +4295,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>AI Agents 生态日报 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-agents</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-agents</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-agents</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-agents</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>OpenClaw 生态日报 2026-12-04 Issues: 63 | PRs: 76 | 覆盖项目: 13 个 | 生成时间: 2026-12-04 11:39 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw 项目深度报告 OpenClaw 项目动态日报 日期：2026-12-04｜项目：openclaw/openclaw 数据口径：过去 24 小时共 63 条 Issue 更新、76 条 PR 更新；下文基于展示的 50 条 Issue 和 30 条 PR 分析。PR 数据仅区分 OPEN/CLOSED，无法确认 CLOSED 是否已合并；未提供评论正文，PR 评论数为 undefined，因此不推断评论观点或 PR 讨论热度。 1. 今日速览 过去 24 小时项目共有 139 条 Issue/PR 更新，其中 Issue 新开或活跃 41 条、关闭 22 条，PR 待...</description>
       <content:encoded><![CDATA[<h1>OpenClaw 生态日报 2026-12-04</h1>
@@ -5736,8 +5766,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>AI Agents Ecosystem Digest 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-agents-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-agents-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-agents-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-agents-en</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>OpenClaw Ecosystem Digest 2026-12-04 Issues: 63 | PRs: 76 | Projects covered: 13 | Generated: 2026-12-04 11:39 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw Deep Dive (English digest skipped to save LLM tokens — see the Chinese report for full details.) Cross-Ecosystem Comparison (English digest skipped to save LLM tokens — see the Chinese report for full details.) Peer Project Reports NanoBot — HKUDS/nanobot (En...</description>
       <content:encoded><![CDATA[<h1>OpenClaw Ecosystem Digest 2026-12-04</h1>
@@ -5845,8 +5875,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>AI 官方内容追踪报告 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-web</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-web</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-web</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-web</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI 官方内容追踪报告 2026-12-04 今日更新 | 新增内容: 2 篇 | 生成时间: 2026-12-04 11:39 UTC 数据来源: Anthropic: anthropic.com — 新增 2 篇（sitemap 共 510 条） OpenAI: openai.com — 新增 0 篇（sitemap 共 1158 条） AI 官方内容追踪报告 追踪日期：2026 年 12 月 4 日｜范围：Anthropic / Claude、OpenAI｜类型：增量更新 数据口径说明：本报告仅依据本次提供的官网抓取内容分析，未对全文或站点更新历史进行独立核验。“今日新增”指本次抓取新增收录，不等于文章今日首次发布。尤其是 Claude Science：抓取记录标注“发布/更新：2026-12-03”，但正文显示“Published Jun 30, 2026”，因此不能认定为 12 月新推出的产品。 一、今日速览 Anthropic 本次新增收录的核心产品内容是 Claude Science：其定位不是通用科研聊天助手，而是将常用科研工具、软件包、可审计产物和计算资源整合起来的 ...</description>
       <content:encoded><![CDATA[<h1>AI 官方内容追踪报告 2026-12-04</h1>
@@ -5958,8 +5988,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>Official AI Content Report 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-web-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-web-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-web-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-web-en</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Official AI Content Report 2026-12-04 Today&amp;#39;s update | New content: 2 articles | Generated: 2026-12-04 11:39 UTC Sources: Anthropic: anthropic.com — 2 new articles (sitemap total: 510) OpenAI: openai.com — 0 new articles (sitemap total: 1158) (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
       <content:encoded><![CDATA[<h1>Official AI Content Report 2026-12-04</h1>
@@ -5979,8 +6009,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>AI 开源趋势日报 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-trending</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-trending</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-trending</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-trending</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI 开源趋势日报 2026-12-04 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-04 11:39 UTC AI 开源趋势日报 日期：2026-12-04｜数据范围：GitHub Trending 6 个仓库；AI 主题搜索无结果 筛选与数据口径：仅纳入描述中明确涉及 AI 的项目，共 2 个；描述缺失、无法确认 AI 属性的条目暂不纳入。原始数据中总 stars 均为 0，无法判断是否为有效值，以下标记为“总量待核实”，不将其解释为真实零关注。今日新增 stars 使用 Trending 提供的数据。样本不足，不为满足每类 3～8 个而补充榜外项目。 1. 今日速览 今日最明确的 AI 热点是 Generative UI（生成式界面）：thesysdev/openui 今日新增 222 stars，表明模型输出与交互界面的衔接正在吸引开发者关注。Infisical/infisical 今日新增 102 stars，其明确覆盖 AI Agent 的安全需求，值得从智能体基础设施角度观察，但不能将全部热度归因于 ...</description>
       <content:encoded><![CDATA[<h1>AI 开源趋势日报 2026-12-04</h1>
@@ -6041,8 +6071,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>AI Open Source Trends 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-trending-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-trending-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-trending-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-trending-en</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI Open Source Trends 2026-12-04 Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-04 11:39 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
       <content:encoded><![CDATA[<h1>AI Open Source Trends 2026-12-04</h1>
@@ -6057,8 +6087,8 @@ eidos index blast-radius &lt;符号或路径&gt; --depth 2 --json
     </item>
     <item>
       <title>AI Skills 新上榜 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-skills</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-skills</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-skills</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-skills</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>AI Skills 新上榜日报 2026-12-04 数据来源: skills.sh Trending + Hot（仅首次发现的 Skill） | 新发现: 5 个 | 生成时间: 2026-12-03 21:21 UTC AI Skills 新上榜日报｜2026-12-04 今日发现：今天的 5 个首次收录条目，分别覆盖 Remotion 可视化编辑、低成本回归测试、代码教学，以及 Gmail 命令行操作。值得关注的是它们对工作边界的明确约束：可编辑代码需要特定写法，测试不应强行搭建，而邮件发送需要用户确认。 remotion-interactivity 它做什么：指导开发者组织 Remotion JSX，让图层、时序和样式能在 Studio 中独立选择、移动、裁剪和编辑。通过 Interactive 元素、可编辑属性 schema 和内联动画，把代码中的内容与外观转成 Studio 控件。还规定了 SVG 路径与路径变形的写法，让路径及其关键帧保持可编辑。 适合谁用：编写新 composition，或重构既有 Remotion 场景的开发者。尤其适合希望把代码生成的视频交给 Stu...</description>
       <content:encoded><![CDATA[<h1>AI Skills 新上榜日报 2026-12-04</h1>
@@ -6134,8 +6164,8 @@ gws gmail +send --to alice@example.com --subject &#39;Hello&#39; --body &#39;Hi 
     </item>
     <item>
       <title>Hacker News AI 社区动态日报 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-hn</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-hn</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-hn</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-hn</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hacker News AI 社区动态日报 2026-12-04 数据来源: Hacker News | 共 30 条 | 生成时间: 2026-12-04 11:39 UTC Hacker News AI 社区动态日报 日期：2026-12-04｜样本：过去 24 小时内 30 条帖子 口径说明：本报依据提供的标题、链接及热度数据整理，未核验原文与评论正文；“社区反应”仅描述互动强度，不将标题立场视为社区共识。分数不代表事实可信度，低热度帖子的趋势代表性有限。 一、今日速览 今天最受关注的不是新模型，而是 AI 如何改变个人开发、企业经营与知识积累：“离开大厂用 AI 创业”以 632 分、303 条评论明显领跑。OpenAI 融资困难的报道与“生成式 AI 后的智识债务”分别引发 203 条和 169 条评论，显示机会叙事与商业、认知风险并存。Claude 个人理财产品获得 176 分、170 条评论，是本批产品类帖子中最突出的讨论焦点。研究与工程方面，语义坍缩、精简 Agent 工具和旧硬件推理值得留意，但其社区热度显著低于职业与产业议题。 二、热门新闻与讨论 🔬 模型与研究 ...</description>
       <content:encoded><![CDATA[<h1>Hacker News AI 社区动态日报 2026-12-04</h1>
@@ -6185,8 +6215,8 @@ gws gmail +send --to alice@example.com --subject &#39;Hello&#39; --body &#39;Hi 
     </item>
     <item>
       <title>Hacker News AI Community Digest 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-hn-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-hn-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-hn-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-hn-en</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hacker News AI Community Digest 2026-12-04 Source: Hacker News | 30 stories | Generated: 2026-12-04 11:39 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
       <content:encoded><![CDATA[<h1>Hacker News AI Community Digest 2026-12-04</h1>
@@ -6201,8 +6231,8 @@ gws gmail +send --to alice@example.com --subject &#39;Hello&#39; --body &#39;Hi 
     </item>
     <item>
       <title>ArXiv AI 研究日报 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-arxiv</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-arxiv</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-arxiv</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-arxiv</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>ArXiv AI 研究日报 2026-12-04 数据来源: ArXiv (cs.AI, cs.CL, cs.LG) | 共 50 篇论文 | 生成时间: 2026-12-04 11:39 UTC ArXiv AI 研究日报 2026 年 12 月 4 日｜基于所提供的 50 篇论文条目 本期论文发布日期均为 12 月 3 日。以下依据标题与截断摘要筛选，未核验全文；性能、成本与适用范围仍需结合实验设置判断。 一、今日速览 今日最突出的主线是让 AI 更高效地计算、更持续地学习，并更可靠地行动。语言模型效率研究从注意力机制延伸到推测解码调度，视频生成则继续向低成本训练和单步生成推进。智能体研究开始区分“能改进自身”与“能提高改进能力”，同时探索经验积累、端侧手机控制与几何感知。可靠性方面，水印对不确定性估计的干扰、机器人失败预测及医疗形式化验证，提示我们需要评估完整系统，而不只是模型的任务得分。 二、重点论文 🧠 大语言模型｜架构、训练与评估 1. Not Every Token Deserves Softmax 作者： A. Bick、A. Afzal、R. Waleffe 等核心...</description>
       <content:encoded><![CDATA[<h1>ArXiv AI 研究日报 2026-12-04</h1>
@@ -6265,8 +6295,8 @@ gws gmail +send --to alice@example.com --subject &#39;Hello&#39; --body &#39;Hi 
     </item>
     <item>
       <title>ArXiv AI Research Digest 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-arxiv-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-arxiv-en</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-arxiv-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-arxiv-en</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>ArXiv AI Research Digest 2026-12-04 Source: ArXiv (cs.AI, cs.CL, cs.LG) | 50 papers | Generated: 2026-12-04 11:39 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
       <content:encoded><![CDATA[<h1>ArXiv AI Research Digest 2026-12-04</h1>
@@ -6281,8 +6311,8 @@ gws gmail +send --to alice@example.com --subject &#39;Hello&#39; --body &#39;Hi 
     </item>
     <item>
       <title>Hugging Face 热门模型日报 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-hf</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-hf</guid>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-04/ai-hf</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-04/ai-hf</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hugging Face 热门模型日报 2026-12-04 数据来源: Hugging Face Hub | 共 5 个模型 | 生成时间: 2026-12-04 11:39 UTC Hugging Face 热门模型日报 日期：2026-12-04｜观察范围：所提供的 5 个热门模型 今日速览 Qwen4 是本次榜单的关注中心：原版、官方 FP8 版与社区 GGUF 版占据三个席位，显示模型发布与部署适配正在同步推进。五个模型中有四个标注为 image-text-to-text，视觉与文本融合是这份样本的主要方向。MedGemma 将关注点引向医疗场景，H3 风格迁移 LoRA 则体现了视频生成社区的活跃度。值得注意的是，Qwen4 系列点赞较高但下载较低，而 H3 LoRA 已有 12,919 次下载，说明关注热度与实际获取行为并不总是同步。 热门模型 以下按主要用途归类，不重复收录；点赞与下载均沿用所提供的数据。 🧠 语言模型 本次没有单独归入此类的纯文本模型；具备视觉输入能力的 Qwen4 原版列入多模态类别。 🎨 多模态与生成 Qwen/Qwen4-35B-A3B 作者...</description>
       <content:encoded><![CDATA[<h1>Hugging Face 热门模型日报 2026-12-04</h1>
@@ -6348,22 +6378,6 @@ gws gmail +send --to alice@example.com --subject &#39;Hello&#39; --body &#39;Hi 
 </blockquote>
 <hr>
 <p><em>本日报由 <a href="https://github.com/leisure3318/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Hugging Face Trending Models Digest 2026-12-04</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-12-04/ai-hf-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-04/ai-hf-en</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hugging Face Trending Models Digest 2026-12-04 Source: Hugging Face Hub | 5 models | Generated: 2026-12-04 11:39 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
-      <content:encoded><![CDATA[<h1>Hugging Face Trending Models Digest 2026-12-04</h1>
-<blockquote>
-<p>Source: <a href="https://huggingface.co/">Hugging Face Hub</a> | 5 models | Generated: 2026-12-04 11:39 UTC</p>
-</blockquote>
-<hr>
-<p><em>(English digest skipped to save LLM tokens — see the Chinese report for full details.)</em></p>
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/leisure3318/agents-radar">agents-radar</a>.</em></p>
 ]]></content:encoded>
     </item>
   </channel>
