@@ -1,6 +1,6 @@
 # Hugging Face Trending Models Digest 2026-12-05
 
-> Source: [Hugging Face Hub](https://huggingface.co/) | 5 models | Generated: 2026-12-05 03:22 UTC
+> Source: [Hugging Face Hub](https://huggingface.co/) | 1 models | Generated: 2026-12-05 09:25 UTC
 
 ---
 

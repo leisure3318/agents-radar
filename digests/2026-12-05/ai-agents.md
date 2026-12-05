@@ -1,6 +1,6 @@
 # OpenClaw 生态日报 2026-12-05
 
-> Issues: 18 | PRs: 62 | 覆盖项目: 13 个 | 生成时间: 2026-12-05 04:42 UTC
+> Issues: 43 | PRs: 69 | 覆盖项目: 13 个 | 生成时间: 2026-12-05 09:25 UTC
 
 - [OpenClaw](https://github.com/openclaw/openclaw)
 - [NanoBot](https://github.com/HKUDS/nanobot)
@@ -22,238 +22,259 @@
 
 # OpenClaw 项目动态日报｜2026-12-05
 
-> 统计窗口：过去 24 小时。数据来源为所提供的 GitHub 快照；62 条 PR 更新中仅展示约 30 条明细。PR 的 `CLOSED` 状态不能单独证明已合并，以下严格区分“关闭”与“待合并”。
+> 数据范围：过去 24 小时，43 条 Issue 更新、69 条 PR 更新；PR 明细仅覆盖所提供的 30 条。PR 的 `CLOSED` 状态不等于已合并，本文统一称“已关闭”，不推定修复已进入主线。数据未提供评论正文，用户反馈依据 Issue 描述提炼。
 
 ## 1. 今日速览
 
-- **项目保持高活跃度**：24 小时内有 18 条 Issue、62 条 PR 更新；当前统计中，16 条 Issue 为新开或活跃状态，46 条 PR 待合并，另有 16 条 PR 已合并或关闭。
-- 今日工作重心偏向**稳定性与安全边界收敛**，涉及会话续接、Slack 消息路由、工具权限及本地记忆写入安全，代表工作包括 [PR #212882](https://github.com/openclaw/openclaw/pull/212882)、[PR #212894](https://github.com/openclaw/openclaw/pull/212894) 和 [PR #212886](https://github.com/openclaw/openclaw/pull/212886)。
-- 功能侧最明确的方向是**把插件安装、授权和后续使用串回聊天流程**，围绕 [Issue #212844](https://github.com/openclaw/openclaw/issues/212844) 已出现多项配套 PR。
-- **本日无新版本发布**。整体呈现“问题复现与补丁提交较快、审查仍待消化”的状态；由于 PR 评论数缺失、合并明细不完整，暂不能据此判断审查吞吐量或社区热度上升。
+今日 OpenClaw 保持较高开发活跃度：Issues 更新 **43 条**，其中新开/活跃 26 条、关闭 17 条；PR 更新 **69 条**，其中待合并 41 条、合并/关闭 28 条。工作重点集中在 **Gateway 生命周期、SQLite 状态一致性、消息交付以及权限边界**，更偏向可靠性加固而非新功能扩张。需要警惕的是，多项 P1 报告描述了“健康检查正常、内部任务已经停滞”的故障，另有一项 Windows 更新失败被标记为 P0，但仍待补充信息。当天没有新增 Release；虽然出现 2026.12.3 发布收尾相关 PR，但不能据此认定当天已正式发布。  
+项目：[openclaw/openclaw](https://github.com/openclaw/openclaw)
 
 ## 2. 项目进展
 
-### 已关闭的重要工作：有进展，但不能等同于已发布
+### 已关闭的重要 PR：交付可靠性与安全边界得到集中处理
 
-| 项目 | 解决的问题及意义 | 当前可确认状态 |
+| 方向 | 今日关闭的 PR | 推进内容与价值 |
 |---|---|---|
-| [PR #212876：向 Ollama 视觉服务传递请求头](https://github.com/openclaw/openclaw/pull/212876) | 修正聊天与视觉服务分离部署时，图像请求遗漏配置的认证头、导致 HTTP 401 的问题，改善自托管模型兼容性。 | PR 已关闭，对应 [Issue #212856](https://github.com/openclaw/openclaw/issues/212856) 也已关闭；是否合并需进一步核验。 |
-| [PR #212870：等待工具策略就绪后接受 HTTP 工具调用](https://github.com/openclaw/openclaw/pull/212870) | 针对 Gateway 启动阶段的策略加载时序问题，避免认证后的工具调用在插件限制尚未就绪时执行。 | PR 已关闭；属于安全边界相关改动，快照未提供合并证据。 |
-| [Issue #212852：Linux 节点握手提前断开](https://github.com/openclaw/openclaw/issues/212852) | 用户配置 60 秒握手超时后，已配对节点仍在约 30 秒放弃连接。 | Issue 已关闭，但保留“关联 PR 开放”标签，修复交付状态仍需核对。 |
+| 父子会话协作 | [#212962](https://github.com/openclaw/openclaw/pull/212962) | 处理子会话读取命令日志时，父会话完成通知被取消的问题；对应 [Issue #212945](https://github.com/openclaw/openclaw/issues/212945) 也已关闭。 |
+| 自动化消息交付 | [#213022](https://github.com/openclaw/openclaw/pull/213022) | 处理失败的一次性任务重新启用后，新回复被按旧时间判定为过期、无法送达的问题。 |
+| 文件系统权限 | [#213017](https://github.com/openclaw/openclaw/pull/213017) | 将 Google Meet 工具导出路径约束到当前运行的文件系统策略内，补齐导出动作的权限检查。 |
+| MCP 授权生命周期 | [#212994](https://github.com/openclaw/openclaw/pull/212994) | 让应用断开连接后，其未使用配对授权同步失效，避免授权生命周期长于连接生命周期。 |
+| 聊天搜索 | [#212987](https://github.com/openclaw/openclaw/pull/212987) | 改善 PostgreSQL 聊天搜索预览，使消息末尾的文件名命中能够展示并供客户端定位。 |
+| SQLite 测试基础 | [#212924](https://github.com/openclaw/openclaw/pull/212924) | 修复 schema 46 与最低读取版本相关测试夹具，恢复数据库兼容性验证。 |
 
-### 已形成、尚未落地的关键进展
-
-- **多智能体协作可见性**：[PR #212858](https://github.com/openclaw/openclaw/pull/212858) 将工作代理的澄清问题展示回发起任务的聊天，减少“任务在等人、用户却看不到问题”的隐性停滞；当前待维护者审阅。
-- **重启恢复与消息可靠性**：[PR #212882](https://github.com/openclaw/openclaw/pull/212882) 尝试恢复保留子任务中的中断聊天轮次，避免 Gateway 重启后用户消息没有回复；当前待维护者审阅。
-- **性能优化**：[PR #212898](https://github.com/openclaw/openclaw/pull/212898) 减少工具密集型历史的重放开销；[PR #212897](https://github.com/openclaw/openclaw/pull/212897) 降低 GitHub 工具结果包装成本；[PR #212860](https://github.com/openclaw/openclaw/pull/212860) 将默认 Usage 汇总下推至 SQL。三者均开放，尚不能视为已获得实际性能收益。
-
-**进展判断：**今日主要推进的是已有能力的可靠性与一致性，而非新增大型功能。多个问题已进入补丁和审阅阶段，但可确认的“已交付增量”少于 PR 活跃度所呈现的规模。
+**进展判断：**今日可见成果主要是消除边界场景中的消息丢失、权限遗漏与测试回归，属于基础可靠性的持续推进。不过，仍有后续数据库测试修复 PR 待处理，说明 schema 46 的回归清理尚未完全结束：[PR #213037](https://github.com/openclaw/openclaw/pull/213037)、[PR #213044](https://github.com/openclaw/openclaw/pull/213044)。
 
 ## 3. 社区热点
 
-> **热度数据限制：**所列 Issue 均为 1 条评论、0 个 👍；PR 评论数为 `undefined`。因此无法可靠评出“评论最多”或“反应最多”，以下按需求聚集度与关联开发活动筛选。
+> 所有提供条目的 👍 均为 0；PR 评论数为 `undefined`，无法对 PR 讨论热度进行可靠排名。以下按已知 Issue 评论数与影响范围筛选。
 
-### 插件连接应用：从推荐到可用，仍有流程断点
-[Issue #212844](https://github.com/openclaw/openclaw/issues/212844)
+| 热点 | 已知互动 | 背后的诉求 |
+|---|---:|---|
+| [#212972：SQLite 写入准入队列静默卡死](https://github.com/openclaw/openclaw/issues/212972) | **5 条评论**，为所给 Issue 中最高 | 用户需要的不只是进程存活，而是健康检查能够反映真实任务处理能力。 |
+| [#212257：发布启动器环境变量泄漏](https://github.com/openclaw/openclaw/issues/212257) | **3 条评论**，已关闭 | 从 Homebrew/npm 切换至 releases 安装后，定时脚本仍调用旧包，暴露升级后运行来源不一致的问题。 |
+| [#213039：跨 A2A peers 的有界会议](https://github.com/openclaw/openclaw/issues/213039) | **3 条评论** | 希望多智能体协作能够产出可归属的结果，同时保持 Gateway 信任域与私有会话隔离。 |
+| [#212925：模型运行时发布死锁](https://github.com/openclaw/openclaw/issues/212925) | **2 条评论** | 凭据变更或模型刷新不应让服务永久停滞，尤其不能继续呈现健康状态。 |
+| [#212905：模型降级链提前终止](https://github.com/openclaw/openclaw/issues/212905) | **2 条评论** | 用户希望配置的 fallback 链真正覆盖服务过载，而不是把错误运行误记为成功。 |
 
-用户希望连接 Gmail 等应用时，不必离开聊天完成一系列割裂步骤。已有三项相关工作：
-
-- [PR #212869](https://github.com/openclaw/openclaw/pull/212869)：插件真正就绪后继续聊天，避免仍需 MCP 登录时过早推进。
-- [PR #212877](https://github.com/openclaw/openclaw/pull/212877)：允许插件发现并调用其自身 OAuth MCP 工具。
-- [PR #212892](https://github.com/openclaw/openclaw/pull/212892)：改善推荐卡片的布局。
-
-**背后诉求：**用户要的是“完成连接并继续办事”，而不只是“安装成功”。
-
-### 执行审批：明确授权后仍反复被打断
-[Issue #212881](https://github.com/openclaw/openclaw/issues/212881) · [Issue #212880](https://github.com/openclaw/openclaw/issues/212880)
-
-同一用户报告 Discord 审批卡缺少“始终允许”，以及 macOS node-host 的手写 `argPattern` 白名单不匹配。
-
-**背后诉求：**保留安全控制的同时，让长期授权具有可预测性。前者仍需补充信息，所给明细中均未见明确修复 PR。
-
-### 插件上下文应当“一次性附带”，而不是长期残留
-[Issue #212867](https://github.com/openclaw/openclaw/issues/212867) · [PR #212865](https://github.com/openclaw/openclaw/pull/212865)
-
-用户希望插件页面引用仅附带到下一条消息，而非持续影响整段对话。该需求已转化为 PR，但涉及会话状态兼容性，且仍待作者处理。
+整体看，社区关注点集中在“**长时间运行是否可信、失败后是否能正确恢复**”，而不只是模型或工具数量。
 
 ## 4. Bug 与稳定性
 
-以下优先级以原始标签为准；同级内按潜在影响排序。安全相关 PR 不代表已确认发生攻击或数据泄露。
+### P0：更新阻断，需优先核实
 
-| 优先级 | 问题与影响 | 修复状态 |
+- **Windows 更新失败：`candidate-state-snapshot`**  
+  [Issue #212940](https://github.com/openclaw/openclaw/issues/212940) 标记为 **P0 / release blocker**，报告环境为 OpenClaw 2026.11.4、Windows x64、Node 24.22.1，通过 Gateway RPC 更新失败。目前仍为 `needs-info`，**所给数据未见对应 fix PR**。优先级很高，但影响范围和根因尚不能确认。
+
+### P1：内部停滞、恢复失败与权限边界
+
+| 问题 | 影响 | Fix PR 状态 |
 |---|---|---|
-| **P1** | [#212891：Zalo 轮询模式无法及时响应 `/stop`](https://github.com/openclaw/openclaw/issues/212891)。运行期间的停止消息要等轮次结束才被读取，影响人工中断能力。 | 已有源码复现、可进入修复队列；明细未见 fix PR。 |
-| **P2／安全** | [PR #212886：记忆提升写入可能穿透 `MEMORY.md` 符号链接](https://github.com/openclaw/openclaw/pull/212886)，涉及本地写入边界与写入过程中的链接替换。 | 修复 PR 开放，待作者处理；带兼容性风险标签。 |
-| **P2／安全** | [PR #212854：Discord 语音与文字工具策略不一致](https://github.com/openclaw/openclaw/pull/212854)。语音轮次缺少完整身份与频道上下文，可能导致同一限制产生不同结果。 | 修复 PR 开放，待维护者审阅。 |
-| **P2／消息与状态** | [#212861：Slack 群组私信中的进度帖回复被路由到新会话](https://github.com/openclaw/openclaw/issues/212861)，并可能请求删除已有回复的父帖。 | 已有开放修复 [PR #212894](https://github.com/openclaw/openclaw/pull/212894)。 |
-| **P2／重复执行** | [#212879：重新启用过期单次任务会再次运行命令](https://github.com/openclaw/openclaw/issues/212879)，此前手动运行已被禁用操作停止。 | 已有 [PR #212884](https://github.com/openclaw/openclaw/pull/212884)，待维护者审阅。 |
-| **P2／网络兼容** | [#212888：fake-IP 路由环境下 `web_fetch` HTTPS 握手失败](https://github.com/openclaw/openclaw/issues/212888)，报 `ERR_SSL_BAD_ECPOINT`。 | 明细未见 fix PR；影响范围需结合网络环境继续确认。 |
-| **P2／更新可靠性** | [#212874：Windows 更新命令退出码为 0，但 CLI 版本未变化](https://github.com/openclaw/openclaw/issues/212874)。 | 待维护者审阅及产品决策，未见 fix PR。报告中提到的版本号不构成本日发布证据。 |
-| **P2／工具输出正确性** | [#212872：抓取代码内含三个反引号时破坏 Python 缩进](https://github.com/openclaw/openclaw/issues/212872)，可能使示例无法运行。 | 已有开放修复 [PR #212887](https://github.com/openclaw/openclaw/pull/212887)。 |
-| **P2／桌面状态** | [#212878：Linux Quick Chat 断线期间任务静默完成后仍显示 Interrupted](https://github.com/openclaw/openclaw/issues/212878)。 | 已复现、可进入修复队列；未见 fix PR。 |
-| **P2／测试可信度** | [#212846：图像上下颜色颠倒仍通过 QA](https://github.com/openclaw/openclaw/issues/212846)，暴露断言仅检查颜色出现、未检查空间关系的问题。 | 未见 fix PR，值得优先补强测试。 |
+| [#212972：SQLite 写入准入队列卡死](https://github.com/openclaw/openclaw/issues/212972) | 报告称启动约 25–30 秒后队列可能永久阻塞，`/readyz` 仍返回正常。 | **未见**；待维护者审核、补充信息。 |
+| [#212925：prepared-model-runtime 死锁](https://github.com/openclaw/openclaw/issues/212925) | 凭据或模型刷新触发运行时发布停滞，健康端点仍正常；报告涉及 2026.12.1/12.2、Linux、Node 26。 | **未见针对该持久死锁的 PR**。 |
+| [#212926：watchdog 永久锁定 `cleanup_pending`](https://github.com/openclaw/openclaw/issues/212926) | 大型 SQLite 库在异常退出后的完整性检查超过 300 秒，可能阻断后续会话处理。 | **未见**；待补充信息。 |
+| [#213048：Discord 线程目的地策略检查不足](https://github.com/openclaw/openclaw/pull/213048) | PR 描述名义目标通过检查后，实际投递可能选择其他频道或线程，涉及权限边界。 | **修复 PR 已开，P1，尚未合并**。 |
 
-另外，界面一致性问题已有较快响应：
+前三项 P1 报告来自同一作者，且均需进一步核实；它们共同提示应加强“存活”与“可处理任务”的区分，但目前不能断言具有同一根因。
 
-- 搜索索引完整却持续警告结果不全：[Issue #212895](https://github.com/openclaw/openclaw/issues/212895) → [PR #212896](https://github.com/openclaw/openclaw/pull/212896)。
-- 打开分页之外的固定 Dashboard 后仍显示新会话界面：[Issue #212849](https://github.com/openclaw/openclaw/issues/212849) → [PR #212875](https://github.com/openclaw/openclaw/pull/212875)。
-- Kilo 刷新期间短暂丢失 pending 状态：[Issue #212885](https://github.com/openclaw/openclaw/issues/212885) → [PR #212893](https://github.com/openclaw/openclaw/pull/212893)。
+### P2：消息、会话与自动化正确性
+
+- **模型 fallback 错误判定成功**：[Issue #212905](https://github.com/openclaw/openclaw/issues/212905)。过载错误可能终止剩余降级链；**未见 fix PR**，仍需现场复现。
+- **优雅重启后重复执行已回答消息**：[Issue #213018](https://github.com/openclaw/openclaw/issues/213018)。涉及入站消息 claim 尚未落稳时收到 SIGTERM；**未见 fix PR**，应重点验证执行去重。
+- **干净退出却缺少数据库 clean-close seal**：[Issue #212946](https://github.com/openclaw/openclaw/issues/212946)。提示退出码 0 不足以证明持久化收尾完整；**未见明确对应 fix PR**。
+- **工具失败但 `agent exec` 返回 0**：[Issue #213028](https://github.com/openclaw/openclaw/issues/213028)。自动化可能误判成功；已有 [PR #213031](https://github.com/openclaw/openclaw/pull/213031)，但标记为**需要证明、存在兼容性风险**。
+- **Wear OS 静默回复后无法发送下一条消息**：[Issue #212944](https://github.com/openclaw/openclaw/issues/212944)。已有 [PR #213042](https://github.com/openclaw/openclaw/pull/213042)，等待维护者审阅。
+- **macOS 删除旧 Node 后 Gateway 无法启动**：[Issue #213021](https://github.com/openclaw/openclaw/issues/213021)。已有 [PR #213025](https://github.com/openclaw/openclaw/pull/213025)。
+- **模型凭据变更导致聊天命令元数据读取失败**：[Issue #213029](https://github.com/openclaw/openclaw/issues/213029)。已有 [PR #213046](https://github.com/openclaw/openclaw/pull/213046)；它处理的是一次读取失败，**不是 #212925 的持久死锁修复**。
 
 ## 5. 功能请求与路线图信号
 
-| 方向 | 当前证据 | 下一版本判断 |
+| 需求或方向 | 当前信号 | 近期判断 |
 |---|---|---|
-| **聊天内完成插件连接闭环** | [#212844](https://github.com/openclaw/openclaw/issues/212844) 已拆分为安装后续聊、OAuth MCP 调用、卡片布局等 PR。 | 开发信号最明确；但涉及授权与兼容性审查，不能承诺整套流程一次交付。 |
-| **插件上下文仅用于下一条消息** | [PR #212865](https://github.com/openclaw/openclaw/pull/212865) 已实现提案，仍待作者处理。 | 有进入后续版本的基础，但须先解决会话语义与兼容性问题。 |
-| **宿主机命令资源治理** | [Issue #212851](https://github.com/openclaw/openclaw/issues/212851) 请求超时硬上限、无输出超时及可选 CPU/资源限制。 | 当前待产品决策、未见实现 PR，更接近路线图需求。 |
-| **受邀用户自主创建自动化** | [PR #212857](https://github.com/openclaw/openclaw/pull/212857) 修正已授予自动化权限的用户仍无法调度任务的问题。 | 已进入维护者审阅，近期落地信号较强，但涉及安全边界。 |
+| 跨 A2A peers 的有界、纯文本会议 | [Issue #213039](https://github.com/openclaw/openclaw/issues/213039)，待产品决策，无对应 PR | 多智能体编排方向明确，但仍处于需求阶段，不能判断将进入下一版本。 |
+| 插件跨会话 describe / abort / reset，以及发送者身份上下文 | [Issue #213020](https://github.com/openclaw/openclaw/issues/213020)，待产品与安全审核 | 扩展插件治理能力的同时扩大权限面，预计需要先明确授权模型。 |
+| LXC 中保留 updater runtimes 的安全回收流程 | [Issue #213045](https://github.com/openclaw/openclaw/issues/213045)，暂无对应 PR | 体现容器化运维诉求；用户明确要求 fail-closed，而非绕过进程归属检查。 |
+| 降低默认工作区上下文开销 | [PR #212958](https://github.com/openclaw/openclaw/pull/212958) 已开 | 已进入实现阶段，相比纯需求更接近可交付，但仍需评审。 |
+| 用量分析和原生聊天性能优化 | [PR #213043](https://github.com/openclaw/openclaw/pull/213043)、[PR #213047](https://github.com/openclaw/openclaw/pull/213047) 已开 | 分别减少用量汇总查询处理开销、避免 iOS 历史消息重复扫描，属于增量优化候选。 |
+
+发布工程方面，[2026.12.3 主线收尾 PR #212939](https://github.com/openclaw/openclaw/pull/212939) 与 [macOS appcast PR #212954](https://github.com/openclaw/openclaw/pull/212954) 均仍开放，表明发布配套工作在推进，**不构成当天新增 Release 的证据**。
 
 ## 6. 用户反馈摘要
 
-> 快照未包含评论正文，无法真实提炼“评论中的观点”或满意度变化。以下仅依据 Issue 描述归纳，不构造用户引语。
+由于没有评论正文，以下为报告中可直接识别的痛点，而非用户满意度统计：
 
-- **运行控制必须可信。**Zalo 的停止失效与单次任务重复执行说明，用户关心的不仅是任务能否运行，更是能否及时停止、是否会再次执行。[#212891](https://github.com/openclaw/openclaw/issues/212891) · [#212879](https://github.com/openclaw/openclaw/issues/212879)
-- **系统提示必须对应真实结果。**更新成功但版本未变化、任务完成却仍显示中断，都会增加用户核验成本。[#212874](https://github.com/openclaw/openclaw/issues/212874) · [#212878](https://github.com/openclaw/openclaw/issues/212878)
-- **实际部署环境复杂。**分离的 Ollama 视觉服务、fake-IP 网络及 macOS node-host 白名单，体现出自托管与跨平台适配的持续压力。[#212856](https://github.com/openclaw/openclaw/issues/212856) · [#212888](https://github.com/openclaw/openclaw/issues/212888) · [#212880](https://github.com/openclaw/openclaw/issues/212880)
-- **缺乏可量化的正面反馈。**Issue 关闭可说明流程推进，但不能据此推断用户已验证修复或表示满意。
+- **“显示成功”不等于实际成功。** 健康检查正常但队列停滞、工具失败却返回退出码 0，都会使运维监控和自动化失去可信度。来源：[SQLite 队列报告](https://github.com/openclaw/openclaw/issues/212972)、[agent exec 报告](https://github.com/openclaw/openclaw/issues/213028)。
+- **个人助手最关键的是结果真正送达。** 重启重复回答、父会话通知消失、提醒重新启用后没有收到回复，均直接损害长期任务的可预测性。来源：[重启重复执行](https://github.com/openclaw/openclaw/issues/213018)、[父会话通知](https://github.com/openclaw/openclaw/issues/212945)、[一次性任务交付](https://github.com/openclaw/openclaw/issues/213004)。
+- **工具发现质量决定小模型是否能完成任务。** Qwen3:4b 能发现提醒工具，却持续构造错误参数直到超时；直接提供 schema 时则可成功，提示工具搜索后的 schema 传递值得检查。来源：[Issue #213038](https://github.com/openclaw/openclaw/issues/213038)。
+- **成本统计需要覆盖完整工具循环。** `claude-cli` 报告称每轮仅持久化最终回复用量，遗漏中间调用，并重新提交了曾因陈旧而关闭的问题。来源：[Issue #213049](https://github.com/openclaw/openclaw/issues/213049)。
 
-## 7. 待处理积压与维护者关注项
+数据不足以支持“用户普遍满意”或“满意度下降”的结论。
 
-**本次快照不足以识别“长期未响应”积压。**所展示条目大多创建于 12 月 5 日，少量 PR 创建于前一天；缺少更长时间的等待记录。以下是当前需要关注的队列，而非已证实的长期积压：
+## 7. 待处理积压与维护建议
 
-1. **优先处理人工停止与执行边界。**P1 的 [Zalo `/stop` 问题 #212891](https://github.com/openclaw/openclaw/issues/212891) 尚未见 fix PR；[执行资源上限需求 #212851](https://github.com/openclaw/openclaw/issues/212851) 则需要产品层面明确治理策略。
-2. **集中审阅安全敏感改动。**[记忆符号链接 #212886](https://github.com/openclaw/openclaw/pull/212886)、[Discord 语音策略 #212854](https://github.com/openclaw/openclaw/pull/212854)、[插件 OAuth MCP 隔离 #212877](https://github.com/openclaw/openclaw/pull/212877) 分别涉及文件、身份和插件权限边界。
-3. **明确更新成功的验收标准。**[Windows 更新问题 #212874](https://github.com/openclaw/openclaw/issues/212874) 需要区分安装完成、CLI 生效与 Gateway 重启，避免成功提示与实际状态脱节。
-4. **补齐关闭后的验证链路。**[节点握手问题 #212852](https://github.com/openclaw/openclaw/issues/212852) 与 [Ollama 认证问题 #212856](https://github.com/openclaw/openclaw/issues/212856) 应核验关联 PR、合并提交和首次包含修复的版本。
+**当前快照无法识别长期未响应条目**：可见 Issue/PR 大多在当天创建或更新，也没有维护者回复时间。以下应视为优先跟进队列，而非已证实的长期积压：
 
-**健康度结论：**OpenClaw 今日呈现较强的问题发现、复现与补丁产出能力；主要压力在安全敏感审查、状态机边界和修复交付确认。下一阶段最值得观察的不是 PR 数量继续增长，而是关键补丁能否完成审查、用户复验并进入可追踪的发布版本。
+1. **优先补齐高危故障证据。** 对 Windows P0 更新失败及三项 P1 停滞报告收集日志、复现环境与状态转移信息，避免问题长期停在 `needs-info`。  
+   链接：[P0 #212940](https://github.com/openclaw/openclaw/issues/212940)、[P1 #212972](https://github.com/openclaw/openclaw/issues/212972)、[#212925](https://github.com/openclaw/openclaw/issues/212925)、[#212926](https://github.com/openclaw/openclaw/issues/212926)。
+
+2. **集中审阅安全边界修复与权限扩展提案。** Discord 实际投递目标检查是当前修复事项；插件跨会话控制则应先明确授权规则。  
+   链接：[PR #213048](https://github.com/openclaw/openclaw/pull/213048)、[Issue #213020](https://github.com/openclaw/openclaw/issues/213020)。
+
+3. **收敛 schema 46 测试修复，避免重复或遗漏。** 多个 PR 持续修复相同类别夹具，应统一检查清单与回归覆盖。  
+   链接：[PR #212924](https://github.com/openclaw/openclaw/pull/212924)、[#213037](https://github.com/openclaw/openclaw/pull/213037)、[#213044](https://github.com/openclaw/openclaw/pull/213044)。
+
+4. **重新评估因陈旧关闭、但仍被报告存在的问题。** `claude-cli` 用量遗漏已被重新提交，应确认旧问题的关闭原因与当前适用性，而非仅依赖陈旧状态。  
+   链接：[Issue #213049](https://github.com/openclaw/openclaw/issues/213049)。
+
+### 综合健康度判断
+
+**活跃度较高，修复推进积极，但稳定性风险仍需重点观察。** 当日已关闭多项交付与安全相关 PR，同时 41 条待合并 PR 中仍有关键修复等待审阅。下一步最有价值的工作，是验证高优先级停滞报告、补齐关闭流程的持久化保证，并确认已关闭修复是否实际合并及进入可用版本。
 
 ---
 
 ## 横向生态对比
 
 # 个人 AI 助手与自主智能体开源生态横向分析
-**日期：2026-12-05｜统计窗口：过去 24 小时**
+**观察日期：2026-12-05｜统计窗口：过去 24 小时**
 
-> **口径说明：**以下基于所提供快照，不代表对仓库的实时核验。Issue、PR 数均指窗口内更新数量，而非全部新增或累计规模；PR 关闭不等于合并。“无活动”仅描述当日窗口，不能推断项目停滞或成熟度不足。
+> **口径说明：**本文依据所提供的更新摘要，Issue、PR 数均为窗口内更新数量，不是仓库总存量；`CLOSED` 不等于已合并。OpenClaw、Hermes 的 PR 明细分别仅覆盖 30 条、20 条，因此技术主题分析存在样本限制。单日无活动不代表停止维护，健康度评价也不等同于长期成熟度评级。
 
 ## 1. 生态全景
 
-本次覆盖的 **13 个项目共记录 27 条 Issue 更新、90 条 PR 更新**，活动集中于 OpenClaw、Hermes Agent 和 ZeroClaw，其余 10 个项目未记录活动。活跃项目的工作重点明显偏向**会话恢复、状态一致性、权限边界及部署可靠性**，而非大规模扩展新功能。插件生态正在从“能够接入”转向“授权流程完整、来源可信、失败可诊断”，显示工程治理与功能扩张并行推进。三个活跃项目均无新版本发布，且多数关键改动仍待审，因此今日反映的是开发投入与问题收敛方向，而非同等规模的已交付成果。
+本次覆盖的 **13 个项目中，5 个有可见活动**，合计 **63 条 Issue 更新、130 条 PR 更新**，未见新增 Release。OpenClaw 与 Hermes 合计贡献约 **98% 的 Issue 更新、92% 的 PR 更新**，是当天最主要的开发与反馈中心。技术重心明显落在长期运行可靠性、Gateway 执行统一、消息交付和权限治理，而非单纯增加模型与工具数量。较小项目则通过确定性自动化、资源边界控制和审批链路改造切入，呈现“大项目治理复杂系统、小项目聚焦具体问题”的格局。
 
 ## 2. 各项目活跃度对比
 
-| 项目 | Issue 更新 | PR 更新 | Release 情况 | 当日健康度与阶段判断 |
+| 项目 | Issue 更新 | PR 更新 | Release 情况 | 当日健康度评估 |
 |---|---:|---:|---|---|
-| **OpenClaw** | **18** | **62** | 无新版本 | 补丁产出活跃；46 条 PR 待合并，安全审查、状态机边界与交付验证是主要压力 |
-| **Hermes Agent** | **9** | **25** | 无新版本 | 桌面与 Gateway 并行修整；19 条 PR 待合并，核心交互和恢复能力仍需收敛 |
-| **ZeroClaw** | **0** | **3** | 无新版本 | 3 条 PR 均待合并；以会话基础设施重构为主，需关注两项 XL 改动的验证 |
-| NanoBot | 0 | 0 | 未记录发布活动 | 当日无活动，健康度无法据此判断 |
-| PicoClaw | 0 | 0 | 未记录发布活动 | 同上 |
-| NanoClaw | 0 | 0 | 未记录发布活动 | 同上 |
-| NullClaw | 0 | 0 | 未记录发布活动 | 同上 |
-| IronClaw | 0 | 0 | 未记录发布活动 | 同上 |
-| LobsterAI | 0 | 0 | 未记录发布活动 | 同上 |
-| TinyClaw | 0 | 0 | 未记录发布活动 | 同上 |
-| Moltis | 0 | 0 | 未记录发布活动 | 同上 |
-| CoPaw | 0 | 0 | 未记录发布活动 | 同上 |
-| ZeptoClaw | 0 | 0 | 未记录发布活动 | 同上 |
-| **合计** | **27** | **90** | 活跃项目均未发布 | 活动集中，但可确认交付有限 |
+| **OpenClaw** | **43** | **69** | 无新增 | 活跃度最高；可靠性与安全修复集中，但 P0 更新阻断、P1 停滞报告待核实 |
+| **Hermes Agent** | **19** | **50** | 无新增 | 快速迭代；有明确合并成果，桌面、多 profile 与会话一致性压力较大 |
+| **ZeroClaw** | 0 | **9** | 无新增 | 审批与安全改造集中；全部待合并，交付效果尚不可验证 |
+| **NanoBot** | 1 | 1 | 无新增 | 小规模需求与性能优化活动；不足以判断长期维护质量 |
+| **NanoClaw** | 0 | 1 | 无新增 | 聚焦 OpenCode 输出缓存边界；修复待审，缺少运行实测 |
+| PicoClaw | 0 | 0 | 未见新增 | 窗口内无活动，无法据此判断健康度 |
+| NullClaw | 0 | 0 | 未见新增 | 同上 |
+| IronClaw | 0 | 0 | 未见新增 | 同上 |
+| LobsterAI | 0 | 0 | 未见新增 | 同上 |
+| TinyClaw | 0 | 0 | 未见新增 | 同上 |
+| Moltis | 0 | 0 | 未见新增 | 同上 |
+| CoPaw | 0 | 0 | 未见新增 | 同上 |
+| ZeptoClaw | 0 | 0 | 未见新增 | 同上 |
+| **合计** | **63** | **130** | **未见新增** | 活动高度集中，不能替代长期趋势判断 |
 
-**集中度：**OpenClaw 占本次样本约 **69% 的 PR 更新、67% 的 Issue 更新**；与 Hermes Agent 合计占约 **97% 的 PR 更新**。这是当日活动分布，不是生态市场份额或社区人数分布。
+**交付状态值得单独看：**
+
+- OpenClaw 的 69 条 PR 更新中，41 条待合并、28 条合并或关闭，**不能将后者全部视作已合并**。
+- Hermes 的 50 条中，44 条待合并、6 条合并或关闭；其中 **#164247 已明确合并**，将独立聊天默认统一到 Gateway。
+- ZeroClaw、NanoBot、NanoClaw 当天可见 PR 均为 OPEN，体现的是实现投入，而非已发布能力。
 
 ## 3. OpenClaw 在生态中的定位
 
-### 相对优势：复杂场景覆盖广，问题到补丁的关联较清晰
+### 优势：覆盖面广，复杂运行场景反馈更充分
 
-- **集成与运行场景广。**当日问题覆盖 Slack、Discord、Zalo、Ollama、桌面端、宿主机执行及自动化调度，表明维护工作涉及较多真实部署边界。
-- **需求拆解较具体。**聊天内连接应用已拆分为安装后续聊、OAuth MCP 调用和推荐卡片等配套工作，体现出围绕完整使用流程推进的能力。
-- **问题修复响应信号较强。**Slack 路由、单次任务重复执行、工具输出格式等均出现关联修复 PR，但尚不能据此计算响应时长或确认修复有效。
+OpenClaw 当日活动涉及 Gateway、SQLite、父子会话、定时任务、多消息通道、MCP 授权及桌面/移动客户端，体现出较广的系统覆盖面。相较聚焦单项改进的小项目，它的优势是能够暴露并处理跨模块、跨生命周期的边界问题，尤其适合评估复杂个人助手的工程化需求。
 
-### 技术路线差异
+但这种覆盖面同时带来更高的一致性成本：**队列是否前进、退出是否完整落盘、消息是否重复或丢失、权限是否覆盖最终执行目标**，都已成为核心挑战。
 
-| 对比对象 | OpenClaw 当日侧重 | 对方当日侧重 |
+### 技术路线：偏向长期运行助手的基础设施治理
+
+| 对比对象 | OpenClaw 的相对侧重 | 对方当日路线特征 |
 |---|---|---|
-| Hermes Agent | 多渠道任务执行、插件授权闭环、工具策略和执行边界 | 桌面交互、测试环境、Gateway 运维及插件目录治理 |
-| ZeroClaw | 面向具体用户场景修复会话、消息和权限问题 | 会话来源、历史 authority、配置快照与资源生命周期整合 |
+| **Hermes** | Gateway 生命周期、SQLite 状态、交付与权限一致性 | 聊天入口向 Gateway 收敛，叠加 Desktop/Portal 与多 profile 产品化 |
+| **ZeroClaw** | 多模块运行与授权边界的综合治理 | 围绕审批持久化、操作者归属及审计关联进行纵向改造 |
+| **NanoBot** | 复杂会话与自动化系统的可靠性 | 用户提出绕过 LLM 的确定性脚本执行需求 |
+| **NanoClaw** | 系统级状态与交付正确性 | 聚焦 OpenCode 集成中的输出缓存与资源边界 |
 
-这反映的是**当天工作的重心差异**，并不意味着其他项目缺少相应能力。
+### 社区规模：可确认“当日活动领先”，不能确认“社区总规模最大”
 
-### 社区规模：只能比较活动量，不能比较真实人数
+OpenClaw 当日 Issue、PR 更新分别约为 Hermes 的 **2.3 倍、1.4 倍**。但缺少贡献者数、活跃用户、下载量与长期数据，不能据此判断社区总规模。
 
-OpenClaw 的 PR 更新量约为 Hermes Agent 的 **2.5 倍**，Issue 更新量为 **2 倍**，是本次样本中最活跃的项目。但缺少独立贡献者数、活跃用户数、有效评论量及长期趋势，**不能据此认定其社区人数最大或增长最快**。更大的待审队列也不自动等于维护效率更高。
+讨论强度也应谨慎解读：OpenClaw 已知单条 Issue 最高 5 条评论，Hermes 为 3 条，PR 评论数据普遍缺失。因此，更准确的定位是：**本次样本中开发与问题反馈最集中的项目，而非已证实具有最大或最成熟社区。**
 
 ## 4. 共同关注的技术方向
 
-| 共同方向 | 涉及项目 | 具体诉求与差异 |
+| 共同方向 | 涉及项目 | 具体诉求与信号 |
 |---|---|---|
-| **会话连续性与上下文一致性** | OpenClaw、Hermes、ZeroClaw | OpenClaw 修复重启后的中断轮次和 Slack 会话路由；Hermes 处理重启后无限暂停、压缩标记误入对话；ZeroClaw 推进来源传递与历史访问整合 |
-| **状态可观测性与可诊断性** | 三者 | OpenClaw 存在“更新成功但版本未变”“任务完成仍显示中断”；Hermes 存在任务结束仍忙碌；ZeroClaw 拟提示 SOP 已定义但未启用 |
-| **插件生态与信任治理** | OpenClaw、Hermes | 前者聚焦安装、OAuth 授权与继续执行的闭环；后者聚焦记忆插件接入、版本固定和 verified/official 等级审批 |
-| **权限、审批与人工控制** | OpenClaw、Hermes | OpenClaw 关注停止指令、长期授权、工具策略与文件写入边界；Hermes 出现跨 Profile 调度授权、技能写入待审批需求 |
-| **跨平台部署与更新可靠性** | OpenClaw、Hermes | 覆盖 Windows 更新、Gateway 重启、Docker 依赖、Linux 桌面及自托管模型认证 |
-| **质量保障与回归验证** | OpenClaw、Hermes | OpenClaw 暴露图像 QA 断言不足；Hermes 集中修复桌面测试环境，说明测试本身也需验证有效性 |
+| **健康检查应反映真实处理能力** | OpenClaw、Hermes、ZeroClaw | OpenClaw 报告健康端点正常但任务停滞；Hermes 出现后台正常、UI 离线或状态滞后；ZeroClaw 提议将镜像测试从 `/health` 延伸至 webhook 实际交互 |
+| **消息交付与会话一致性** | OpenClaw、Hermes、ZeroClaw | OpenClaw 关注通知丢失、重启重复执行；Hermes 关注 Slack 重复回复、失效会话绑定；ZeroClaw 推进审批回复交付前捕获或持久化 |
+| **权限与调用主体可追溯** | OpenClaw、Hermes、ZeroClaw | OpenClaw 涉及导出路径、MCP 授权和实际投递目标；Hermes 请求宿主确认的调用主体并改进插件审核；ZeroClaw 强化审批归属和敏感路径限制 |
+| **长期任务可停止、可纠正、可恢复** | OpenClaw、Hermes | OpenClaw 关注 watchdog、异常退出与重启恢复；Hermes 提出 `/loop` 纠正投递、Cron 熔断及语音打断修复 |
+| **控制不必要的资源与模型开销** | NanoBot、NanoClaw、OpenClaw | NanoBot 请求固定脚本不经过 LLM；NanoClaw 限制日志缓存；OpenClaw 提交减少默认上下文与查询开销的优化 |
+| **交互性能与基础体验** | NanoBot、Hermes、OpenClaw | 分别涉及 WebUI 渲染、长草稿与桌面状态显示、iOS 历史消息扫描 |
 
-**共同逻辑：**智能体不仅要“能做事”，还必须知道自己处于什么状态、获得了什么权限，以及中断后如何恢复。
+这些方向的共同点是：**智能体的价值越来越取决于执行链路是否可信，而不只是模型能否生成正确答案。**
 
 ## 5. 差异化定位分析
 
-以下仅依据当日变更推断，不作为完整产品定位。
+以下定位依据当天可见工作推断，不是对项目完整能力的排名。
 
-| 维度 | OpenClaw | Hermes Agent | ZeroClaw |
+| 项目 | 功能侧重 | 更匹配的用户/场景 | 可见架构特征与取舍 |
 |---|---|---|---|
-| **功能侧重** | 多渠道执行、插件连接、多智能体协作可见性 | 桌面体验、Gateway 运维、技能与记忆插件 | 会话上下文、历史 authority、SOP 诊断 |
-| **体现出的用户场景** | 通过聊天连接应用、调度任务和控制宿主机 | 桌面与消息平台并用、多 Profile、技能管理 | 通过 daemon、CLI、ACP、worker 运行与集成 |
-| **架构关注点** | Gateway、消息路由、插件权限、节点执行与恢复 | 桌面测试体系、Gateway 状态、上下文压缩及插件目录治理 | 内核端口适配、异步边界来源传递、配置快照和 turn lease |
-| **主要验证重点** | 渠道策略一致性、停止能力、授权与写入边界 | 输入阅读体验、重启恢复、更新路径及附件传输 | 大规模重构的生命周期与上下文一致性 |
+| **OpenClaw** | 多通道助手、会话协作、自动化与运维治理 | 需要长期运行、多入口和复杂任务的重度用户、集成开发者 | Gateway、持久化状态与多端协作紧密耦合；覆盖广，但恢复和权限一致性验证成本高 |
+| **Hermes** | 桌面/Web 产品化、多 profile、长期任务 | 需要图形界面、多配置切换及 CLI/消息入口协同的用户 | 执行向共享 Gateway 收敛；有利于统一路径，但需处理 profile 隔离、路由和 UI 状态同步 |
+| **ZeroClaw** | 多入口人工审批与安全治理 | 重视审批留痕、通道集成和敏感文件边界的部署者 | RPC、WebSocket、消息通道共享审批处理方向明确；依赖链较长，需整体回归 |
+| **NanoBot** | 自动化执行效率与 WebUI 性能 | 有固定监控脚本、轻交互需求的用户 | 显现确定性任务与模型任务分流的需求；当前仍是需求，不能视为既有能力 |
+| **NanoClaw** | OpenCode 集成运行可靠性 | 使用相关集成、关注长时间容器运行的用户 | 当日改动针对子进程输出管理；无法据单一 PR 推断整体架构优劣 |
 
-其余 10 个项目缺少当日变更信息，**不宜根据名称或“零活动”推断功能、目标用户或架构优劣**。
+其余 8 个项目无当日动态，**不宜仅凭名称或零活动记录补充技术定位**。
 
 ## 6. 社区热度与成熟度
 
 ### 活跃度分层
 
-- **高活动量、广范围质量收敛：OpenClaw。**功能推进与稳定性修复并行，重点观察待审补丁能否完成验证并进入版本。
-- **活跃迭代、桌面与运维质量巩固：Hermes Agent。**桌面重设计后的回归、测试环境修复与 Gateway 恢复问题较集中。
-- **较低更新量、底层架构整合：ZeroClaw。**仅 3 条 PR，但两项为 XL；不能仅凭数量低估改动规模，也不能据此判断社区活跃程度。
-- **单日观察不足：其余 10 个项目。**需要更长窗口才能区分发布周期、维护节奏与潜在停滞。
+- **高活跃：OpenClaw、Hermes。**  
+  前者呈现明显的质量巩固特征；后者处于架构整合、产品重构和稳定性修复并行阶段。
+- **主题集中型活跃：ZeroClaw。**  
+  9 条 PR 中，6 条属于同一作者的审批堆叠系列，不能等同于 9 项独立功能或广泛社区参与。
+- **低量聚焦型：NanoBot、NanoClaw。**  
+  有具体需求或修复，但不足以评估评审效率、贡献者广度和持续交付能力。
+- **静默观察组：其余 8 个项目。**  
+  单日无活动，只能说明该窗口未出现可见更新。
 
-### 热度与成熟度的判断边界
+### 成熟度判断：问题暴露深度与交付成熟度要分开
 
-现有 Issue 评论和点赞极少，PR 评论数缺失，因此**可以比较开发活动，不能可靠比较讨论热度**。同时，没有足够的合并时长、回归率、发布频率和用户复验数据，无法给出可信的整体成熟度排名。
+OpenClaw 和 Hermes 的反馈已深入重启竞态、多入口路由、持久化收尾和状态同步，说明存在较复杂的使用场景；**这既是工程深度信号，也是运行风险信号**，不能简单解释为更成熟或更不稳定。
 
-对选型而言，应优先查看：**关键故障是否有恢复路径、修复是否进入明确版本、安全边界是否有测试、升级结果是否可验证**，而非单看 PR 数量。
+当前主要缺口是“提交—评审—合并—发布”的可追踪性。所有项目均未见当日新增 Release，多项关键修复仍待审。技术选型应优先考察近期版本中的修复验证结果，而不是当天 PR 数量。
 
 ## 7. 值得关注的趋势信号
 
-### ① “可恢复”正成为自主执行的核心验收项
-OpenClaw 的中断轮次恢复与 Hermes 的重启后无限暂停，说明长期运行助手的故障恢复直接影响可用性。
+### 1. “可信执行”正在成为差异化核心
 
-**开发参考：**将重启、断网、中断与重试纳入端到端测试，明确哪些操作可以重放、哪些必须人工确认，避免重复执行副作用。
+健康正常却不处理任务、工具失败却返回成功、退出成功却未完整收尾，都说明传统进程监控不足以覆盖智能体。
 
-### ② 状态正确性本身就是产品能力
-“忙碌”“完成”“中断”“更新成功”与实际结果不一致，会迫使用户反复核验；ZeroClaw 的 SOP 告警则体现了配置解释能力的重要性。
+**开发参考：**围绕任务推进、交付结果和持久化状态设计可观测性；将“进程存活”“可接收任务”“任务实际完成”分开衡量。
 
-**开发参考：**让界面状态、API 状态与实际执行结果采用一致的状态定义，并为失败提供可操作的诊断信息。
+### 2. 模型调用应从默认路径变成有选择的能力
 
-### ③ 插件竞争从数量转向接入完成率与可信度
-OpenClaw 推进聊天内授权闭环，Hermes 推进可信等级门禁，代表两种互补要求：**容易用起来，也能判断是否值得信任**。
+NanoBot 的每分钟固定脚本场景表明，用户并不希望确定性工作都经过 LLM；OpenClaw 的工具 schema 与用量遗漏反馈，也凸显模型调用的可靠性和核算成本。
 
-**开发参考：**把安装、认证、权限校验、首次调用和失败恢复视为一个流程，而不是若干独立按钮。
+**开发参考：**明确区分脚本任务、规则任务和模型任务，并覆盖完整工具循环的成本与失败统计。
 
-### ④ 自主性越强，人工控制越不能模糊
-停止失效、单次任务重复执行、授权反复弹出与技能写入审批需求，共同指向可预测的控制机制。
+### 3. 人工审批正从确认按钮升级为可审计协议
 
-**开发参考：**优先明确取消语义、授权范围、执行超时与审计记录；被策略拦截的操作应提供安全的后续处理路径。
+ZeroClaw 的改造强调持久化、操作者归属和原始注册绑定；OpenClaw、Hermes 的扩展诉求同样要求明确调用主体及权限范围。
 
-### ⑤ 测试通过不等于用户任务正确
-图像 QA 未检查空间关系、桌面测试缺少正确运行环境，暴露出断言质量与环境真实性的双重问题。
+**开发参考：**审批应绑定具体操作、身份和有效期，并验证最终执行目标，而不只记录一次“允许”。
 
-**开发参考：**围绕任务结果建立验收测试，而不仅检查“调用成功”或“内容出现”；对消息渠道、桌面输入和重启恢复保留真实环境回归。
+### 4. 自主性增强，必须同步增强可中止与可纠错能力
+
+Hermes 的 `/loop` 纠正、Cron 熔断和语音打断，以及 OpenClaw 的恢复问题，都表明持续执行能力不能脱离控制能力单独扩展。
+
+**开发参考：**将取消、暂停、纠正、幂等恢复作为任务协议的一部分，而不是事后附加的界面功能。
+
+### 5. Gateway 统一是机会，也会集中故障影响
+
+OpenClaw 的治理重点和 Hermes 的架构收敛显示，统一执行层可以减少入口差异，但也使状态机、路由和隔离错误影响更多入口。
+
+**开发参考：**建立覆盖 CLI、Web、桌面、消息通道、多 profile、重启和异常退出的回归矩阵，并用真实任务路径验证就绪状态。
 
 ---
 
-**综合判断：**今日最明确的生态信号不是新功能爆发，而是活跃项目正在补齐“长期运行、权限可控、状态可信”的工程基础。技术决策者应重点追踪关键修复的**合并—测试—发布—用户复验**闭环，而不是把开发活动量直接视为可用性或成熟度。
+## 决策结论
+
+**OpenClaw 是本次样本中最值得关注的综合可靠性治理参照；Hermes 适合观察统一 Gateway 与多端产品化的收益和风险；ZeroClaw 在可审计审批方面提供了集中的设计样本；NanoBot、NanoClaw 则分别提示了确定性任务分流与资源有界的重要性。**
+
+对选型者而言，下一步最有价值的证据不是更多提交，而是：**关键故障能否复现、修复是否明确合并、回归是否覆盖真实使用路径，以及最终是否进入可用版本。**
 
 ---
 
@@ -262,7 +283,75 @@ OpenClaw 推进聊天内授权闭环，Hermes 推进可信等级门禁，代表�
 <details>
 <summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
 
-过去24小时无活动。
+# NanoBot 项目动态日报｜2026-12-05
+
+> 数据范围：所提供的过去 24 小时 GitHub 更新，共 1 条 Issue、1 条 PR；不代表仓库全部存量活动。
+
+## 1. 今日速览
+
+NanoBot 今日可见活跃度较低：新增 1 条功能请求、1 条待合并 PR，无 Issue 关闭、PR 合并或关闭记录，也无新版本发布。社区需求聚焦于 **Automations 直接执行定时脚本、避免不必要的 LLM 参与**，开发侧则关注 **WebUI 渲染性能优化**。两项更新分别体现了用户对自动化执行效率和交互流畅度的关注，但尚未形成已交付成果。当前样本量较小，且没有可确认的活跃讨论，不足以判断项目整体维护响应速度或长期健康趋势。
+
+## 2. 项目进展
+
+**今日没有已合并或关闭的重要 PR，进展主要处于待审阶段。**
+
+- **WebUI 性能优化已提交，尚未合并**  
+  [PR #6997：perf(webui): reduce rendering work in chat, settings, and navigation](https://github.com/HKUDS/nanobot/pull/6997)  
+  作者 Re-bin 提交了后续于 [#6989](https://github.com/HKUDS/nanobot/pull/6989) 的 WebUI 优化，覆盖聊天、设置和导航。已提供摘要明确提及：将音频电平表的逐帧更新限制在组件内部，并在浏览器支持时采用原生文本框尺寸调整能力。作者表示，优化不依赖缩短过渡动画、减少选项或改变网关行为。  
+  **进展判断：** 已形成具体待审代码，但缺少完整差异、测试结果和性能测量，暂不能量化收益，也不能视为用户已获得的改进。
+
+## 3. 社区热点
+
+今日仅有两条更新，**尚未形成可验证的高热度讨论**。
+
+| 条目 | 可见互动 | 背后诉求 |
+|---|---|---|
+| [Issue #6996：Automations 无需 LLM 直接运行定时脚本](https://github.com/HKUDS/nanobot/issues/6996) | 0 评论、0 👍 | 为确定性任务提供更直接的执行路径，减少不必要的模型参与 |
+| [PR #6997：WebUI 渲染优化](https://github.com/HKUDS/nanobot/pull/6997) | 评论数缺失、0 👍 | 在保留现有交互和功能的前提下，减少界面渲染工作 |
+
+其中，[#6996](https://github.com/HKUDS/nanobot/issues/6996) 的场景描述较具体，适合后续需求澄清；但目前没有其他用户附议，不能据此认定为广泛需求。PR 评论字段为 `undefined`，应视为数据缺失，而非零评论。
+
+## 4. Bug 与稳定性
+
+**所提供数据中没有新增的明确 Bug、崩溃或回归报告，因此无可按严重程度排序的缺陷。**
+
+- [Issue #6996](https://github.com/HKUDS/nanobot/issues/6996) 属于增强请求。用户提到“脚本失败时希望收到简短通知”，这是对目标行为的描述，不是已确认的 NanoBot 故障。
+- [PR #6997](https://github.com/HKUDS/nanobot/pull/6997) 属于性能优化，摘要未关联具体崩溃或回归，也未提供可用于评估严重程度的指标。建议审查时验证音频电平显示、文本框尺寸调整及相关交互是否保持一致。
+
+## 5. 功能请求与路线图信号
+
+### Automations 增加不经过 LLM 的脚本执行模式
+
+[Issue #6996](https://github.com/HKUDS/nanobot/issues/6996) 由 morooi 提出，其使用场景是：
+
+- 在 Docker 中运行 NanoBot；
+- 每分钟执行同一个 Python 监控脚本；
+- 大多数运行无需报告；
+- 脚本失败时只需发送简短通知。
+
+**路线图信号：** 用户希望将“确定性脚本执行”与“需要模型判断的智能体任务”区分开。这可能指向独立的脚本任务类型、按执行结果决定是否通知等设计方向，但这些是需求分析，尚非维护者承诺。
+
+**下一版本可能性：** 当前没有与该需求对应的实现 PR，无法判断是否会进入下一版本。相比之下，[WebUI 优化 #6997](https://github.com/HKUDS/nanobot/pull/6997) 已有代码提交，交付路径更明确，但仍取决于审查、测试及合并结果。
+
+## 6. 用户反馈摘要
+
+今日没有可供提炼的 Issue 评论；以下反馈仅来自 [Issue #6996 的正文摘要](https://github.com/HKUDS/nanobot/issues/6996)：
+
+- **真实场景：** Docker 部署下的高频、固定逻辑监控任务，执行频率为每分钟一次。
+- **核心痛点：** 任务只是运行同一个 Python 脚本，用户不希望每次调度都依赖 LLM。
+- **通知偏好：** 正常运行保持安静，失败时给出简短提示，便于人工排查。
+- **反馈边界：** 用户没有提供模型成本、延迟或失败率数据，也未表达对项目整体的满意度，不宜进一步推断。
+
+## 7. 待处理积压
+
+**当前数据无法识别长期未响应的积压事项。** 两条记录均在今日创建和更新，不应归类为长期积压。
+
+| 待处理事项 | 建议关注点 |
+|---|---|
+| [Issue #6996](https://github.com/HKUDS/nanobot/issues/6996) | 澄清脚本运行环境、失败判定、超时和通知规则，以及容器内执行的安全边界 |
+| [PR #6997](https://github.com/HKUDS/nanobot/pull/6997) | 核查与前序优化的关系，补充可复现的性能对比，并验证原生文本框尺寸调整的兼容性 |
+
+**健康度结论：** 今日呈现“小规模、方向明确”的需求与开发活动，重点是自动化执行效率和前端性能；但缺少合并成果、讨论数据及历史响应记录，尚不足以评价长期维护质量。
 
 </details>
 
@@ -270,115 +359,116 @@ OpenClaw 推进聊天内授权闭环，Hermes 推进可信等级门禁，代表�
 <summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
 
 # Hermes Agent 项目动态日报
-**日期：2026-12-05｜统计窗口：过去 24 小时**
-
-> 数据口径：本日报依据提供的 9 条 Issue 和 20 条 PR 明细撰写；PR 更新总量为 25 条，其余 5 条未提供明细。`CLOSED` 不等于已合并；PR 评论数为 `undefined`，不能据此判断讨论热度。
+**日期：2026-12-05｜统计窗口：过去 24 小时**  
+**项目：[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)**
 
 ## 1. 今日速览
 
-今日共有 **9 条 Issue 更新、25 条 PR 更新**，其中 8 条 Issue 仍开放、19 条 PR 待合并，项目开发活动较密集，但交付效果仍需结合后续合并与测试结果判断。工作重点明显偏向**桌面重设计后的体验与测试修复、Gateway 更新和会话恢复可靠性**，而非大规模新增功能，代表条目包括 [#164399](https://github.com/NousResearch/hermes-agent/issues/164399)、[#164405](https://github.com/NousResearch/hermes-agent/issues/164405) 和 [#164403](https://github.com/NousResearch/hermes-agent/pull/164403)。生态侧继续推进记忆插件接入与目录可信度治理，见 [#164420](https://github.com/NousResearch/hermes-agent/pull/164420)、[#164397](https://github.com/NousResearch/hermes-agent/pull/164397)。**今日无新版本发布**；整体呈现“迭代活跃、稳定性收敛压力仍在”的状态。
+过去 24 小时共有 **19 条 Issue 更新**（17 条新开/活跃、2 条关闭）和 **50 条 PR 更新**（44 条待合并、6 条已合并/关闭），项目开发活跃度较高，今日无新版本发布。工作重点集中在 **Desktop/Portal 界面重构、多配置档案共享 Gateway，以及会话与工具执行一致性**。部分当天报告的问题已出现对应修复 PR，但桌面崩溃、外部消息接入失败、语音打断和会话路由异常仍需重点关注。整体呈现“快速迭代、集中补稳定性”的状态；由于仅展示了 20 条 PR，且评论数据缺失，无法完整判断合并吞吐和评审健康度。
 
 ## 2. 项目进展
 
-### 已关闭的重要 PR：以测试环境修复为主
+### 已确认合并：独立聊天进一步统一到 Gateway
 
-| 条目 | 推进内容 | 状态解读 |
-|---|---|---|
-| [#164404：7 组桌面 DOM 测试切回 jsdom](https://github.com/NousResearch/hermes-agent/pull/164404) | 针对桌面测试缺失浏览器环境导致的 24 项失败，恢复所需的模拟浏览器环境。 | **已关闭，未确认合并**；属于开发流水线修复，不是直接面向用户的功能交付。 |
-| [#164409：4 组 ui-node 测试使用 jsdom](https://github.com/NousResearch/hermes-agent/pull/164409) | 处理 `window/document` 缺失，以及异常测试对共享 worker 的连带影响。 | **已关闭，未确认合并**；与上一项同属桌面测试环境修复，不能据此断言主分支 CI 已恢复。 |
-| [#164398：可信插件等级门禁探针](https://github.com/NousResearch/hermes-agent/pull/164398) | 使用虚假 verified 条目验证门禁能否阻断。 | **已关闭**；描述明确为“不合并”的测试探针，不计为功能落地。 |
+- **独立 serve/dashboard 聊天默认在 Gateway 中运行**：根据跟踪 Issue， [PR #164247](https://github.com/NousResearch/hermes-agent/pull/164247) 已于今日 **08:10 UTC** 合并，提交为 `ba07a99eda0a`。这是执行架构上的实质推进，使独立聊天入口进一步复用 Gateway。
+- 已建立 [回归跟踪 #164494](https://github.com/NousResearch/hermes-agent/issues/164494)。摘要在 **09:25 UTC** 的记录显示当时尚无回归记录，但不能据此认定全天无回归。
 
-**进展判断：**已展示的关闭 PR 主要围绕质量保障。更新恢复、附件传输、技能审计和插件治理等重要改动仍处于开放状态，因此今天更像是**集中提交修复与补齐工程保障**，而不是已完成一轮可确认的功能交付。
+### 已关闭：共享 Gateway 的主目录记录修复
+
+- [PR #164497](https://github.com/NousResearch/hermes-agent/pull/164497) 针对 `reload-plugins` 将宿主记录中的启动目录错误覆盖为其他 profile 目录的问题；对应 [Issue #164491](https://github.com/NousResearch/hermes-agent/issues/164491) 也已关闭。该问题会导致从原启动 profile 执行 `gateway stop` 时拒绝操作自身宿主。
+- **状态边界**：提供的数据仅标注 PR 为 `CLOSED`，没有合并字段，因此不能确认修复已经进入主分支。
+
+### 已关闭问题，但交付信息不足
+
+- Bot Chat 历史记录将 `[SILENT]` 渲染成普通消息气泡的 [Issue #164428](https://github.com/NousResearch/hermes-agent/issues/164428) 已关闭。它影响 Desktop、Webapp 和移动端的历史阅读体验；当前未提供关联修复或关闭原因。
+
+**进展判断：** 今日有明确的架构整合成果，但展示范围内的大多数修复仍处于 OPEN。应区分“已有解决方案”与“已合并、已发布”，暂不宜把这些修复视为用户已可获得的改进。
 
 ## 3. 社区热点
 
-现有数据不足以给出可靠的“讨论热度榜”：Issue 仅 [#164416](https://github.com/NousResearch/hermes-agent/issues/164416) 有 1 条评论，其余均为 0；所有条目 👍 均为 0，PR 评论数缺失。以下按问题集中度和影响范围归纳热点，**不代表互动量排名**。
+> Issue 评论量整体较低，最高为 3 条；PR 评论字段均为 `undefined`，不能据此进行讨论热度排名。
 
-- **Gateway 的状态可信度与重启连续性。**  
-  [#164416](https://github.com/NousResearch/hermes-agent/issues/164416) 报告任务结束后仍显示忙碌；[#164405](https://github.com/NousResearch/hermes-agent/issues/164405) 则指出重启中断执行后，会话可能一直暂停。背后的共同诉求是：长期运行的个人助手需要准确呈现状态，并能在服务重启后恢复可用。
+| 议题 | 可见互动 | 背后的诉求 |
+|---|---:|---|
+| [#164422：向既有 `/loop` 唤醒投递带隔离保障的纠正指令](https://github.com/NousResearch/hermes-agent/issues/164422) | 3 评论 | 外部监督器希望在下一次唤醒前可靠纠正任务，避免竞态使控制指令退化为普通 FIFO 消息。 |
+| [#164430：长草稿被输入框裁切，无法滚动](https://github.com/NousResearch/hermes-agent/issues/164430) | 2 评论、👍 1 | Portal 重构不能牺牲长提示词编辑这一基础体验，是今日可见反应最多的问题。 |
+| [#164438：应用新建 profile 拒绝外部本地轮次](https://github.com/NousResearch/hermes-agent/issues/164438) | 1 评论 | 多 profile 用户需要 CLI、DM 与应用内入口保持一致；无日志失败也使排障困难。 |
+| [#164428：`[SILENT]` 历史气泡](https://github.com/NousResearch/hermes-agent/issues/164428) | 1 评论，已关闭 | 用户希望协议层的静默控制标记不泄漏到聊天展示层。 |
 
-- **桌面重设计进入细节与回归收敛阶段。**  
-  输入法预编辑与占位文字重叠、状态栏遮挡消息、标签栏密度不统一分别见 [#164399](https://github.com/NousResearch/hermes-agent/issues/164399)、[#164417](https://github.com/NousResearch/hermes-agent/issues/164417)、[#164402](https://github.com/NousResearch/hermes-agent/issues/164402)。需求重点不是“更多界面元素”，而是输入、阅读和布局的一致可靠。
-
-- **插件生态扩张伴随信任治理。**  
-  本地 SQLite 记忆提供商 Teresis 的目录接入 [#164420](https://github.com/NousResearch/hermes-agent/pull/164420)，与 verified/official 等级审批门禁 [#164397](https://github.com/NousResearch/hermes-agent/pull/164397) 同时推进，说明插件可选性与可信标识管理正在并行建设。
+这些热点并非大规模讨论，而是集中反映了 **长期任务可控性、跨入口一致性和基础交互可靠性**。
 
 ## 4. Bug 与稳定性
 
-以下按已标注优先级及实际影响排序；“未见 fix PR”仅指本次提供的数据中未发现。
+以下按潜在用户影响排序；**不是官方严重等级重标定**。主要问题均被标为 P2，未见 P0/P1。
 
-### P2：优先关注会话可用性与核心交互
+### 高影响：崩溃、无法使用或错误提交
 
-| 问题 | 影响与状态 | Fix PR |
+| 问题 | 影响 | 修复状态 |
 |---|---|---|
-| [#164405：Gateway 重启后会话无限暂停](https://github.com/NousResearch/hermes-agent/issues/164405) | 执行中的用户回合被中断后，`unknown_execution` 防护使输入队列暂停，需要 `/discard` 或 CLI 操作；影响 Discord 等消息平台的持续使用。**开放**。 | 未见对应 PR |
-| [#164399：桌面 IME 预编辑文字重叠](https://github.com/NousResearch/hermes-agent/issues/164399) | 占位提示未及时消失，影响中文等输入法的输入可读性。**开放**。 | 未见对应 PR |
-| [#164417：状态栏遮挡末尾消息或工具调用](https://github.com/NousResearch/hermes-agent/issues/164417) | Subagents、Background 状态栏叠加时裁切聊天底部内容。**开放**。 | 未见对应 PR |
-| [#164416：任务结束后 Gateway 仍显示忙碌](https://github.com/NousResearch/hermes-agent/issues/164416) | `/api/status`、`gateway_state.json` 与实时控制查询不一致，削弱监控可信度。**已关闭**。 | 未提供关联修复，不能确认关闭原因 |
+| [#164503：切换视频 profile 导致 renderer 崩溃](https://github.com/NousResearch/hermes-agent/issues/164503) | `exitCode=5`，重载后回到默认 profile，阻断配置切换。摘要缺少复现正文。 | 展示数据中未见对应 PR |
+| [#164438：新建 profile 拒绝外部本地请求](https://github.com/NousResearch/hermes-agent/issues/164438) | `chat -Q`、DM delivery 直接进入 `terminal/failed` 且无日志；cron、应用和 native 路径不受影响。 | 未见对应 PR |
+| [#164424：Gateway 正常但 Desktop 显示离线](https://github.com/NousResearch/hermes-agent/issues/164424) | Windows 10 上连接状态失真；启动未完成时 Reconnect 无效果。 | 未见对应 PR |
+| [#164425：Bot Chat 永久固定到失效会话](https://github.com/NousResearch/hermes-agent/issues/164425) | `/new`、重启和清理 UI 存储后仍无法恢复；涉及会话重置后的路由。 | [修复 PR #164490](https://github.com/NousResearch/hermes-agent/pull/164490) **OPEN** |
+| [#164446：免提语音无法可靠打断，背景视频可提交轮次](https://github.com/NousResearch/hermes-agent/issues/164446) | 同时影响播放取消和输入可信度，存在非预期触发风险。 | [修复 PR #164502](https://github.com/NousResearch/hermes-agent/pull/164502) **OPEN** |
 
-### 已有开放修复 PR 的重点问题
+### 中高影响：重复投递、工具受阻与渲染异常
 
-- **更新与部署可靠性：**  
-  [#164403](https://github.com/NousResearch/hermes-agent/pull/164403) 修正更新后裸 Gateway 的重放启动目录；[#164419](https://github.com/NousResearch/hermes-agent/pull/164419) 避免把 dashboard/serve 服务误当成应出现在 fleet 检查中的 Gateway；[#164408](https://github.com/NousResearch/hermes-agent/pull/164408) 将锁定版本的 pnpm 放入 Docker 运行时镜像，处理镜像自检缺依赖问题。**均待合并**。
+| 问题 | 影响 | 修复状态 |
+|---|---|---|
+| [#164508：Gateway 启动后首轮 Slack 回复偶发重复](https://github.com/NousResearch/hermes-agent/issues/164508) | 在关闭 streaming、启用 delivery ledger 的配置下仍出现重复最终回复。 | 未见对应 PR |
+| [#164504：computer_use 拒绝输入](https://github.com/NousResearch/hermes-agent/issues/164504) | 上一轮截图可能触发过期令牌错误，提示还引用 Hermes 未暴露的底层工具。 | 未见对应 PR；摘要信息有限 |
+| [#164458：按消息 ID 查询引发瞬时渲染竞态](https://github.com/NousResearch/hermes-agent/issues/164458) | 现有错误边界未识别新的 `Key-not-found` 错误形式。 | [修复 PR #164512](https://github.com/NousResearch/hermes-agent/pull/164512) **OPEN** |
+| [#164430：长草稿无法滚动](https://github.com/NousResearch/hermes-agent/issues/164430) | 超过约 240px 高度后内容被裁切，长文本编辑受阻。 | 未见对应 PR |
 
-- **上下文压缩正确性：**  
-  [#164415](https://github.com/NousResearch/hermes-agent/pull/164415) 修复回合间压缩产生的内部标记被显示、并被模型当作用户消息的问题；[#164418](https://github.com/NousResearch/hermes-agent/pull/164418) 拟将 Codex 目录不可达时 GPT-6.1 Sol 的内置窗口回退值从 272K 调整为 PR 所述的 500K，以避免过早压缩。**均待合并**。
+### 较低影响：状态展示偏差
 
-- **进程与开发环境：**  
-  [#164412](https://github.com/NousResearch/hermes-agent/pull/164412) 处理 scratch 清理子进程残留为僵尸进程；[#164406](https://github.com/NousResearch/hermes-agent/pull/164406) 修复 worktree 下桌面 pre-push 检查的 `ENOBUFS` 失败。**均为 P2、待合并**。
+- [#164451](https://github.com/NousResearch/hermes-agent/issues/164451)：`/goal resume` 已成功激活任务，但 Desktop 仍显示 **Goal blocked**。报告明确指出这是展示问题，不代表调度器仍被阻塞；未见对应修复 PR。
+- [#164496](https://github.com/NousResearch/hermes-agent/issues/164496)：侧栏分支会话的运行/未读状态点被裁切；未见对应修复 PR。
 
-- **消息平台附件可靠性：**  
-  [#164396](https://github.com/NousResearch/hermes-agent/pull/164396) 为 Discord 上传中途断连增加重试；[#164407](https://github.com/NousResearch/hermes-agent/pull/164407) 让 Slack/Discord 超限附件不再对 Agent“静默消失”，而是提供明确提示。**均待合并**。
+### 其他值得验证的修复候选
 
-### P3：体验与边界条件
-
-- [#164402](https://github.com/NousResearch/hermes-agent/issues/164402)：分屏标签栏 28px、非分屏聊天栏 48px，布局密度不一致；**未见对应修复 PR**。
-- [#164411](https://github.com/NousResearch/hermes-agent/pull/164411)：Windows 更新进程 PID 被复用时，更新标记可能未清除；**已有开放修复 PR**。
-- [#164414](https://github.com/NousResearch/hermes-agent/pull/164414)：将桌面占位示例轮换从 3.2 秒放慢至 9.6 秒；属于降低视觉干扰的调整，**不能视为 IME 重叠问题的修复**。
+- [PR #164513](https://github.com/NousResearch/hermes-agent/pull/164513)：让 Gateway 聊天中的脚本与相对文件路径跟随终端 `cd`，减少工具在错误目录操作的风险，当前 **OPEN**。
+- [PR #164509](https://github.com/NousResearch/hermes-agent/pull/164509)：Gateway 重启后重新关联存活的沙箱屏幕，当前 **OPEN**。
+- [PR #164495](https://github.com/NousResearch/hermes-agent/pull/164495)：Kanban 配置优先回退读取 profile `.env`，避免任务落到默认看板，当前 **OPEN**。
 
 ## 5. 功能请求与路线图信号
 
-| 方向 | 需求与价值 | 近期落地信号 |
-|---|---|---|
-| 跨 Profile 调度管理 | [#164393](https://github.com/NousResearch/hermes-agent/issues/164393)：经授权列出、暂停和恢复其他 Profile 的定时任务，支持“协调者 Profile”场景。 | 未见实现 PR，仍是需求信号。 |
-| 外部内容接触记录 | [#164392](https://github.com/NousResearch/hermes-agent/issues/164392)：在会话层记录读取过外部内容，并跨压缩保留、供插件和记忆使用。 | 涉及会话、压缩与安全边界，未见实现 PR。 |
-| 技能写入审批暂存 | [#164391](https://github.com/NousResearch/hermes-agent/issues/164391)：写入被锁或策略拒绝后保留为待审批提案，避免经验丢失。 | 未见直接实现；[#164400](https://github.com/NousResearch/hermes-agent/pull/164400) 的审计结果持久化属于相邻治理改进，并非该功能实现。 |
-| Windows 原生 xurl 技能 | [#164394](https://github.com/NousResearch/hermes-agent/issues/164394)：补齐平台支持，减少用户在技能体系外自行下载二进制的需要。 | 先前方案曾关闭未合并，本批次无新实现 PR。 |
-| iMessage 轻量反馈 | [#164401](https://github.com/NousResearch/hermes-agent/pull/164401)：让 Agent 接收用户对其消息的 BlueBubbles tapback，支持更自然的确认交互。 | 已有开放 PR，比纯需求更接近交付。 |
-| 记忆插件与目录治理 | [#164420](https://github.com/NousResearch/hermes-agent/pull/164420) 接入 Teresis；[#164413](https://github.com/NousResearch/hermes-agent/pull/164413) 更新 Qdrant 插件固定提交；[#164397](https://github.com/NousResearch/hermes-agent/pull/164397) 收紧可信等级审批。 | 均已有 PR，但不能据此承诺进入下一版本。 |
+### 用户提出的新需求
+
+- **可靠监督长周期任务**：[Issue #164422](https://github.com/NousResearch/hermes-agent/issues/164422) 请求为 `/loop` 增加持久、受隔离约束的纠正投递机制。尚未看到对应 PR，反映多智能体监督能力的需求。
+- **Cron 故障熔断**：[Issue #164449](https://github.com/NousResearch/hermes-agent/issues/164449) 提议连续失败 3 次后原子暂停任务，保留首次失败时间并暴露运行后失败钩子。现有机制只是提示检查，尚未自动停止；未见对应 PR。
+- **不污染主上下文的旁路聊天**：[Issue #164432](https://github.com/NousResearch/hermes-agent/issues/164432) 希望在读取主会话的同时提问、总结或尝试替代方案，但不写回主线程；未见对应 PR。
+- **更清晰的扩展接口**：[Issue #164487](https://github.com/NousResearch/hermes-agent/issues/164487) 请求中间件获得已解析的 provider 身份；[Issue #164427](https://github.com/NousResearch/hermes-agent/issues/164427) 请求原生命令读取由宿主确认的调用主体信息。两者都指向插件行为可预测性与权限边界，尚无可见实现 PR。
+
+### 已有 PR，较接近后续交付的方向
+
+- **Portal 产品化重构**：Agent Overview、选择面板、即时保存和 Chats Select 模式见 [PR #164498](https://github.com/NousResearch/hermes-agent/pull/164498)；Messaging 连接页卡片化见 [PR #164492](https://github.com/NousResearch/hermes-agent/pull/164492)。均为 OPEN，是较明确的界面路线图信号。
+- **插件审核治理**：[PR #164499](https://github.com/NousResearch/hermes-agent/pull/164499) 允许维护者针对插件固定提交中已审查的扫描发现设置精确例外，在误报处理与安全约束之间寻找平衡。
+- **接入便利性**：[PR #164515](https://github.com/NousResearch/hermes-agent/pull/164515) 改善 MCP 设备登录链接展示；[PR #164514](https://github.com/NousResearch/hermes-agent/pull/164514) 更新 Android 桥接插件固定版本至 FlipsiBridge v0.20.0。
+
+**判断：** 已有 OPEN PR 的界面、接入和修复工作，比仅处于 Issue 阶段的需求更接近交付，但目前没有发布计划或合并承诺，不能确定会进入下一版本。
 
 ## 6. 用户反馈摘要
 
-**未提供评论正文，因此以下来自 Issue 描述，而非评论内容或情绪统计。**
+**数据限制：未提供评论正文。以下提炼自 Issue 描述，不能视为评论共识或满意度调查。**
 
-- **无人值守运维需要“状态准确、故障可恢复”。** NixOS/systemd 用户发现任务结束后状态仍忙碌；消息平台用户则遇到重启后必须手动解除暂停。两者都暴露出后台运行与用户可感知状态之间的落差。  
-  来源：[#164416](https://github.com/NousResearch/hermes-agent/issues/164416)、[#164405](https://github.com/NousResearch/hermes-agent/issues/164405)。
+- **多 profile 重度使用者最在意入口一致性。** Windows 用户报告了共享 Gateway 下 13 个本地 profile 的 Bot Chat 路由问题；另有用户遇到应用内可运行、外部 CLI/DM 却失败的差异。见 [#164425](https://github.com/NousResearch/hermes-agent/issues/164425)、[#164438](https://github.com/NousResearch/hermes-agent/issues/164438)。
+- **“系统还活着，但界面说不可用”会显著增加排障成本。** 离线状态误报和 Goal 状态滞后说明，后台实际状态与 UI 展示需要更可靠同步。见 [#164424](https://github.com/NousResearch/hermes-agent/issues/164424)、[#164451](https://github.com/NousResearch/hermes-agent/issues/164451)。
+- **用户希望长期运行的助手既能自动执行，也能及时停止。** 语音打断、Cron 熔断和 `/loop` 纠正需求共同强调可中止、可纠错的重要性。见 [#164446](https://github.com/NousResearch/hermes-agent/issues/164446)、[#164449](https://github.com/NousResearch/hermes-agent/issues/164449)、[#164422](https://github.com/NousResearch/hermes-agent/issues/164422)。
+- **缺少可验证的正向反馈。** 当前材料以缺陷与需求报告为主，不能推断总体满意或不满意比例。
 
-- **桌面用户对基础输入和阅读体验更敏感。** IME 重叠与内容遮挡直接影响日常操作，优先级应高于纯视觉微调。  
-  来源：[#164399](https://github.com/NousResearch/hermes-agent/issues/164399)、[#164417](https://github.com/NousResearch/hermes-agent/issues/164417)。
+## 7. 待处理积压与维护建议
 
-- **多 Profile、技能学习等进阶使用方式正在提出治理需求。** 用户既希望集中协调任务，也希望被策略拦截的学习成果不被直接丢弃，体现出“保留自动化能力，同时增加授权与审批”的诉求。  
-  来源：[#164393](https://github.com/NousResearch/hermes-agent/issues/164393)、[#164391](https://github.com/NousResearch/hermes-agent/issues/164391)。
+**无法确认长期积压。** 展示的 Issue 和 PR 均创建于今日，没有历史等待时间、评审记录或维护者响应数据；44 条待合并也是本统计窗口内的数量，不能等同仓库总积压。
 
-现有样本主要是缺陷和需求反馈，**不足以推断整体满意度**。
+建议优先关注以下新进入队列的事项：
 
-## 7. 待处理积压与维护提醒
+1. **先补关键故障的可诊断性与修复入口**：新 profile 外部请求无日志失败 [#164438](https://github.com/NousResearch/hermes-agent/issues/164438)、Desktop 崩溃 [#164503](https://github.com/NousResearch/hermes-agent/issues/164503)、连接状态失真 [#164424](https://github.com/NousResearch/hermes-agent/issues/164424)。展示数据中均未见对应 fix PR。
+2. **优先评审恢复核心交互的补丁**：会话重置路由 [#164490](https://github.com/NousResearch/hermes-agent/pull/164490)、语音打断 [#164502](https://github.com/NousResearch/hermes-agent/pull/164502)、消息渲染竞态 [#164512](https://github.com/NousResearch/hermes-agent/pull/164512)。建议评审时验证复现路径与回归测试。
+3. **围绕 Gateway 默认化建立验证矩阵**：持续更新 [#164494](https://github.com/NousResearch/hermes-agent/issues/164494)，覆盖 serve/dashboard、CLI、DM、多 profile、相对路径和重启恢复，避免分散修复遗漏共同路径。
+4. **补齐关闭到发布的可追踪信息**：对 [#164497](https://github.com/NousResearch/hermes-agent/pull/164497) 和 [#164428](https://github.com/NousResearch/hermes-agent/issues/164428) 明确合并提交或关闭原因，帮助用户判断是否需要升级。
 
-本次展示条目均在当天创建，**无法识别长期未响应积压，也不能计算平均响应或关闭时长**。建议优先跟踪以下当日待办：
-
-1. **先为会话暂停问题给出维护者回应与恢复指引。**  
-   [#164405](https://github.com/NousResearch/hermes-agent/issues/164405) 影响消息平台持续可用性，当前 0 评论、未见对应修复。
-
-2. **为桌面两项 P2 回归建立明确修复关联。**  
-   [#164399](https://github.com/NousResearch/hermes-agent/issues/164399)、[#164417](https://github.com/NousResearch/hermes-agent/issues/164417) 均直接影响核心交互，当前未见 fix PR。
-
-3. **核实已关闭测试修复的最终去向。**  
-   对 [#164404](https://github.com/NousResearch/hermes-agent/pull/164404)、[#164409](https://github.com/NousResearch/hermes-agent/pull/164409) 应补充合并、替代或关闭原因，并以 CI 结果确认问题是否真正收敛。
-
-4. **集中验证更新恢复与部署修复。**  
-   [#164403](https://github.com/NousResearch/hermes-agent/pull/164403)、[#164419](https://github.com/NousResearch/hermes-agent/pull/164419)、[#164408](https://github.com/NousResearch/hermes-agent/pull/164408) 分别覆盖重启路径、健康检查与运行时依赖，适合纳入一轮升级回归验证。
-
-**综合评估：开发活跃度较高，但稳定性仍处于收敛期。后续最值得观察的是会话恢复问题能否获得明确处理，以及当前开放修复能否转化为可验证、可发布的成果。**
+**健康度结论：开发活跃、修复响应有积极信号，但稳定性压力明显。下一阶段最重要的不是继续增加改动数量，而是让关键修复完成评审、回归验证并形成可追踪的发布交付。**
 
 </details>
 
@@ -392,7 +482,71 @@ OpenClaw 推进聊天内授权闭环，Hermes 推进可信等级门禁，代表�
 <details>
 <summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
 
-过去24小时无活动。
+# NanoClaw 项目动态日报
+**日期：2026-12-05｜统计范围：过去 24 小时**
+
+## 1. 今日速览
+
+今日 NanoClaw 活跃度较低：仅有 **1 条 PR 更新**，无 Issue 更新、无 PR 合并或关闭，也无新版本发布。唯一更新是修复 OpenCode 服务启动过程中输出缓存无界增长的问题，关注点集中在资源使用与长期运行稳定性。该修复仍处于待合并状态，尚不能视为已交付。当前数据没有显示新增社区反馈，但不足以据此判断项目整体健康度或维护响应速度。
+
+项目入口：[qwibitai/nanoclaw](https://github.com/qwibitai/nanoclaw)
+
+## 2. 项目进展
+
+### OpenCode 输出缓存修复进入待审阶段
+- **PR：**[#4637 — fix(add-opencode): bound the startup output kept by spawnOpencodeServer](https://github.com/nanocoai/nanoclaw/pull/4637)
+- **作者：**KevinXuxuxu
+- **状态：**OPEN；今日创建并更新。
+- **改动目标：**停止在容器整个生命周期内持续缓存 OpenCode 服务的全部输出，为启动阶段保留的输出设置边界。
+- **问题背景：**根据 PR 摘要，`spawnOpencodeServer()` 会将 stdout/stderr 持续追加至一个字符串，并在每次收到输出块时重新切分整个字符串。
+- **推进程度：**今日形成了明确的稳定性修复提案，但**没有已合并或关闭的 PR**，实际交付仍取决于后续审查、测试与合并。
+
+## 3. 社区热点
+
+今日唯一可观察到的议题是 [PR #4637](https://github.com/nanocoai/nanoclaw/pull/4637)，其背后的诉求是：**避免启动诊断逻辑变成长时间运行服务的持续资源负担**。
+
+- **👍 反应：**0。
+- **评论数：**数据字段为 `undefined`，无法判断实际讨论量，不应视为 0 条。
+- **热度判断：**只能将其列为今日唯一活跃议题，暂无证据表明它已形成广泛社区讨论。
+
+## 4. Bug 与稳定性
+
+### 优先关注：OpenCode 服务输出缓存无界增长
+**来源与修复：**[PR #4637](https://github.com/nanocoai/nanoclaw/pull/4637)，已有 fix PR，尚未合并。
+
+| 维度 | 判断 |
+|---|---|
+| 问题机制 | 持续累积服务 stdout/stderr，并反复处理整个已累积字符串 |
+| 潜在影响 | 长时间运行或日志量较大时，可能增加内存占用与字符串处理开销 |
+| 严重程度 | **中等风险，待验证**；现有数据未提供资源测量、崩溃记录或受影响范围 |
+| 修复方向 | 限制启动阶段保留的服务输出，避免全生命周期无界缓存 |
+| 建议验证 | 大量输出下缓存是否有界、启动失败信息是否仍完整可用，以及启动完成后是否停止不必要的输出累积 |
+
+今日没有新增 Bug Issue，也没有可确认的崩溃或回归报告。上述风险来自 PR 描述，**不等同于已经发生的生产事故**。
+
+## 5. 功能请求与路线图信号
+
+今日没有新功能请求。唯一明确的开发信号来自 [PR #4637](https://github.com/nanocoai/nanoclaw/pull/4637)：维护工作正在触及 **OpenCode 集成的资源边界与长期运行可靠性**，而非新增用户功能。
+
+该修复是后续版本的候选变更，但当前没有合并记录、发布计划或里程碑信息，不能确认会进入下一版本。
+
+## 6. 用户反馈摘要
+
+过去 24 小时没有 Issue 更新，也未提供可分析的 Issue 评论，因此**无法提炼真实用户的使用场景、满意度或不满反馈**。
+
+[PR #4637](https://github.com/nanocoai/nanoclaw/pull/4637) 体现的是贡献者发现的工程问题，不能直接作为用户投诉或普遍痛点的证据。
+
+## 7. 待处理积压
+
+现有数据仅覆盖过去 24 小时，无法识别长期未响应的重要 Issue 或 PR。
+
+当前可跟进事项是 [PR #4637](https://github.com/nanocoai/nanoclaw/pull/4637)：建议维护者关注输出缓存边界、启动异常诊断信息保留，以及相关测试覆盖。该 PR 今日才创建，**不属于长期积压**。
+
+---
+
+**健康度结论：**今日呈现“低活跃度、稳定性修复导向”的状态。已有具体修复提案，但无合并和发布成果；由于缺少历史积压、CI、审查时效与用户反馈数据，不宜进一步判断整体维护质量。
+
+*数据说明：项目名称指定仓库为 `qwibitai/nanoclaw`，但所给 PR 链接标注为 `nanocoai/nanoclaw`。本文按原始 PR 标注生成链接；两者的仓库归属或跳转关系尚未核实。*
 
 </details>
 
@@ -452,67 +606,85 @@ OpenClaw 推进聊天内授权闭环，Hermes 推进可信等级门禁，代表�
 **日期：2026-12-05**  
 **项目：[zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)**
 
-> 本日报基于提供的过去 24 小时数据。PR 摘要存在截断，评论数未提供有效值；涉及实现细节、社区热度及后续发布的判断均以此为限。
+> 数据范围：过去 24 小时的 GitHub 更新。以下仅依据所提供的 PR 标题、标签及截断摘要分析；所有 PR 均处于 OPEN 状态，评论数为 `undefined`，不能据此判断讨论热度。
 
 ## 1. 今日速览
 
-过去 24 小时，ZeroClaw 有 **3 条 PR 更新，均为当日新建且仍待合并**，没有 Issue 更新、PR 合并/关闭或新版本发布。开发工作集中于 **会话来源传递、历史记录 authority 接入，以及 SOP 运行时配置告警**，以内部架构和运维可观测性改进为主。按本次更新数量看，项目有持续开发活动，但今日尚无已合并成果可计入主线交付。社区反馈和评审活跃度暂无法判断：没有 Issue 样本，3 条 PR 的评论数均缺失、👍 均为 0。  
-相关：[项目仓库](https://github.com/zeroclaw-labs/zeroclaw) · [今日 PR](https://github.com/zeroclaw-labs/zeroclaw/pulls)
+过去 24 小时，ZeroClaw 有 **9 条 PR 更新，均为当日新建且尚未合并**；没有 Issue 更新、PR 合并/关闭或新版本发布。开发活动主要集中在**审批回复的持久化、归属绑定与多通道交付**，相关 6 个 PR 由同一作者以堆叠方式推进。其余工作涉及敏感路径访问限制、国际化模块拆分以及无 Shell 容器镜像测试。整体呈现**提交活跃、主题集中，但尚未形成合并交付**的状态；当前数据不足以评价维护响应速度及社区满意度。  
+相关链接：[审批基础 #13077](https://github.com/zeroclaw-labs/zeroclaw/pull/13077) · [安全加固 #13076](https://github.com/zeroclaw-labs/zeroclaw/pull/13076) · [容器测试 #13075](https://github.com/zeroclaw-labs/zeroclaw/pull/13075)
 
 ## 2. 项目进展
 
-**今日没有已合并或关闭的重要 PR。** 以下进展均处于提案与待审阶段，不能视为已发布能力。
+**今日没有已合并或关闭的重要 PR。** 以下属于待审进展，不代表功能已经进入主分支或发布版本。
 
-| PR | 主要进展 | 意义与当前边界 |
+| 方向 | 今日进展 | 状态与意义 |
 |---|---|---|
-| [#13074 — 将 live agent admission 适配到 history authority](https://github.com/zeroclaw-labs/zeroclaw/pull/13074) | 新增 `live_config_authority/history.rs` 适配层，将现有 agent admission 接入内核的 history authority 端口；摘要还提及释放活动 turn lease 和准入时配置快照。 | 推进会话历史访问与运行时资源生命周期的架构整合。释放逻辑的完整触发条件未在摘要中展示，需要结合完整 diff 审查。**状态：OPEN，size:XL。** |
-| [#13073 — 在 ACP 与独立 worker 中传递会话来源](https://github.com/zeroclaw-labs/zeroclaw/pull/13073) | 将 gateway 中由 generation 持有的 session source，跨两处 spawn 边界传递至 ACP 请求处理器和分离的 prompt worker；并将独立 ACP、CLI 来源绑定至现有 live configuration。 | 目标是让会话来源与配置上下文在异步执行路径中保持一致。是否修复了已发生的用户问题，现有数据未说明。**状态：OPEN，size:XL。** |
-| [#13072 — SOP 已定义但运行时禁用时发出警告](https://github.com/zeroclaw-labs/zeroclaw/pull/13072) | 当 `SopConfig::runtime_enabled()` 为 false，且解析出的 SOP 目录含至少一个带 `SOP.toml` 的目录时，为 daemon 和 `channel start` 增加告警。 | 提升“已配置 SOP、但运行时未启用”场景的可诊断性；这不是自动启用 SOP 的功能。**状态：OPEN，size:M。** |
+| 审批结果建模 | 引入类型化审批回复结果，区分带操作者归属的回复与持久化捕获错误 | OPEN；为后续审批链路改造提供基础。[#13077](https://github.com/zeroclaw-labs/zeroclaw/pull/13077) |
+| RPC / WebSocket 审批 | RPC 回复在交付前持久化；WebSocket 回复在交付前捕获，并绑定原始注册及审计能力 | OPEN；重点改善审批回复与原始操作之间的关联。[#13078](https://github.com/zeroclaw-labs/zeroclaw/pull/13078)、[#13080](https://github.com/zeroclaw-labs/zeroclaw/pull/13080) |
+| 多通道审批 | 调整注册清理逻辑、在交付前捕获结构化回复，并通过共享交付路径接入 Lark 审批 | OPEN；推进多通道审批生命周期与回复处理的一致性。[#13081](https://github.com/zeroclaw-labs/zeroclaw/pull/13081)、[#13082](https://github.com/zeroclaw-labs/zeroclaw/pull/13082)、[#13083](https://github.com/zeroclaw-labs/zeroclaw/pull/13083) |
+| 国际化模块化 | 从 `zeroclaw-runtime` 提取可独立发布的 `zeroclaw-i18n` crate | OPEN；目标是降低内部模块耦合，尚无构建或性能收益的实测数据。[#13079](https://github.com/zeroclaw-labs/zeroclaw/pull/13079) |
+| 安全与交付验证 | 扩展默认禁止访问路径，并补充无 Shell 发布镜像的 webhook 交互冒烟测试 | OPEN；分别增强文件访问边界和镜像回归检测。[#13076](https://github.com/zeroclaw-labs/zeroclaw/pull/13076)、[#13075](https://github.com/zeroclaw-labs/zeroclaw/pull/13075) |
 
-**整体推进评估：** 今日新增了两项会话架构重构提案和一项配置诊断修复，方向清晰，但主线实际交付增量仍为零。下一步主要取决于评审、测试及合并进度。
+**进展判断：** 今日主要积累了实现与评审材料，尚无可确认的主分支交付增量。审批系列存在明确的父子依赖，不能将其视作 6 项独立完成的功能。
 
 ## 3. 社区热点
 
-**无法按讨论热度排序。** 三条 PR 的评论数均显示为 `undefined`，不能等同于零评论；已知 👍 均为 0，因此也没有明显的反应热度差异。
+由于评论数缺失，且所有 PR 的 👍 均为 0，**无法选出“评论最多”或“反应最热烈”的条目**。以下按开发投入和变更集中度列出关注主题，而非社区热度排名。
 
-按技术议题，可关注两个主题：
+- **审批可追溯性与生命周期管理是最集中的开发主题。** 6 个关联 PR 覆盖类型化结果、RPC、WebSocket、多消息通道和 Lark。背后反映的工程诉求是：审批回复应关联正确的注册与审计上下文，捕获失败不应被交付流程掩盖。  
+  链接：[#13077](https://github.com/zeroclaw-labs/zeroclaw/pull/13077)、[#13078](https://github.com/zeroclaw-labs/zeroclaw/pull/13078)、[#13080](https://github.com/zeroclaw-labs/zeroclaw/pull/13080)、[#13081](https://github.com/zeroclaw-labs/zeroclaw/pull/13081)、[#13082](https://github.com/zeroclaw-labs/zeroclaw/pull/13082)、[#13083](https://github.com/zeroclaw-labs/zeroclaw/pull/13083)
 
-- **会话上下文与历史访问的一致性。** 同一作者 NiuBlibing 提交了 [#13073](https://github.com/zeroclaw-labs/zeroclaw/pull/13073) 和 [#13074](https://github.com/zeroclaw-labs/zeroclaw/pull/13074)，分别覆盖执行边界上的来源传递，以及历史 authority 的适配。两者体现了会话基础设施整合方向，但尚不能确认是否存在合并依赖。
-- **配置状态的可解释性。** joalvaradon 提交的 [#13072](https://github.com/zeroclaw-labs/zeroclaw/pull/13072) 针对 SOP 定义与运行时开关不一致的情况补充提示，反映出减少“配置存在却不生效”排查成本的工程诉求；暂无用户评论可验证其影响范围。
+- **本地文件工具的敏感数据边界。** 安全 PR 针对 Unix 凭据文件及 macOS `~/Library` 中的秘密存储路径增加默认限制，体现了“工作区可达不等于允许读取敏感文件”的防护诉求。  
+  链接：[#13076](https://github.com/zeroclaw-labs/zeroclaw/pull/13076)
+
+- **发布镜像是否真正可用，而不仅是健康检查通过。** Docker CI 提案将验证范围从 `/health` 延伸到 webhook 交互，以覆盖无 Shell 镜像的实际运行路径。  
+  链接：[#13075](https://github.com/zeroclaw-labs/zeroclaw/pull/13075)
 
 ## 4. Bug 与稳定性
 
-今日没有新增 Bug Issue，也没有崩溃、数据丢失或明确回归报告。现有数据中可识别的稳定性相关事项如下：
+今日没有新增 Bug Issue 或崩溃报告。以下按**潜在影响优先级**排列，依据为 PR 摘要，不代表已经确认的漏洞等级或事故严重程度。
 
-| 严重程度 | 问题或风险 | 修复状态 |
+| 优先级 | 问题或风险 | 修复情况 |
 |---|---|---|
-| **较低：配置诊断缺口** | SOP 定义已存在，但运行时禁用，可能使使用者难以发现 SOP 未执行的原因；数据未显示崩溃或数据损坏。 | 已有待合并 fix PR：[ #13072](https://github.com/zeroclaw-labs/zeroclaw/pull/13072)。拟通过告警改善诊断，不改变启用状态。 |
-| **未定级：重构验证关注项，非已确认 Bug** | 会话来源跨异步边界传递，以及 turn lease、配置快照生命周期调整，涉及运行时上下文管理，值得重点回归验证。 | 相关重构尚未合并：[ #13073](https://github.com/zeroclaw-labs/zeroclaw/pull/13073)、[#13074](https://github.com/zeroclaw-labs/zeroclaw/pull/13074)。不能据此断言当前版本存在故障。 |
+| 高：敏感文件访问边界 | Unix 凭据文件及 macOS 秘密存储路径需纳入默认禁止访问列表，防止目录可达时被进程内文件工具访问。未提供实际泄露案例。 | 已有待合并修复：[ #13076](https://github.com/zeroclaw-labs/zeroclaw/pull/13076) |
+| 中高：审批注册与清理关联 | 审批等待需要取消安全的注册机制，并将清理绑定至原始注册；摘要明确涉及 token 冲突处理。潜在影响是审批生命周期处理错误，具体复现与影响范围未提供。 | 已有待合并修复：[ #13081](https://github.com/zeroclaw-labs/zeroclaw/pull/13081) |
+| 中：审批回复持久化与审计关联 | 系列提案旨在交付前捕获或持久化回复，并保留类型化结果和原始审计关联，反映对失败处理与可追溯性的强化需求。 | 待合并改造：[#13077](https://github.com/zeroclaw-labs/zeroclaw/pull/13077)、[#13078](https://github.com/zeroclaw-labs/zeroclaw/pull/13078)、[#13080](https://github.com/zeroclaw-labs/zeroclaw/pull/13080) |
+| 中：无 Shell 镜像回归检测不足 | 摘要指出既有 CI 未对发布镜像执行超出 `/health` 的验证。此处是测试覆盖缺口，不能据此认定镜像当前不可用。 | 待合并测试补强：[#13075](https://github.com/zeroclaw-labs/zeroclaw/pull/13075) |
 
 ## 5. 功能请求与路线图信号
 
-今日没有用户提出的新功能 Issue，以下仅为从 PR 提炼的开发方向，**不构成官方路线图或下一版本承诺**：
+今日没有新的用户功能请求 Issue；可识别的方向来自开发者提交，**并非正式版本承诺**。
 
-- **继续整合会话基础设施。** [#13073](https://github.com/zeroclaw-labs/zeroclaw/pull/13073) 与 [#13074](https://github.com/zeroclaw-labs/zeroclaw/pull/13074) 指向来源传递、live configuration 和 history authority 之间的衔接，主要属于底层一致性建设，而非新增面向用户的功能。
-- **改善运行配置反馈。** [#13072](https://github.com/zeroclaw-labs/zeroclaw/pull/13072) 范围相对聚焦，可作为后续版本的诊断体验改进候选；但目前没有里程碑、维护者批准或发布时间信息，无法判断是否进入下一版本。
+- **跨入口统一审批处理：信号最强。** RPC、WebSocket 和消息通道的连续改造，显示审批可追溯性与处理一致性是当前重点。若依赖链顺利合并，可能成为后续版本的重要改进，但尚无发布时间信息。  
+  链接：[#13077](https://github.com/zeroclaw-labs/zeroclaw/pull/13077)、[#13078](https://github.com/zeroclaw-labs/zeroclaw/pull/13078)、[#13080](https://github.com/zeroclaw-labs/zeroclaw/pull/13080)、[#13082](https://github.com/zeroclaw-labs/zeroclaw/pull/13082)
+
+- **Lark 审批接入共享回复交付：明确的通道增强提案。** 该层依赖前序审批改造，不能视作已可用功能。  
+  链接：[#13083](https://github.com/zeroclaw-labs/zeroclaw/pull/13083)
+
+- **国际化基础设施解耦：内部架构方向。** 独立 `zeroclaw-i18n` crate 是模块拆分信号，并不意味着本次新增语言支持。  
+  链接：[#13079](https://github.com/zeroclaw-labs/zeroclaw/pull/13079)
 
 ## 6. 用户反馈摘要
 
-**今日没有可提炼的真实用户评论样本。** 提供的数据中无 Issue，PR 评论内容也未提供，因此无法可靠总结满意度、负面反馈或具体用户使用场景。  
-数据入口：[Issues](https://github.com/zeroclaw-labs/zeroclaw/issues) · [Pull Requests](https://github.com/zeroclaw-labs/zeroclaw/pulls)
+**本日无法提炼可验证的真实用户反馈。** 数据中没有 Issue 或 Issue 评论，PR 评论数也不可用，因此不能判断用户满意度、抱怨频率或具体受影响人数。
 
-从 [#13072](https://github.com/zeroclaw-labs/zeroclaw/pull/13072) 的变更动机，只能识别出一个潜在排障场景：SOP 文件已部署，但运行时未启用。该判断来自开发提案，**不应表述为已获得用户反馈验证的痛点**。
+从 PR 可识别的使用场景包括多入口人工审批、本地文件工具访问控制及无 Shell 容器部署，但这些属于**开发侧问题线索**，不能当作用户反馈引用。  
+相关链接：[#13081](https://github.com/zeroclaw-labs/zeroclaw/pull/13081)、[#13076](https://github.com/zeroclaw-labs/zeroclaw/pull/13076)、[#13075](https://github.com/zeroclaw-labs/zeroclaw/pull/13075)
 
 ## 7. 待处理积压
 
-本次数据只包含当天创建的 3 条 PR，**无法识别长期未响应的重要积压，也不能据此判断仓库没有积压**。当前可提醒维护者关注的是新增待审工作：
+**无法识别长期未响应条目：** 所列 9 个 PR 均为当日创建，且缺少历史积压与评审记录。维护者可优先关注以下当前待审事项：
 
-- **两项 XL 会话重构：** 建议明确两者的依赖关系，并重点检查来源传递、异步 worker、配置快照和 turn lease 的生命周期测试。宽泛的组件标签不等于每个对应模块均有实质修改，影响面仍需以 diff 为准。  
-  链接：[#13073](https://github.com/zeroclaw-labs/zeroclaw/pull/13073) · [#13074](https://github.com/zeroclaw-labs/zeroclaw/pull/13074)
-- **SOP 告警修复：** 建议核验未设置或空 `sop.sops_dir` 时的默认路径、SOP 定义检测，以及 daemon 与 `channel start` 两条入口的行为一致性。  
-  链接：[#13072](https://github.com/zeroclaw-labs/zeroclaw/pull/13072)
+1. **按父子层级审阅审批系列，避免重复计算改动范围。** 已知依赖链为 `#13077 → #13078 → #13080 → #13081 → #13082 → #13083`；其中 #13077 还依赖未包含在本次数据中的 #13074。多个 PR 标记 `size:XL`，但应依据各层增量而非累计 diff 评估评审负担。  
+   链接：[#13077](https://github.com/zeroclaw-labs/zeroclaw/pull/13077)、[#13083](https://github.com/zeroclaw-labs/zeroclaw/pull/13083)
 
-**项目健康度结论：** 今日呈现“有开发投入、无合并交付、社区信号不足”的状态。值得持续跟踪的是两项大规模重构的评审与验证进度；没有 Issue 更新或版本发布，本身不足以说明项目稳定性变好或变差。
+2. **优先核验安全路径规则与回归覆盖。** 建议确认新增禁止路径的匹配行为、平台差异以及对合法文件访问的影响。  
+   链接：[#13076](https://github.com/zeroclaw-labs/zeroclaw/pull/13076)
+
+3. **确认镜像测试和模块拆分的 CI 结果。** 当前摘要未提供测试通过情况，不宜仅凭提交描述判断交付可靠性。  
+   链接：[#13075](https://github.com/zeroclaw-labs/zeroclaw/pull/13075)、[#13079](https://github.com/zeroclaw-labs/zeroclaw/pull/13079)
+
+**总体健康度结论：** 今日开发投入明确，安全边界和可测试性均受到关注；主要观察点是审批堆叠 PR 的评审与合并进度。当前只能确认“开发活跃”，尚不能据此确认“交付加速”或“稳定性已经改善”。
 
 </details>
 

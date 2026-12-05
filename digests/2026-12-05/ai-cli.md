@@ -1,6 +1,6 @@
 # AI CLI 工具社区动态日报 2026-12-05
 
-> 生成时间: 2026-12-05 04:42 UTC | 覆盖工具: 9 个
+> 生成时间: 2026-12-05 09:25 UTC | 覆盖工具: 9 个
 
 - [Claude Code](https://github.com/anthropics/claude-code)
 - [OpenAI Codex](https://github.com/openai/codex)
@@ -18,114 +18,110 @@
 ## 横向对比
 
 # AI CLI 工具生态横向分析报告
-**日期：2026-12-05｜范围：所提供的过去 24 小时社区记录**
+**日期：2026-12-05｜基于所提供的过去 24 小时社区数据**
 
-> **统计口径**：以下反映所提供样本中的活动，不等同于仓库完整活跃度；Issue、PR 与 Release 分别统计。PR 关闭不代表合并，开放中的修复也不代表已交付。
+> **统计说明：**Issue、PR 数均指窗口内有更新的条目，不等于新增数量；关闭不代表已修复或已合并。各项目样本完整度不同，单日活动量不能直接代表用户规模、产品质量或长期成熟度。
 
-## 一、生态全景
+## 1. 生态全景
 
-本次覆盖的 9 个工具共记录 **10 条 Issue、12 条 PR 和 1 个 Alpha Release**，活动集中于 Claude Code、Codex、OpenCode 和 Qwen Code。今日最明显的信号不是新增模型能力，而是**桌面工作流、工具执行可靠性、上下文效率和工程可维护性**。CLI 产品的使用边界正在向桌面端、后台服务与自动化基础设施延伸，相应问题也从命令执行扩展到文件接入、Hook、worktree 和会话衔接。多数条目互动有限、修复尚未交付，因此更适合将其视为产品演进线索，而非已经形成的社区共识。
+当前 AI CLI 的竞争正在从“能否生成代码”扩展到**能否可靠、可控地持续执行开发任务**，成本归属、权限边界、会话恢复和异常处理成为共同关注点。产品形态也在超出终端，向桌面端、IDE、云会话和远程控制延伸，但不同入口之间的能力与状态一致性仍有明显摩擦。多 Agent 需求开始细化到资源锁、上下文隔离、任务状态保留和故障恢复，而不只是增加并发数量。今日可见发布仅有 Codex 的一个 Alpha 版本，其他主要信号来自问题反馈与修复提案，不能将其等同于已交付能力。
 
-## 二、各工具活跃度对比
+## 2. 各工具活跃度对比
 
-| 工具 | Issues | PR | Release 情况 | 今日主要信号 |
+| 工具 | 更新 Issues | 更新 PR | Release 情况 | 当日主要关注点 |
 |---|---:|---:|---|---|
-| **Claude Code** | 5 | 0 | 无 | 桌面工作流、Agent Teams、本地会话访问、工具输出精简 |
-| **OpenAI Codex** | 2 | 1（已关闭，合并未知） | **1 个 Alpha**：`0.176.0-alpha.15` | Windows Hook、测试重构；版本缺少变更说明 |
-| Gemini CLI | 0 | 0 | 无 | 提供记录中无活动 |
-| GitHub Copilot CLI | 0 | 0 | 无 | 提供记录中无活动 |
-| Kimi Code CLI | 0 | 0 | 无 | 提供记录中无活动 |
-| **OpenCode** | 1 | 7（6 开放、1 已关闭） | 无 | 目录附件、文件链接、错误反馈、诊断与 CI |
-| Pi | 0 | 0 | 无 | 提供记录中无活动 |
-| **Qwen Code** | 2 | 4（均开放） | 无 | CI 故障、缓存诊断、worktree 清理、lint 优化 |
-| DeepSeek TUI | 0 | 0 | 无 | 提供记录中无活动 |
-| **合计** | **10** | **12** | **1 个 Alpha Release** | **4 个工具有活动记录** |
+| **Claude Code** | **34**，正文基于其中 30 条 | 0 | 无 | 云端 GitHub 授权、计费来源、重启配置延续 |
+| **OpenAI Codex** | **25** | 2 | **1 个 Alpha：`0.176.0-alpha.16`**，变更说明缺失 | 登录与会话、主机性能、安全策略、额度 |
+| **Gemini CLI** | 1 | 1 | 无 | VS Code JSONC 配置兼容 |
+| **GitHub Copilot CLI** | 0 | 0 | 无 | 所给摘要显示无活动 |
+| **Kimi Code CLI** | 0 | 0 | 无 | 所给摘要显示无活动 |
+| **OpenCode** | **11** | **13** | 无 | 模型回退、MCP、流式推理、SDK 与工作区 |
+| **Pi** | 3 | 1 | 无 | 会话恢复、分支摘要完整性、TUI 优化 |
+| **Qwen Code** | 5 | **6** | 无 | Managed Agent、MySQL 隔离、A2A 恢复、CI |
+| **DeepSeek TUI 所给条目*** | 2 | 1 | 无 | 输入交付、技能快照、安全巡检权限 |
 
-按 Issue 与 PR 合计，OpenCode 为 **8 条**，Qwen Code 为 **6 条**，Claude Code 为 **5 条**，Codex 为 **3 条**。这一排序仅表示本批记录量，不代表用户规模、产品质量或长期社区热度。
+**归属与完整性提示：**
+- Pi 数据源标注为 `badlogic/pi-mono`，实际条目链接指向 `earendil-works/pi`。
+- *DeepSeek TUI 所给条目实际指向 `codewhale-hq/Codewhale`，**不能据此认定为 DeepSeek TUI 官方活动**。
+- OpenCode 提供了 13 条 PR 更新，但正文仅展开其中 10 条；表格采用提供的总数。
 
-## 三、共同关注的功能方向
+## 3. 共同关注的功能方向
 
-| 共同方向 | 涉及工具 | 具体诉求与差异 |
+| 共同方向 | 涉及工具 | 具体诉求与横向判断 |
 |---|---|---|
-| **桌面端工作流可靠性与完整性** | Claude Code、Codex、OpenCode | Claude 聚焦 worktree 环境检查、Agent Teams 和本地会话访问；Codex 涉及 Windows Hook 执行链路；OpenCode 修复 macOS 目录拖入及新文件链接解析。 |
-| **上下文与工具交互效率** | Claude Code、OpenCode、Qwen Code | Claude 请求缩短 Code Mode 固定包装文本；OpenCode 拟仅展示校验失败字段的值，避免重复完整输入；Qwen 增加缓存输入量下降的诊断。三者分别作用于上下文开销、反馈冗余和缓存可观测性。 |
-| **环境感知与生命周期管理** | Claude Code、Qwen Code、OpenCode | Claude 暴露非 Git 目录下的 worktree 引导问题；Qwen 为 worktree 清理失败加入退避；OpenCode 涉及目录权限和 peer link 撤销的中断安全。 |
-| **CI 效率与回归保护** | OpenCode、Qwen Code、Codex | OpenCode 提议减少测试等待和冗余组合；Qwen 并行化 ShellCheck、补充 Oxlint 编排测试；Codex 关闭了一项测试初始化重构 PR，但合并状态未知。 |
-| **执行链路的可诊断性** | Codex、OpenCode、Qwen Code | Hook 是否真正触发、请求队列为何停滞、缓存为何下降，均需要更明确的阶段性证据，而不仅是配置或结果状态。 |
+| **会话连续性与状态一致性** | Claude Code、Codex、Pi、Qwen Code | 分别涉及重启丢失参数、恢复后变更卡片缺失、恢复命令失效、`activeTurn` 状态误判。共同要求是：恢复的不仅是聊天记录，还包括配置、权限和任务状态。 |
+| **Agent 隔离与协作控制** | Claude Code、Codex、OpenCode、Qwen Code | 平级会话通信与资源锁、零工具及上下文隔离、压缩后子 Agent 状态保留、队列清理作用域与崩溃防重复执行。需求从“更多 Agent”转向“可协调、可追踪的 Agent”。 |
+| **权限、成本与用量透明度** | Claude Code、Codex、OpenCode | API Key 与订阅计费来源、额度快速下降及容量/限流区分、上下文用量接口。用户需要明确知道“用什么身份运行、受什么限制、消耗了多少”。 |
+| **跨入口与外部协议兼容** | Claude Code、Codex、Gemini CLI、OpenCode | 远程插件渲染、浏览器及扩展发现、JSONC 键位配置、MCP 协议字段和 Responses 增量事件。兼容性正在覆盖配置、能力发现与流式交互，而非仅检查请求成功。 |
+| **异常恢复与故障容忍** | OpenCode、Qwen Code、Pi、Codex | 模型回退链、A2A 可重试错误、异常退出恢复、本地无限重试与资源占用排查。重点是避免暂时故障导致任务永久失败或扩大为主机问题。 |
+| **终端交互可靠性** | Claude Code、Gemini CLI、Pi、Qwen Code、Codex | 中文输入、快捷键初始化、编辑热路径、高延迟键盘协议检测、审批与阻塞提示。基础交互仍是实际生产力的重要约束。 |
 
-**核心判断**：多个项目都在处理“功能存在，但在真实环境中不能稳定完成”的问题。对开发者而言，执行链路是否可验证，正成为与功能覆盖率同样重要的选型维度。
+其中，Codewhale 条目的 steer 重复交付与技能快照替代语义，也与上述状态一致性方向呼应，但不应归入已核实的 DeepSeek TUI 动态。
 
-## 四、差异化定位分析
+## 4. 差异化定位分析
 
-以下为**今日样本体现的侧重点**，并非对产品完整定位或底层架构的定论。
+以下是**当日工程重心所体现的定位**，并非完整产品能力排名。
 
-| 工具 | 功能侧重 | 对应用户与场景 | 今日体现的工程路线 |
-|---|---|---|---|
-| **Claude Code** | 桌面入口完整性、协作与上下文连续性 | 希望减少入口切换、在桌面端开展多 Agent 开发的用户 | 需求指向桌面端承载更多工作流；但本地会话访问与 Agent Teams 均仍是请求，不能视为已支持 |
-| **Codex** | 桌面自动化链路与预发布验证 | 依赖 Windows Hook、需要验证 App 与内置 CLI 配合的开发者 | App、内置 CLI、事件与命令包装器之间的集成边界值得关注；Alpha 发布显示预发布活动，但内容不透明 |
-| **OpenCode** | 文件上下文接入、交互可靠性与诊断 | 频繁使用目录附件、文件链接和桌面交互的开发者 | 多点、小粒度修复并行推进，同时改进 CI 与错误信息，偏重实际工作流打磨 |
-| **Qwen Code** | 长期运行维护、缓存诊断与 CI 治理 | 使用 `qwen serve`、维护 runner 或参与工程开发的团队 | 通过退避、日志、并行检查和测试补强，提高运行与维护可控性 |
-| **其余 5 个工具** | 今日无可用增量信号 | 无法据此判断 | 不宜仅凭单日无活动推断其定位、迭代速度或成熟度 |
+| 工具 | 功能与技术侧重 | 主要相关用户及选型含义 |
+|---|---|---|
+| **Claude Code** | CLI、云端、桌面和 Remote Control 联动；通过 Hooks、插件及仓库规则扩展工作流 | 适合关注跨端开发与深度定制的团队；需重点验证认证来源、重启后的限制参数及规则执行边界。 |
+| **Codex** | CLI/桌面/IDE 多入口，结合沙箱策略、Agent 配置与目标工具组织 | 对受控执行和多入口协作有需求的团队值得关注；当前应优先验证登录、会话、网络策略及本机资源表现。 |
+| **Gemini CLI** | 当日聚焦编辑器配置兼容与非破坏式修改 | 对 VS Code 集成终端用户有直接价值；单个修复样本不足以判断整体路线。 |
+| **OpenCode** | 多模型与兼容 API、MCP、SDK 环境抽象、模型故障回退 | 对自托管模型、多供应商接入和二次开发团队尤其相关；同时需要承担接口变化与兼容验证成本。 |
+| **Pi** | 终端交互、分支上下文及会话恢复 | 对终端优先、自定义运行目录和脚本化环境用户更相关；重点是恢复链路和副作用记录的完整性。 |
+| **Qwen Code** | Managed Agent、Java SDK、MySQL 队列、pull-mode Harness 与 A2A | 当日重心偏向服务化 Agent 与自动化基础设施，相关用户是平台工程和托管执行系统开发者。 |
+| **Copilot CLI / Kimi Code CLI** | 当日无活动信息 | 无法仅凭此窗口判断差异化定位、维护强度或成熟度。 |
+| **DeepSeek TUI** | 数据归属不一致 | 暂不基于这些条目作产品定位判断。 |
 
-特别需要区分：Codex 仓库中的图像生成反馈描述的是 **ChatGPT Images**，与 Codex 的直接关联尚不明确，不应据此将图像生成列为 Codex 的功能侧重。
+## 5. 社区热度与成熟度
 
-## 五、社区热度与成熟度
+### 活跃度呈现两种不同结构
 
-### 1. OpenCode：今日可见修复活动最集中
+- **反馈侧最活跃：Claude Code 与 Codex。**分别有 34、25 条 Issue 更新，涉及认证、桌面、云端、会话与系统性能等多个层面。问题覆盖广，体现复杂使用场景，但**不等于缺陷率更高**。
+- **可见开发迭代最密集：OpenCode。**13 条 PR 更新，其中 10 条开放，覆盖可靠性修复与 SDK 架构调整；推理流问题还出现两个重叠方案，说明部分工作仍待收敛。
+- **基础设施迭代突出：Qwen Code。**6 条 PR 对应队列隔离、执行架构、恢复语义和 CI 门禁；其 Issue 包含机器人报告，不能全部视为自然用户讨论。
+- **局部改进型活动：Gemini CLI 与 Pi。**分别围绕配置兼容、恢复与 TUI 性能推进，数量少但问题具体。
+- **Codex 有明确预发布活动。**不过 Alpha 发布缺少变更说明，无法确认与当天反馈的修复关系。
 
-- **7 条 PR，占全部 PR 的约 58%**，是本次样本中工程变更最密集的项目。
-- 目录拖入 Issue 当天已有对应修复 PR，显示出反馈到修复提案的响应。
-- 但 **6 条 PR 仍开放，另 1 条关闭但合并未知**，尚不能把修复数量等同于交付成果。
+### 热度与成熟度应分开看
 
-### 2. Qwen Code：工程维护与效率优化并行
+本批 Issue 的评论通常只有 **0–4 条**，点赞大多为零，更适合称为“工程信号”，不宜称为广泛社区共识。成熟度也不能按 Issue 少、关闭多或 Release 多简单排序：更有价值的指标是**问题是否获维护者确认、修复是否合并发布、回归测试是否覆盖、升级后是否保持行为一致**。
 
-- **4 条开放 PR**覆盖缓存诊断、清理退避、lint 提速和测试保护。
-- 两条 Issue 均来自自动化告警，说明存在自动化故障上报渠道，但不能代表用户讨论热度。
-- 当前更明显的是工程维护活动，而不是新增用户功能扩张。
+## 6. 值得关注的趋势信号
 
-### 3. Claude Code：需求输入最多，修复证据有限
+### ① 状态管理正在成为 Agent 系统的核心竞争力
 
-- **5 条 Issue，占全部 Issue 的 50%**；其中 **3 条涉及桌面端**。
-- 全部暂无评论或点赞，也无关联 PR 记录，反映的是需求与问题输入，而非已确认路线图或修复速度。
+重启参数丢失、子 Agent 被摘要遗漏、失败前文件操作未记录，以及会话忙碌状态误判，本质上都涉及**系统实际状态与用户或模型所见状态不一致**。
 
-### 4. Codex：存在预发布迭代，升级价值暂难判断
+**开发者参考：**评估工具时，应测试重启、压缩、分支切换、部分失败和异常退出，而不只测试正常路径上的代码生成效果。
 
-- 是今日唯一有 Release 的工具，但 Alpha 发布缺少具体变更说明。
-- Windows Hook Issue 有 1 条评论，尚无足够信息判断根因或维护进展。
-- 单个 Alpha 版本不足以推断长期发布节奏。
+### ② 安全控制需要落到可验证的执行边界
 
-**成熟度结论**：今日材料更能比较“工程投入方向”，不能可靠排列“产品成熟度”。后者还需要长期观察缺陷关闭周期、回归率、发布说明质量和跨平台验证情况；单日无活动也不等于社区停滞。
+Claude Code 的规则遵循反馈、Codex 的网络策略报告和零工具 Agent 提案，说明提示词约束与工程控制不可混为一谈。网络规则疑似失效与正常任务被误拦截，则分别体现约束不足和约束过度两类风险。
 
-## 六、值得关注的趋势信号
+**开发者参考：**把关键控制放在工具权限、沙箱、网络策略和差异审查中，并对重启后的有效配置进行验证；不要仅依赖 `CLAUDE.md` 或 `AGENTS.md`。
 
-### 1. CLI 选型正在变成完整开发工作流选型
+### ③ 成本可观测性开始影响自动化可用性
 
-桌面端问题横跨 Claude Code、Codex 和 OpenCode，覆盖输入、自动化和协作入口。  
-**开发者参考**：评估时不要只测试终端内的代码生成，还应验证桌面端与 CLI 的能力差异、版本配合、文件接入和权限边界。
+Claude Code 用户报告的 **101.86 美元** API 费用，以及 Codex 用户报告的十分钟内额度从 **92% 降至 0%**，尚不能证明计费缺陷，但足以提示无人值守运行的风险。
 
-### 2. 成本治理开始深入工具协议与提示组成
+**开发者参考：**上线前核验凭据优先级、费用归属与额度机制，并在可用条件下配置预算告警和停止策略。容量不足、请求限流与额度耗尽应分别处理。
 
-Claude 关注固定包装文本，Qwen 关注缓存变化，OpenCode 关注错误输出冗余。  
-**开发者参考**：成本评估应同时记录工具返回长度、缓存输入量和提示变化，而非只比较模型单价；这些优化目前尚无明确收益数据。
+### ④ 多模型架构从“可切换”走向“可容灾”
 
-### 3. “已配置”与“已执行”之间需要证据
+OpenCode 的回退链提案表明，多模型接入的价值开始从选择自由扩展到故障持续执行；但回退本身还涉及能力、成本与上下文兼容。
 
-Codex Hook、OpenCode 队列诊断、Qwen 缓存日志共同体现了对可观测性的需求。  
-**开发者参考**：优先选择能够提供事件日志、失败阶段、版本信息和最小复现路径的工具，降低自动化故障的排查成本。
+**开发者参考：**不能只配置备用模型名称，还需验证工具调用兼容、上下文长度、成本上限及任务副作用，避免重试造成重复操作。
 
-### 4. 长期运行能力越来越依赖传统工程治理
+### ⑤ CLI 正在成为更大开发平台的入口
 
-worktree 清理退避、peer link 撤销、runner 版本一致性，都不是模型能力本身，却直接决定持续运行的可靠性。  
-**开发者参考**：若用于后台服务或无人值守任务，应重点验证重试策略、清理机制、中断恢复和版本管理，而不是只看单次任务成功率。
+跨端插件、远程项目、网站预览、SDK 环境抽象与 Managed Agent 服务化，共同表明工具边界正从终端扩展到完整开发流程。
 
-### 5. 修复提案与实际交付之间仍有明显距离
-
-本批 **12 条 PR 中，10 条开放、2 条关闭但合并未知**；唯一 Release 也缺少变更细节。  
-**开发者参考**：生产升级应建立“问题—修复 PR—合并记录—发布版本—本地回归”的验证链，不能仅凭出现修复 PR 或新版本就认定问题解决。
+**开发者参考：**选型单位应从“某个 CLI 命令”升级为**端到端工作流**：认证、上下文、执行、审阅、恢复和迁移是否贯通，比单点功能数量更重要。
 
 ---
 
-**总体判断**：今日生态信号更偏向**工程可靠性建设，而非模型能力扩张**。OpenCode 的修复提案最密集，Qwen Code 的运行维护与 CI 投入较突出，Claude Code 的桌面整合需求最集中，Codex 则需要进一步观察 Hook 问题进展与 Alpha 变更说明。对技术决策者而言，当前更有价值的比较标准是**工作流完成度、可诊断性、交付证据和长期运行稳定性**。
+**综合判断：**今日最值得技术决策者关注的，不是谁新增了最多功能，而是谁能让自动化执行更可预测。建议优先建立覆盖**成本、权限、状态恢复、协议兼容与故障处理**的回归清单，再根据团队对跨端协作、多模型开放性或服务化 Agent 的需求选择工具。
 
 ---
 
@@ -141,135 +137,136 @@ worktree 清理退避、peer link 撤销、runner 版本一致性，都不是模
 # Claude Code Skills 社区热点报告
 **数据截止：2026-12-05**
 
-> **数据说明：**所展示 PR 的评论数均为 `undefined`、👍 均为 0，无法核实真实热度排名或评论活跃度。以下以 **Issue 讨论信号、同类 PR 聚集度和功能影响面**整理关注榜，而非严格的评论排行榜。所列 PR 均为 **OPEN、尚未合并**；数据未提供 Draft 标记，也不足以预测合并时间。
+> **数据说明：**所展示的 20 条 PR 评论数均为 `undefined`、👍均为 0，因此无法验证 PR 的真实热度排名，也无法确认哪些 PR“评论活跃”。以下按 **相关 Issue 关注度、问题影响及功能价值**筛选热点，不将原始 PR 顺序视为热度排名。所有展示的 PR 均为 **OPEN**，没有已合并或 Draft 的明确记录。
 
-## 1. 热门 Skills 关注榜
+## 1. 热门 Skills 排行：8 个重点关注项
 
-| Skills / 代表 PR | 功能与本次改动 | 社区关注点与当前状态 |
-|---|---|---|
-| **1. skill-creator** · [PR #1298](https://github.com/anthropics/skills/pull/1298) | 创建、评估和优化 Skill；本次修复评估隔离、Windows 子进程及运行失败处理。 | **跨 Issue 的关注信号最强之一**：用户报告触发率为零、并行评估假阴性，直接影响 Skill 优化可信度。**OPEN**。 |
-| **2. docx** · [PR #1792](https://github.com/anthropics/skills/pull/1792) | Word 文档处理；LibreOffice 超时应报错，并验证输出确已移除修订标记。 | 关注从“生成文件”转向“结果正确且可验证”。另有孤立批注检测、XML 损坏反馈，显示文档完整性需求集中。**OPEN**。 |
-| **3. webapp-testing** · [PR #1980](https://github.com/anthropics/skills/pull/1980) | Web 应用测试辅助；拟避免服务启动脚本使用 `shell=True`。 | 核心是 Agent 执行命令时的注入风险；另有页面元素识别修复，体现安全性与测试准确性并重。**OPEN**。 |
-| **4. mcp-builder** · [PR #1742](https://github.com/anthropics/skills/pull/1742) | MCP 服务开发与连接辅助；适配 `mcp>=2` 的导入名称和自定义 HTTP 请求头接口。 | 主要价值是消除依赖升级后的连接故障，属于基础兼容性修复；暂无可核实的评论热度。**OPEN**。 |
-| **5. xlsx** · [PR #2019](https://github.com/anthropics/skills/pull/2019) | Excel 重算及外链风险检测；识别工作表级名称和别名间接引用的外链。 | 关注复杂工作簿中的漏检，强调业务文件处理的正确性，而非单纯格式生成。**OPEN**。 |
-| **6. Notion 规格转实施** · [PR #1245](https://github.com/anthropics/skills/pull/1245) | 将产品、技术规格转成 Notion 任务、验收标准及进度跟踪；同一 PR 还提交简历量化审计 Skill。 | 代表“需求 → 任务 → 实施”的工作流自动化方向。功能吸引力明确，但讨论强度无法核实。**OPEN**。 |
-| **7. md2video-audio** · [PR #1703](https://github.com/anthropics/skills/pull/1703) | 将 Markdown 经幻灯片流程转成带配音的 MP4 视频。 | 代表文档向多媒体交付扩展；“零成本”“专业级”等为提交者描述，尚不能视为已验证效果。**OPEN**。 |
-| **8. Pyxel 游戏开发** · [PR #525](https://github.com/anthropics/skills/pull/525) | 辅助 Python 复古游戏开发、调试，通过无头运行、输入驱动和帧检查验证结果。 | 特点是把生成代码与运行验证结合，而非只提供开发指南。3 月创建、11 月仍有更新，但不能据此认定即将合并。**OPEN**。 |
+*以下为分析性排序，非评论数排名；既包含新增 Skill，也包含现有 Skill 的改进。*
+
+| Skill / PR | 功能与本次动态 | 社区关注焦点 | 当前状态 |
+|---|---|---|---|
+| **1. skill-creator** — [#1298](https://github.com/anthropics/skills/pull/1298) | 用于创建、评估和优化 Skills；本次修复触发评测隔离、Windows 兼容及运行时失败处理。 | **评测结果是否可信**是最明确的工程热点。相关 [#556](https://github.com/anthropics/skills/issues/556) 有 13 条评论、7 👍，[#1352](https://github.com/anthropics/skills/issues/1352) 有 6 条评论、3 👍，均反馈触发率异常。 | OPEN |
+| **2. docx** — [#1792](https://github.com/anthropics/skills/pull/1792) | 处理 Word 文档；将 LibreOffice 超时视为错误，并验证输出是否真正清除了修订标记。 | 从“脚本执行完成”转向“**产物确实正确**”。另有 [#2018](https://github.com/anthropics/skills/issues/2018) 反馈 XML 损坏，说明文档完整性仍是关键痛点。 | OPEN |
+| **3. webapp-testing** — [#1980](https://github.com/anthropics/skills/pull/1980) | 辅助启动服务并测试 Web 应用；提议避免在服务启动脚本中使用 `shell=True`。 | **Agent 执行命令的安全边界**，重点是未经净化的命令字符串可能导致的命令注入风险。现有数据无法量化该 PR 的讨论热度。 | OPEN |
+| **4. mcp-builder** — [#1742](https://github.com/anthropics/skills/pull/1742) | 辅助构建、连接 MCP 服务；适配 `mcp>=2` 的导入名称及自定义 HTTP 请求头配置方式。 | **依赖升级兼容性与鉴权接入**：避免 SDK 变更使现有工作流失效。 | OPEN |
+| **5. xlsx** — [#2019](https://github.com/anthropics/skills/pull/2019) | 处理 Excel 文件；补齐工作表级定义名称及别名中的外部链接风险检测。 | **降低静默漏检**：公式间接引用外部链接时，也应正确识别风险。 | OPEN |
+| **6. notion-spec-to-implementation 等** — [#1245](https://github.com/anthropics/skills/pull/1245) | 将 Notion 产品或技术规格拆成可执行任务、验收标准和进度跟踪；同一 PR 还包含量化简历审计 Skill。 | 将“需求文档→实施计划→Claude Code 执行”串联起来，体现**端到端工作流自动化**方向；尚无可用评论数据验证热度。 | OPEN |
+| **7. md2video-audio** — [#1703](https://github.com/anthropics/skills/pull/1703) | 将 Markdown 经幻灯片流程转为带配音的 MP4 视频。 | **文档内容多模态复用**，面向演示、培训与知识传播；“零成本”等效果目前属于提交者描述。 | OPEN |
+| **8. pyxel** — [#525](https://github.com/anthropics/skills/pull/525) | 支持用 Python 开发、调试和验证 Pyxel 复古游戏，包括无头运行、帧检查与状态验证。 | 不只是生成代码，还提供**可验证的交互式开发流程**；适合观察垂直开发类 Skill 的扩展。 | OPEN |
 
 ## 2. 社区需求趋势
 
-### ① 安全可信与来源治理，是最明确的讨论热点
-[Issue #492](https://github.com/anthropics/skills/issues/492) 以 **46 条评论**居所展示 Issues 首位，关注社区 Skill 使用 `anthropic/` 命名空间造成的官方身份混淆与信任边界风险。
+### ① 安全可信的分发与 Agent 治理，是最强讨论信号
+[#492](https://github.com/anthropics/skills/issues/492) 以 **46 条评论、3 👍**居展示 Issues 首位，反馈社区 Skills 使用 `anthropic/` 命名空间可能造成官方身份混淆。另有已关闭的 [agent-governance 提案 #412](https://github.com/anthropics/skills/issues/412)，涉及策略执行、威胁检测、信任评分与审计。
 
-这首先是**分发和治理问题**，不只是增加安全类 Skill。作为能力方向，社区也提出了策略执行、威胁检测和审计轨迹等 Agent 治理需求；相关 [Issue #412](https://github.com/anthropics/skills/issues/412) 已关闭，**但关闭不等于实现或合并**。
+**需求判断：**社区不仅需要安全类 Skill，更需要明确的来源标识、信任边界和权限治理。Issue 关闭不等于功能已实现。
 
-### ② 企业共享与工作流复用，需求强于“更多孤立工具”
-[Issue #228](https://github.com/anthropics/skills/issues/228) 有 **17 条评论、8 个赞**，希望在 Claude.ai 内实现组织级 Skill 共享，替代下载文件、聊天工具转发和手动上传。
+### ② 企业共享与资产管理，比单个新 Skill 更迫切
+[组织级共享 #228](https://github.com/anthropics/skills/issues/228) 获 **17 条评论、8 👍**，希望替代手动下载、聊天工具传输和逐人上传。[Skills 消失 #62](https://github.com/anthropics/skills/issues/62) 则反映持久保存与恢复诉求。
 
-这是相邻产品的管理需求，并非直接的 Claude Code 新 Skill 提案，但反映出企业用户更看重**集中管理、便捷分发和团队复用**。
+**需求判断：**组织技能库、共享链接和可靠的资产管理，是企业采用的重要基础设施；这类诉求主要属于平台能力，而非新增 Skill。
 
-### ③ 可靠触发与评估，是 Skill 创作链路的关键痛点
-[Issue #556](https://github.com/anthropics/skills/issues/556) 有 **13 条评论、7 个赞**，报告 `claude -p` 评估中 Skill 不触发；[Issue #1352](https://github.com/anthropics/skills/issues/1352) 有 **6 条评论**，报告并行 worker 交叉匹配 UUID 导致假阴性。
+### ③ 质量门禁与可信评测，是最明确的新工作流方向
+[质量门禁提案 #1385](https://github.com/anthropics/skills/issues/1385) 提出“任务前校准→对抗审查→交付验证”，有 **8 条评论**。与此同时，[#556](https://github.com/anthropics/skills/issues/556) 与 [#1352](https://github.com/anthropics/skills/issues/1352) 集中质疑 Skill 触发评测准确性。
 
-社区期待的不只是“能写 Skill”，而是**能准确判断何时触发、能可靠测量改进效果**。
+**需求判断：**社区期待的不只是代码审查或测试生成，而是**可验证、能发现失败的完整交付流程**。
 
-### ④ 长任务记忆与上下文效率，成为新能力方向
-[compact-memory 提案 #1329](https://github.com/anthropics/skills/issues/1329) 有 **10 条评论**，探索用紧凑符号表示 Agent 状态；[Issue #1487](https://github.com/anthropics/skills/issues/1487) 则报告 `claude-api` 一次加载约 156k tokens。
+### ④ 上下文效率与长期记忆，是 Agent 持续工作的瓶颈
+[compact-memory #1329](https://github.com/anthropics/skills/issues/1329) 有 **10 条评论**，探索用紧凑符号表示长期 Agent 状态；[#1487](https://github.com/anthropics/skills/issues/1487) 报告 `claude-api` 一次加载约 156k tokens；[#189](https://github.com/anthropics/skills/issues/189) 获 **9 👍**，反馈插件内容重复、占用上下文。
 
-两者共同指向：**减少上下文浪费、支持更长的任务生命周期**。重复安装问题 [Issue #189](https://github.com/anthropics/skills/issues/189) 的 **9 个赞**也强化了这一诉求。
+**需求判断：**紧凑记忆、按需加载与去重，比继续增加大体量 Skill 文档更受实际使用约束。
 
-### ⑤ 全流程质量门禁与文档完整性，比单次生成更受重视
-[质量门禁提案 #1385](https://github.com/anthropics/skills/issues/1385) 有 **8 条评论**，提出任务前校准、对抗审查和交付验证；[DOCX 问题 #2018](https://github.com/anthropics/skills/issues/2018) 则指出脚本可能报告成功却写出无效 XML。
+### ⑤ 文档工作流要从“能生成”升级为“不会损坏”
+[docx XML 损坏 #2018](https://github.com/anthropics/skills/issues/2018) 与 [theme-factory 触发描述 #2064](https://github.com/anthropics/skills/issues/2064) 分别指向产物正确性和触发条件清晰度。
 
-这说明需求正向**可验证交付、失败可见、避免静默损坏**集中。现有样本不足以把“代码审查”或“测试生成”单独认定为最高热度方向。
+**需求判断：**文档类 Skills 的下一步价值，在于结构校验、版式质量控制和明确的使用时机，而不只是扩充生成能力。
 
-## 3. 高潜力待合并 Skills / 改进
+## 3. 高潜力待合并 Skills
 
-**以下是优先观察清单，而非“评论活跃”或“即将落地”的已证实名单。**
+**无法据现有数据筛出“评论活跃”的 PR，也不能推断近期合并概率。**以下是更值得跟踪的待合并候选，依据是需求关联、修复范围或工作流价值。
 
-| 待合并 PR | 值得跟踪的原因 | 主要不确定性 |
+| 候选 PR | 值得跟踪的原因 | 主要不确定性 |
 |---|---|---|
-| [skill-creator #1298](https://github.com/anthropics/skills/pull/1298) | 对应多项评估可靠性痛点，影响整个 Skill 创作与优化链路，优先级较高。 | 未知是否完整覆盖相关 Issue，也无维护者审批信息。 |
-| [mcp-builder #1742](https://github.com/anthropics/skills/pull/1742) | 适配明确的依赖接口变化，问题边界较清晰。 | 缺少测试、审查及合并排期信息。 |
-| [webapp-testing #1980](https://github.com/anthropics/skills/pull/1980) | 涉及命令注入风险，安全收益明确。 | 去除 shell 后是否兼容原有命令链，需要验证。 |
-| [docx #1792](https://github.com/anthropics/skills/pull/1792) | 将“假成功”改为错误报告及产物验证，直接改善交付可信度。 | 仍需确认不同文档与 LibreOffice 环境下的覆盖情况。 |
-| [Notion 工作流 #1245](https://github.com/anthropics/skills/pull/1245) | 在新增 Skill 中，具有清晰的业务闭环：规格拆解、验收标准、进度跟踪。 | 同一 PR 包含两个不同方向的 Skill，且缺少评审进展证据。 |
+| **[skill-creator #1298](https://github.com/anthropics/skills/pull/1298)** | 与多个高讨论评测问题直接相关，影响后续 Skill 优化结果的可信度。 | 跨平台与并发修复需要充分回归；最后更新为 9 月 16 日，不能视为临近合并。 |
+| **[docx #1792](https://github.com/anthropics/skills/pull/1792)** | 修复“超时仍报成功”，并增加输出验证，验收目标较明确。 | 仍需确认不同文档与 LibreOffice 环境下的行为。 |
+| **[xlsx #2019](https://github.com/anthropics/skills/pull/2019)** | 针对具体的外链检测漏报，属于现有高价值工作流的可靠性补强。 | 需覆盖工作表作用域、别名与间接引用等边界情况。 |
+| **[webapp-testing #1980](https://github.com/anthropics/skills/pull/1980)** | 安全收益明确，涉及 Agent 执行外部命令这一重要边界。 | 移除 shell 依赖后，需保留原有命令链的可用性。 |
+| **[Notion 工作流等 #1245](https://github.com/anthropics/skills/pull/1245)** | 新增 Skill 中，连接需求管理与代码实施的应用价值较直观。 | 同一 PR 包含两个不同方向的 Skill，且缺少评审和测试状态信息。 |
+
+**近期动态补充：**[academy-guide 链接修复 #1730](https://github.com/anthropics/skills/pull/1730) 在 **12 月 2 日**仍有更新，是所展示 PR 中更新日期最近的一条；但它属于文档维护，不能据此推断将优先合并。
 
 ## 4. Skills 生态洞察
 
-**社区当前最集中的诉求，正从“增加更多 Skills”转向“让 Skills 来源可信、触发可靠、团队可复用、交付可验证”——[安全边界](https://github.com/anthropics/skills/issues/492)、[组织共享](https://github.com/anthropics/skills/issues/228)与[评估正确性](https://github.com/anthropics/skills/issues/1352)是最清晰的信号。**
+**社区最集中的诉求，已不只是“增加更多 Skills”，而是让 Skills 在可信分发、准确触发、上下文效率和交付验证上真正达到可依赖的生产标准。**（代表：[信任边界 #492](https://github.com/anthropics/skills/issues/492)、[评测可靠性 #556](https://github.com/anthropics/skills/issues/556)、[质量门禁 #1385](https://github.com/anthropics/skills/issues/1385)）
 
 ---
 
-# Claude Code 社区动态日报｜2026-12-05
+# Claude Code 社区动态日报
+**日期：2026-12-05**  
+**数据来源：[anthropics/claude-code](https://github.com/anthropics/claude-code)**
 
-> 数据来源：[anthropics/claude-code](https://github.com/anthropics/claude-code)，统计范围为所提供的过去 24 小时更新记录。今日包含 5 条 Issue，无新 Release 或 PR；以下仅分析实际提供的条目，不补足至 10 条。
+## 1. 今日速览
 
-## 一、今日速览
+过去 24 小时无新 Release，也无更新的 PR；社区反馈主要集中在 **GitHub 云端授权异常、计费来源透明度，以及会话重启后的配置一致性**。Windows 桌面输入体验、跨端插件能力和模型指令遵循同样值得关注，但当前讨论量较低，多数仍是待验证的用户报告。
 
-今日动态以 **桌面端工作流完善**为主：5 条 Issue 中有 3 条涉及桌面端，涵盖非 Git 目录下的 worktree 引导、Agent Teams 支持，以及 Project 访问本地会话的需求。另有开发者提出缩短实验性 Code Mode 的工具返回包装文本，以减少上下文开销；所有 Issue 均为新建且暂无评论或点赞，尚不能据此判断社区共识。
+> **统计口径：**过去 24 小时共有 34 条 Issue 更新，以下分析基于提供的 30 条。评论数最高为 2，不能据此认定问题已普遍发生；Issue 关闭也不等于已修复。
 
-## 二、社区热点 Issues
+## 2. 社区热点 Issues
 
-### 1. 非 Git 目录仍被引导创建 worktree，导致会话失败
-**[#114141](https://github.com/anthropics/claude-code/issues/114141)** · Bug · macOS / Desktop / Git
+以下按潜在影响与开发者相关性筛选，而非仅按评论数排序。所选 10 条目前均为 **OPEN**。
 
-- **问题**：用户报告，桌面端会话目录并非 Git 仓库时，仍会推荐创建 worktree 会话，随后报错“Git isn't working”。
-- **重要性**：反映出工作流推荐与环境前置检查可能不匹配，容易让用户将配置前提不足误判为 Git 故障。值得关注是否补充仓库检测、禁用不适用选项或提供更明确提示。
-- **社区反应**：Open，0 评论、0 👍；暂无进一步讨论。
-
-### 2. 请求桌面端 Code 标签页支持 Agent Teams
-**[#114140](https://github.com/anthropics/claude-code/issues/114140)** · 功能请求 · Windows / Agents / Desktop
-
-- **需求**：希望在 Claude 桌面应用的 Code 标签页使用 Agent Teams，明确包含 Windows 支持。
-- **重要性**：体现用户希望在桌面工作流内完成多 Agent 协作，而不必切换到其他入口；跨平台能力一致性也是该请求的关注点。
-- **社区反应**：Open，0 评论、0 👍；当前仅代表单个用户提出的需求。
-
-### 3. 请求 Claude Project 访问本地会话
-**[#114139](https://github.com/anthropics/claude-code/issues/114139)** · 功能请求 · Desktop
-
-- **需求**：用户希望 Project 能访问本地会话，而不是仅使用相互隔离的云端上下文。
-- **重要性**：指向本地开发与云端项目之间的上下文连续性。如果推进此类能力，需要明确访问权限、隐私边界及上下文同步方式。
-- **社区反应**：Open，0 评论、0 👍；未见实现方案或维护者回应。
-
-### 4. 用户报告错误 interchange code 被提交到生产环境
-**[#114138](https://github.com/anthropics/claude-code/issues/114138)** · Bug · macOS / needs-info
-
-- **问题**：用户报告，测试运行中在未核验金额量级的情况下使用了错误的 interchange code，并由用户提交到生产环境；报告环境版本为 `2.1.325`。
-- **重要性**：涉及生成结果验证与生产变更审查，潜在影响值得关注。但当前描述不足以确认根因、复现条件或产品责任边界，不能据此认定为已确认缺陷。
-- **社区反应**：Open，标记为 `needs-info`，0 评论、0 👍；需补充信息后再判断。
-
-### 5. 请求缩短 Code Mode 工具结果中的固定包装文本
-**[#114137](https://github.com/anthropics/claude-code/issues/114137)** · 功能请求 · Windows / Cost / Tools
-
-- **需求**：在启用 `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1` 的会话中，缩短 REPL 与 Poll 返回结果中的固定包装文本，包括 nonce 行、事件头和实体转义相关内容。
-- **重要性**：用户认为固定文本占用了较多模型读取内容，指向工具输出的上下文效率与 token 成本优化。实际收益仍需结合完整示例和测量数据评估。
-- **社区反应**：Open，0 评论、0 👍；暂无成本测量或维护者反馈。
-
-## 三、重要 PR 进展
-
-过去 24 小时提供的数据中**无 PR 更新**，因此无可列出的重要 PR，也暂无可据此追踪的修复合并进展。
-
-[查看仓库 PR 列表](https://github.com/anthropics/claude-code/pulls)
-
-## 四、功能需求趋势
-
-以下为小样本中的需求信号，不代表全社区热度排名。
-
-| 方向 | 今日信号 | 分析 |
+| Issue | 核心反馈与重要性 | 社区反应 |
 |---|---|---|
-| **桌面端承载完整开发工作流** | [Agent Teams 支持](https://github.com/anthropics/claude-code/issues/114140)、[Project 访问本地会话](https://github.com/anthropics/claude-code/issues/114139) | 用户期待桌面端同时覆盖协作执行与上下文管理，而不仅是独立会话入口。 |
-| **工具输出精简与成本控制** | [Code Mode 包装文本优化](https://github.com/anthropics/claude-code/issues/114137) | 优化诉求延伸到工具协议与返回格式，关注固定文本对上下文的占用。 |
-| **环境感知与操作引导** | [非 Git 目录 worktree 失败](https://github.com/anthropics/claude-code/issues/114141) | 推荐操作需要匹配本地环境，并在执行前检查必要条件。 |
+| **[#114168：`claude -p` 意外使用 API Key 计费](https://github.com/anthropics/claude-code/issues/114168)** | 报告者称，已登录 Max 订阅，但无人值守运行时使用了 `ANTHROPIC_API_KEY`，产生 **101.86 美元**费用且无计费提示。涉及自动化任务的成本控制和认证来源可见性，应优先核查。 | 0 评论、0 👍；标记 `has repro`，尚不能据此确认属于产品缺陷。 |
+| **[#114151：`/restart` 丢失启动参数](https://github.com/anthropics/claude-code/issues/114151)** | 重启后未保留 `--dangerously-load-development-channels`、`--disallowedTools Agent` 等参数。除功能中断外，还可能导致用户设定的工具限制未按预期延续。 | 1 评论、0 👍；标记 `has repro`。 |
+| **[#114175：GitHub 显示已连接，但云会话 Token 无效](https://github.com/anthropics/claude-code/issues/114175)** | 用户报告每个云会话中的 `GH_TOKEN` 均无效，影响通过 `gh` 或 GitHub API 修改仓库设置。“连接成功”与实际可用权限不一致，是云端工作流的重要阻塞点。 | 0 评论、0 👍；暂无修复信息。 |
+| **[#114166：云会话返回 “No linked GitHub account”](https://github.com/anthropics/claude-code/issues/114166)** | 在账号已连接的情况下，创建私有仓库并推送代码仍遇到 403。与上一条形成相近症状，但现有材料不足以判断是否同一根因。 | 0 评论、0 👍；提供了具体失败场景。 |
+| **[#114159：模型未遵守 `CLAUDE.md`，并出现未请求的文件修改](https://github.com/anthropics/claude-code/issues/114159)** | 报告涉及回复长度、提问规则和写文件边界；用户称缩短规则、替换提示词等尝试未能解决。对依赖仓库规则约束 Agent 行为的团队具有直接意义。 | 2 评论、0 👍；属于样本中讨论量最高的 Issue 之一，但仍是用户报告。 |
+| **[#114167：搜狗输入法替换选区后额外删字](https://github.com/anthropics/claude-code/issues/114167)** | Windows Desktop Code 页中，中文输入提交后可能再次删除选区，误删光标后的字符。直接影响中文开发者编辑提示词的可靠性。 | 0 评论、0 👍；标记 `has repro`、`regression`，摘要称微软输入法不复现。 |
+| **[#114154：Remote Control 不渲染插件 `ui.render` 输出](https://github.com/anthropics/claude-code/issues/114154)** | macOS Desktop 查看远程 Code 会话时，仅显示 Markdown，未建立插件渲染能力。影响插件在本地与远程工作流中的体验一致性。 | 1 评论、0 👍；标记 `has repro`。 |
+| **[#114169：Windows 路径大小写导致项目重复记录](https://github.com/anthropics/claude-code/issues/114169)** | 同一目录因路径大小写不同，在 `~/.claude.json` 中生成重复项目条目。暴露出项目标识与 Windows 文件系统语义不一致的问题。 | 0 评论、0 👍；标记 `has repro`。 |
+| **[#114157：支持平级多会话协作与资源锁](https://github.com/anthropics/claude-code/issues/114157)** | 提议多个具名会话各用独立 worktree，通过追加式共享消息板和资源锁协作，而非仅依赖 fork 或子 Agent。重点是降低并行开发中的协调与写入冲突成本。 | 1 评论、0 👍；属于功能提案，尚非已落地能力。 |
+| **[#114146：SessionStart 注入多个上下文块及缓存断点](https://github.com/anthropics/claude-code/issues/114146)** | 请求在启动 Hook 中分块注入上下文，并在块间设置缓存断点，为上下文组织和缓存复用提供更细粒度控制。对封装工具与长上下文工作流有价值。 | 1 评论、1 👍；是所展示样本中唯一获得点赞的条目，但支持量仍有限。 |
 
-## 五、开发者关注点
+## 3. 重要 PR 进展
 
-- **减少不可执行的操作入口**：worktree 问题说明，前置校验和准确报错直接影响桌面端体验。参见 [#114141](https://github.com/anthropics/claude-code/issues/114141)。
-- **减少入口与上下文切换**：Agent Teams 和本地会话访问请求，共同指向更连贯的桌面开发流程。参见 [#114140](https://github.com/anthropics/claude-code/issues/114140)、[#114139](https://github.com/anthropics/claude-code/issues/114139)。
-- **降低工具交互的固定开销**：开发者开始关注返回格式本身是否消耗过多上下文，而非只关注业务输出长度。参见 [#114137](https://github.com/anthropics/claude-code/issues/114137)。
-- **生产使用前的结果验证**：涉及错误代码进入生产的报告提示，高风险变更仍应保留独立测试和人工审查；该案例本身尚待核实。参见 [#114138](https://github.com/anthropics/claude-code/issues/114138)。
+**过去 24 小时没有更新的 PR，无法列出 10 项有效进展。**目前不能从上述 Issue 推断已有对应修复、合并计划或发布时间。
 
-**今日结论**：桌面端工作流完整性是本批数据中最集中的主题，工具输出效率则提供了一个具体的优化方向。由于全部条目尚无互动，后续应优先观察复现信息、维护者回应与关联修复，而非将新建请求视为已确认路线图。
+[查看仓库 Pull Requests](https://github.com/anthropics/claude-code/pulls)
+
+## 4. 功能需求趋势
+
+### ① 多 Agent 协作需要更明确的协调机制
+需求从“启动更多 Agent”转向**平级会话通信、独立工作区和共享资源互斥**，反映并行开发对协作基础设施的要求正在细化。  
+相关：[多会话协作与资源锁 #114157](https://github.com/anthropics/claude-code/issues/114157)
+
+### ② Hooks 与插件需要更完整的上下文接口
+除启动上下文分块外，社区还请求向 `classic.PreToolUse` 提供 `session_id`、`cwd`、`agent_id` 等完整字段，便于扩展按会话和 Agent 做精确处理。  
+相关：[缓存断点 #114146](https://github.com/anthropics/claude-code/issues/114146) · [完整 Hook 输入 #114153](https://github.com/anthropics/claude-code/issues/114153)
+
+### ③ 跨端功能一致性成为扩展生态的关注点
+Remote Control 的插件渲染，以及 Project Custom view 的 MCP 主机工具桥接，均出现“某入口可用、另一入口不可用”的反馈。  
+相关：[远程插件渲染 #114154](https://github.com/anthropics/claude-code/issues/114154) · [Custom view MCP 桥接 #114162](https://github.com/anthropics/claude-code/issues/114162)
+
+### ④ GitHub 集成需要更清晰的状态反馈
+授权显示、云会话实际权限与仓库列表刷新之间存在用户可感知的不一致。需求不仅是“连得上”，还包括能诊断权限、确认连接生效及刷新仓库列表。  
+相关：[云端授权 #114175](https://github.com/anthropics/claude-code/issues/114175) · [仓库列表未刷新 #114172](https://github.com/anthropics/claude-code/issues/114172)
+
+## 5. 开发者关注点
+
+- **无人值守运行的成本可预测性。**启动自动化前，应核验认证来源、环境变量与实际计费方式；不能只凭订阅登录状态判断费用归属。  
+  [#114168](https://github.com/anthropics/claude-code/issues/114168)
+
+- **重启后的配置与约束是否保持。**依赖 CLI 参数限制工具的工作流，需要特别验证 `/restart` 后的有效配置。  
+  [#114151](https://github.com/anthropics/claude-code/issues/114151)
+
+- **模型规则不能替代工程侧控制。**涉及文件写入和关键操作时，宜结合权限限制、版本控制与差异审查，而非仅依赖 `CLAUDE.md`。  
+  [#114159](https://github.com/anthropics/claude-code/issues/114159)
+
+- **基础输入与命令交互仍有明显摩擦。**中文 IME 误删、斜杠命令混合格式后无法发送，以及 `claude attach` 中 Shift+Enter 意外提交，都会打断日常开发。  
+  [#114167](https://github.com/anthropics/claude-code/issues/114167) · [#114149](https://github.com/anthropics/claude-code/issues/114149) · [#114147](https://github.com/anthropics/claude-code/issues/114147)
+
+**今日判断：**当前样本的主要信号不是新增功能发布，而是开发者对 **成本、权限、配置延续和跨端行为可预测性**的要求。后续应优先跟踪这些报告是否获得维护者确认，以及是否出现对应修复 PR。
 
 </details>
 
@@ -277,74 +274,130 @@ worktree 清理退避、peer link 撤销、runner 版本一致性，都不是模
 <summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
 
 # OpenAI Codex 社区动态日报
-**日期：2026-12-05**  
-**数据来源：[openai/codex](https://github.com/openai/codex)**｜统计窗口：过去 24 小时
+**日期：2026-12-05｜数据来源：[openai/codex](https://github.com/openai/codex)**
+
+> 统计范围：所提供的过去 24 小时数据，包含 1 个 Release、25 个更新的 Issue 和 2 个更新的 PR。Issue 均为用户报告，尚不能视为已确认缺陷；PR 的 `CLOSED` 状态不代表已合并。
 
 ## 1. 今日速览
 
-Codex 发布了 **0.176.0-alpha.15** 预发布版本，但提供的数据未包含具体变更说明。社区新增关注点集中在 **Windows Desktop 的 Hook 执行链路**，以及一条涉及 **ChatGPT 图像生成上下文与用户约束传递**的反馈；另有一项云端模型选择测试重构 PR 已关闭，但无法确认是否合并。
-
-本次样本仅有 **2 条 Issue、1 条 PR**，下文全部列出，不补足至 10 条；数据量较小，不宜据此判断社区整体热度。
+今天发布了 **`0.176.0-alpha.16`**，但发布说明未提供具体变更，无法确认其修复范围。社区反馈主要集中在桌面端登录与会话可靠性、CLI/桌面性能，以及容量和额度问题；其中，网络策略规则处理与系统级磁盘写入的报告值得优先核查。PR 侧仅有两项更新，分别涉及身份认证错误提示和目标工具命名空间整理。
 
 ## 2. 版本发布
 
-### [rust-v0.176.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15)
-- **版本性质**：Alpha 预发布。
-- **更新内容**：发布信息仅包含版本号，没有功能、修复或兼容性说明，暂无法评估升级收益与风险。
-- **开发者建议**：如需试用，优先在测试环境验证关键工作流，不应仅凭版本号认定某个问题已修复。
+### [rust-v0.176.0-alpha.16](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16)
+- **版本性质**：Alpha 预发布版本。
+- **已知内容**：提供的数据仅含版本号，没有功能、修复或兼容性说明。
+- **开发建议**：不要据此假定下列 Issue 已修复；升级前后应针对自己的认证、会话和工具调用流程进行回归测试。
 
 ## 3. 社区热点 Issues
 
-### ① Windows Desktop：受信任的 `UserPromptSubmit` Hook 未到达命令包装器
-[Issue #65819](https://github.com/openai/codex/issues/65819)｜**OPEN**｜标签：`bug`、`windows-os`、`app`、`hooks`
+以下按潜在影响及技术价值筛选，**并非按热度排名**。入选 Issue 均为 OPEN，👍 均为 0；当前评论量较低，尚不足以判断影响规模。
 
-- **问题概述**：报告称，已受信任并启用的 `UserPromptSubmit` Hook 未能到达命令包装器。
-- **报告环境**：Windows x64；Codex App `26.1123.13983.0`，内置 CLI `0.173.0-alpha.4.1`。
-- **为什么重要**：涉及 Desktop 与 Hook 的执行链路，可能影响依赖提示提交事件的自动化工作流。具体根因及影响范围尚未确认。
-- **社区反应**：目前 **1 条评论、0 个赞**；所给数据不包含评论内容，无法确认是否已有复现或维护者回应。
-
-### ② 图像生成交接：保留用户约束与有依据的上下文
-[Issue #65821](https://github.com/openai/codex/issues/65821)｜**OPEN**
-
-- **问题概述**：报告者称，ChatGPT 在生成个性化图像前明确表示不会虚构外貌或个人信息，但最终仍生成了虚构人物及缺乏依据的个人属性。
-- **为什么重要**：反映了任务交接过程中，用户约束与上下文能否被完整保留的问题，关系到输出可控性与用户信任。
-- **范围说明**：该反馈描述的是 **ChatGPT Images** 场景，与 Codex 仓库的直接关联尚不明确，不能据此认定为 Codex 已确认缺陷。
-- **社区反应**：目前 **0 条评论、0 个赞**，尚无可见讨论。
+| Issue | 核心问题与重要性 | 社区反应 |
+|---|---|---|
+| [#65832 网络策略编译疑似丢失协议与拒绝优先级](https://github.com/openai/codex/issues/65832) | 报告称 `compiled_network_domains()` 丢失 `network_rule` 的协议信息，且后续 allow 可覆盖先前 deny。涉及沙箱网络策略的预期约束；报告者称可通过本地回环服务离线复现，与模型无关，值得优先验证。 | 1 条评论 |
+| [#65844 编译器测试疑似触发安全误判](https://github.com/openai/codex/issues/65844) | CLI 0.172.0 用户报告，编译器所有权检查器测试被疑似误判为网络安全风险，调整推理强度后仍可复现。关系到正常研发任务能否持续执行。 | 3 条评论，为本批最高 |
+| [#65841 Windows 登录后停留在加载界面](https://github.com/openai/codex/issues/65841) | 报告涉及 `tokens.account_id=None`、JWT 缺少 `chatgpt_account_id`，以及相关接口返回 432；两个桌面构建版本均被报告可复现。认证成功与应用可用之间的断点值得排查。 | 2 条评论 |
+| [#65848 Linux 桌面端持续重试造成高磁盘写入](https://github.com/openai/codex/issues/65848) | 报告称 `ArtifactSessionHostLifecycle` 对 `ENOTEMPTY` 无限重试，带来约 **45 MiB/s** 写入及系统卡顿。若复现，影响不仅限于应用本身，还包括主机资源占用。 | 暂无评论 |
+| [#65833 macOS 文件监听疑似导致线程启动卡顿](https://github.com/openai/codex/issues/65833) | 报告定位到 `SkillsWatcher`、`notify 8.2` 与 FSEvents 的同步调用链，称 `thread/start` 在 `fseventsd` 繁忙时可能停顿数分钟。提供了较具体的性能排查线索。 | 暂无评论 |
+| [#65826 额度在十分钟内从 92% 降至 0%](https://github.com/openai/codex/issues/65826) | Windows、CLI 0.174.0、XHigh 推理配置下的用户报告。提示额度消耗的可解释性与可预测性问题，但现有摘要不足以判断是否计量异常。 | 1 条评论 |
+| [#65824 Windows 既有会话持续断连、检索返回 429](https://github.com/openai/codex/issues/65824) | 用户报告既有 Work 会话长时间断连，同时原生应用工具失败。会话恢复、限流与工具可用性叠加，直接影响持续工作。 | 1 条评论 |
+| [#65823 IDE 扩展提示所选模型容量不足](https://github.com/openai/codex/issues/65823) | Windows VS Code 扩展用户遇到 “Selected model is at capacity”。与额度耗尽不同，这是模型容量可用性的反馈，应区分诊断和提示。 | 2 条评论 |
+| [#65847 Windows 重启后丢失 FileChange 卡片](https://github.com/openai/codex/issues/65847) | 涉及桌面端会话恢复后的变更展示。即使代码文件未必丢失，变更卡片缺失也会影响审阅、追踪和工作上下文恢复。 | 1 条评论 |
+| [#65850 为自定义 Agent 增加“净室”隔离选项](https://github.com/openai/codex/issues/65850) | 请求在 Agent TOML 中声明零工具模式及 `omit_agents_md`，使工具权限和上下文来源更可控，适合独立审查或受限子任务。**这是需求提案，并非已支持能力。** | 暂无评论 |
 
 ## 4. 重要 PR 进展
 
-### [PR #65820：复用云端模型选择测试中的线程初始化辅助函数](https://github.com/openai/codex/pull/65820)
-**状态：CLOSED**｜作者：`copyberry[bot]`
+**数据仅提供 2 个 PR，无法选出 10 个；以下全部列出。两者均为 CLOSED，是否合并及进入哪个版本尚不明确。**
 
-- **变更内容**：从标题看，该 PR 将云端模型选择测试中的线程初始化逻辑改为复用已有辅助函数，属于测试代码重构。
-- **潜在价值**：有助于减少重复测试代码、统一初始化方式，提升测试维护性；不代表新增模型支持或用户可见功能。
-- **进展边界**：数据仅标记为已关闭，**无法确认是否已合并**。评论数未提供有效值，点赞数为 0。
+### [#65835 改善工作负载身份与辅助程序配置错误提示](https://github.com/openai/codex/pull/65835)
+- **改动方向**：针对工作负载身份令牌读取失败、所配置的 ChatGPT URL 使用问题，以及在 `CODEX_HOME` 下创建辅助二进制程序失败等场景，提供更明确的诊断提示。
+- **开发价值**：帮助用户定位应检查的配置，降低认证和本地环境部署的排障成本。
+- **状态**：CLOSED；所给数据未提供可用评论数。
+
+### [#65829 将目标工具归入 `goals` 命名空间](https://github.com/openai/codex/pull/65829)
+- **改动方向**：将 `create_goal`、`get_goal`、`update_goal` 注册到 `goals` 下，并同步调整执行、内置控制工具处理、目标进度跟踪及延迟工具提示。
+- **开发价值**：统一目标工具的命名与调用路径；依赖相关工具名的集成应关注兼容性。
+- **状态**：CLOSED；所给数据未提供可用评论数。
 
 ## 5. 功能需求趋势
 
-以下为本次有限样本呈现的关注方向，并非已形成共识的高频趋势：
+以下结合显式 enhancement 提案与缺陷反馈归纳，不代表社区投票结论。
 
-| 方向 | 样本信号 | 开发者意义 |
-|---|---|---|
-| **桌面端自动化与 Hook 可靠性** | 受信任的 Hook 未到达命令包装器 | 配置生效、事件触发与命令执行链路需要可验证、可诊断。[#65819](https://github.com/openai/codex/issues/65819) |
-| **跨工具交接的约束保真** | 图像生成结果偏离此前明确的用户约束 | 需要在任务交接中持续保留约束与事实边界；该反馈与 Codex 的关联仍待确认。[#65821](https://github.com/openai/codex/issues/65821) |
+- **Agent 权限与上下文精细控制**  
+  用户希望独立控制 Agent 可用工具及是否载入 `AGENTS.md`，反映出对子任务隔离和执行可预测性的需求。  
+  关联：[ #65850](https://github.com/openai/codex/issues/65850)
 
-当前样本不足以支持对 IDE 集成、性能优化或新模型支持等方向作趋势判断。
+- **终端状态更透明、交互更少打断**  
+  包括为 OSC 7501 阻塞状态补充审批提示、允许独立控制 TUI 动画，以及恢复 `/status` 后直接输入的体验。  
+  关联：[ #65838](https://github.com/openai/codex/issues/65838) · [#65843](https://github.com/openai/codex/issues/65843) · [#65837](https://github.com/openai/codex/issues/65837)
+
+- **桌面端会话与远程项目连续性**  
+  重启后的变更卡片、历史图片可见性及设备配对后的远程项目发现，都指向“恢复后应保留完整工作上下文”。  
+  关联：[ #65847](https://github.com/openai/codex/issues/65847) · [#65828](https://github.com/openai/codex/issues/65828) · [#65845](https://github.com/openai/codex/issues/65845)
+
+- **浏览器与自动化能力跨入口保持一致**  
+  本地计划任务无法发现内置浏览器、Dot 聊天无法看到已在 Codex 中可见的扩展，显示不同执行入口的能力发现仍需统一。  
+  关联：[ #65822](https://github.com/openai/codex/issues/65822) · [#65831](https://github.com/openai/codex/issues/65831)
 
 ## 6. 开发者关注点
 
-- **“已启用”不等于“已执行”**：Windows Hook 反馈提示，开发者需要明确区分配置加载、信任校验、事件触发和命令调用等环节。排查时应记录 App、内置 CLI 版本及最小复现步骤。[#65819](https://github.com/openai/codex/issues/65819)
-- **约束应贯穿完整执行链路**：图像生成反馈强调，前置对话中的承诺需要落实到下游生成结果，而不仅停留在文字确认阶段。[#65821](https://github.com/openai/codex/issues/65821)
-- **预发布版本的可评估性有限**：本次提供的 Release 信息缺少变更明细，开发者暂时无法判断其是否覆盖自身遇到的问题。[0.176.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15)
+1. **先保障可登录、可恢复、可持续工作。** Windows 登录阻塞、会话断连与简单请求长时间挂起，是比新增功能更直接的生产力障碍。  
+   关联：[ #65841](https://github.com/openai/codex/issues/65841) · [#65824](https://github.com/openai/codex/issues/65824) · [#65839](https://github.com/openai/codex/issues/65839)
 
-**后续重点**：关注 Windows Hook 问题能否获得复现与根因说明，以及 Alpha 版本是否补充具体变更记录。
+2. **排查性能时需区分模型等待与本地系统阻塞。** FSEvents 调用及文件清理重试报告提示，启动慢和卡顿也可能发生在本地基础设施层。  
+   关联：[ #65833](https://github.com/openai/codex/issues/65833) · [#65848](https://github.com/openai/codex/issues/65848)
+
+3. **区分容量、限流与额度，避免统一归因为“不可用”。** 三类问题需要不同的诊断信息、重试方式和用户提示。  
+   关联：[ #65823](https://github.com/openai/codex/issues/65823) · [#65824](https://github.com/openai/codex/issues/65824) · [#65826](https://github.com/openai/codex/issues/65826)
+
+4. **同时重视安全策略准确性与执行边界。** 正常开发被误拦截与网络拒绝规则疑似失效是两种不同风险，均需要可复现测试，而非仅调整提示语。  
+   关联：[ #65844](https://github.com/openai/codex/issues/65844) · [#65832](https://github.com/openai/codex/issues/65832)
+
+5. **CLI 配置应可验证、失败应可见。** `codex features list` 被报告静默忽略 `-C` 却成功退出，会降低脚本与配置诊断的可信度。  
+   关联：[ #65849](https://github.com/openai/codex/issues/65849)
 
 </details>
 
 <details>
 <summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
 
-过去24小时无活动。
+# Gemini CLI 社区动态日报
+**日期：2026-12-05**  
+**仓库：[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)**
+
+## 今日速览
+今日提供的数据包含 **1 条更新的 Issue、1 条更新的 PR**，均围绕 `/terminal-setup` 对 VS Code JSONC 键位配置的兼容性问题。社区贡献者已提交修复，旨在支持注释和尾随逗号，并保留现有键位绑定与注释；PR 仍处于开放状态，尚未合并。过去 24 小时无新版本发布。
+
+## 社区热点 Issues
+*本次数据仅有 1 条 Issue，以下按实际数量列出。*
+
+### [#30631：`/terminal-setup` 无法处理含尾随逗号或行内注释的 VS Code 键位配置](https://github.com/google-gemini/gemini-cli/issues/30631)
+- **状态**：Open，标记为 `status/need-triage`；作者：jonxsong。
+- **问题**：当 VS Code 的 `keybindings.json` 使用 JSONC 注释或尾随逗号时，`/terminal-setup` 可能将其判定为无效 JSON，导致多行输入快捷键未能设置。报告提供了 Windows 集成 PowerShell 终端下的复现线索。
+- **为什么重要**：VS Code 配置允许使用 JSONC，严格 JSON 解析与编辑器实际配置格式不匹配，会阻断终端快捷键的自动配置流程。
+- **社区反应**：当前有 **1 条评论、0 个 👍**，仍待分诊。同一作者已提交修复 PR，但现有互动量不足以判断影响范围。
+
+## 重要 PR 进展
+*本次数据仅有 1 条 PR，以下按实际数量列出。*
+
+### [#30632：fix(cli): support JSONC in terminal setup](https://github.com/google-gemini/gemini-cli/pull/30632)
+- **状态**：Open，规模标签为 `size/m`；作者：jonxsong。
+- **修复内容**：让终端设置流程接受包含注释或尾随逗号的 VS Code 键位配置，在添加多行输入快捷键时保留现有绑定和注释。
+- **涉及路径**：摘要指出，设置命令与启动提示中的相关逻辑此前均使用严格 JSON 解析，仅预先移除独立行注释，无法完整兼容 JSONC。
+- **开发者价值**：减少手动修改配置的需要，避免用户为完成快捷键设置而删除合法注释或调整配置格式。
+- **进展判断**：已提交修复方案，但尚未合并，不能视为已发布修复。当前为 **0 个 👍**；评论数未提供，无法判断评审活跃度。
+
+## 功能需求趋势
+*样本仅覆盖 1 条 Issue，以下是本次数据呈现的方向，不代表整个社区的需求排名。*
+
+- **IDE 与终端集成的配置兼容性**：工具需要适配 VS Code 实际使用的 JSONC 格式，而非仅支持标准 JSON。此次反馈集中在终端快捷键设置的可靠性上。[Issue #30631](https://github.com/google-gemini/gemini-cli/issues/30631)
+- **非破坏式配置修改**：自动配置不仅要成功写入快捷键，还应保留用户既有绑定与注释；这是此次修复明确提出的目标。[PR #30632](https://github.com/google-gemini/gemini-cli/pull/30632)
+
+## 开发者关注点
+- **合法配置被误判为错误**：VS Code 可接受的配置被 CLI 拒绝，增加了排障成本。解析行为应与目标编辑器支持的格式保持一致。[Issue #30631](https://github.com/google-gemini/gemini-cli/issues/30631)
+- **快捷键初始化流程被阻断**：该问题会导致多行输入快捷键未设置，影响终端交互体验，而非仅产生一条无关紧要的报错。[Issue #30631](https://github.com/google-gemini/gemini-cli/issues/30631)
+- **修复验证值得跟进**：后续应关注行内注释、尾随逗号、现有绑定与注释保留等场景的验证，以及设置命令和启动提示两条路径是否行为一致；当前摘要未提供测试或评审结论。[PR #30632](https://github.com/google-gemini/gemini-cli/pull/30632)
 
 </details>
 
@@ -367,122 +420,290 @@ Codex 发布了 **0.176.0-alpha.15** 预发布版本，但提供的数据未包�
 
 # OpenCode 社区动态日报｜2026-12-05
 
-> 数据来源：[anomalyco/opencode](https://github.com/anomalyco/opencode)，统计范围为过去 24 小时内更新的记录。今日无新版本发布；提供的数据包含 1 条 Issue、7 条 PR，以下全部列出，不补足至 10 条。PR 中 6 条为 OPEN、1 条为 CLOSED，关闭不等于已合并。
+> 数据来源：[anomalyco/opencode](https://github.com/anomalyco/opencode)，统计范围为过去 24 小时。以下基于所提供的 11 条 Issue、13 条 PR 更新整理；PR 标记为 **CLOSED 不代表已合并**，Issue 关闭也不代表修复已发布。
 
 ## 1. 今日速览
 
-今日动态以稳定性修复与开发效率优化为主，覆盖桌面端附件、文件链接、工具输入校验及日志诊断。macOS 桌面端拖入文件夹失败的问题当天已有对应修复 PR，但仍待合并；另有 PR 提议通过减少测试等待与冗余组合缩短 CI 耗时。
+今天的技术重点集中在 **模型调用可靠性、MCP 配置兼容性与多 Agent 上下文完整性**：模型回退链、推理文本流式显示、子 Agent 压缩遗漏均有对应 PR 推进。SDK 与工作区环境抽象也出现系列调整；用户侧则持续提出项目分类、网站实时预览和配置迁移需求。
+
+过去 24 小时无新 Release；所列 Issues 中 6 条开放、5 条关闭，PR 中 10 条开放、3 条关闭，相关改动是否合并或发布仍需后续确认。
 
 ## 2. 社区热点 Issues
 
-### [#68424：桌面端拖入文件夹失败](https://github.com/anomalyco/opencode/issues/68424)
+以下按技术影响与讨论活跃度综合筛选。所有 Issue 的 👍 均为 0，因此“热点”主要反映问题重要性与响应情况，而非大规模投票共识。
 
-- **问题**：在 macOS 上从 Finder 向桌面端输入框拖入文件夹，会出现“Request failed”提示，且无法添加附件。
-- **为什么重要**：目录附件属于文档声明支持的能力，该问题直接影响将项目目录作为上下文提交给 AI 的工作流。
-- **社区反应**：当前有 **2 条评论、0 个赞**；带有 `status/repro-simulated` 标签，已有对应修复 [PR #68426](https://github.com/anomalyco/opencode/pull/68426)。
-- **当前状态**：Issue 与修复 PR 均为 OPEN，尚不能视为已解决。
+| Issue | 状态 / 社区反应 | 关注价值 |
+|---|---|---|
+| [#68436 项目分组分类](https://github.com/anomalyco/opencode/issues/68436) | **OPEN**；4 条评论，为所列 Issue 中最多 | 项目列表随着使用快速增长，用户希望通过分类改善导航。体现桌面端从单项目使用走向多项目管理后的体验压力。 |
+| [#68432 顶层 MCP 配置丢失 `protocol`](https://github.com/anomalyco/opencode/issues/68432) | **OPEN**；2 条评论；已有对应 PR | `mcp.<name>` 旧布局会丢失协议设置，而 `mcp.servers.<name>` 保留该字段，导致固定协议的既有规避方案失效。直接关系到配置兼容性与 MCP 连接稳定性。 |
+| [#68430 vLLM 推理文本无法实时显示](https://github.com/anomalyco/opencode/issues/68430) | **OPEN**；2 条评论；出现两个对应 PR | OpenAI 兼容 Responses 路由遗漏 `response.reasoning_text.delta`，导致推理内容直到结束才显示。对自托管模型与兼容服务的交互体验影响明显。 |
+| [#68450 网站项目实时预览与可选发布](https://github.com/anomalyco/opencode/issues/68450) | **OPEN**；1 条评论 | 希望在桌面端直接预览完整网站项目，并在源码变化后自动刷新。需求指向“生成—预览—验证—发布”的开发闭环。 |
+| [#68451 将 OpenCode 用作网站 AI 后端](https://github.com/anomalyco/opencode/issues/68451) | **CLOSED**；2 条评论 | 用户希望把 OpenCode 能力接入自有网站，体现外部应用集成诉求。现有数据未说明关闭原因，不能据此判断该能力是否已受支持。 |
+| [#68446 Agent 模型回退链](https://github.com/anomalyco/opencode/issues/68446) | **CLOSED**；1 条评论；对应 PR 仍开放 | 当前针对限流、服务端错误或传输故障的重试仍使用原模型，预算耗尽后会话失败。备用模型链有望降低单一模型或供应商故障的影响。 |
+| [#68438 压缩检查点遗漏运行中的子 Agent](https://github.com/anomalyco/opencode/issues/68438) | **CLOSED**；1 条评论；对应 PR 仍开放 | 开启 `compaction_jobs` 后，21 个运行中的直接子 Agent 仅列出 20 个，且不提示遗漏。问题涉及父 Agent 对任务状态的完整认知。 |
+| [#68444 Windows 项目目录无法删除或重命名](https://github.com/anomalyco/opencode/issues/68444) | **CLOSED**；1 条评论 | 报告指出目录监听句柄及 MCP 子进程工作目录会占用已加载目录，影响项目清理与迁移。关闭原因及修复状态未提供。 |
+| [#68448 Windows 桌面端一键迁移](https://github.com/anomalyco/opencode/issues/68448) | **CLOSED**；1 条评论 | 希望在电脑间完整迁移配置、会话和插件，避免手动查找多个目录。反映用户对长期使用资产可迁移性的需求。 |
+| [#68440 `/btw` 支持连续追问](https://github.com/anomalyco/opencode/issues/68440) | **OPEN**；1 条评论 | 当前旁支问答为一次性操作，回答不完整或引出新问题后难以继续。需求聚焦于保持主任务流程的同时，支持更自然的旁支对话。 |
 
 ## 3. 重要 PR 进展
 
-| PR | 状态 | 主要内容与影响 |
-|---|---|---|
-| [#68426：修复文件夹拖入附件失败](https://github.com/anomalyco/opencode/pull/68426) | OPEN | 拟改为通过路径附加拖入的文件夹，修复桌面端“Request failed”问题，对应今日 Issue #68424。 |
-| [#68427：支持消息中新建文件的链接解析](https://github.com/anomalyco/opencode/pull/68427) | OPEN | 修复相对路径链接仅依赖工作区搜索索引的问题，避免索引刷新延迟导致新建文件无法及时被链接识别。关联 #67360。 |
-| [#68423：在工具校验错误中展示失败字段的值](https://github.com/anomalyco/opencode/pull/68423) | OPEN | 将错误反馈从附带完整输入改为展示校验失败位置的值，减少重复内容和大输入带来的错误信息膨胀。关联 #67770。 |
-| [#68422：抑制 ripgrep glob/find 权限错误](https://github.com/anomalyco/opencode/pull/68422) | OPEN | 针对 Windows 扫描受保护目录时出现的访问拒绝信息，减少相关文件搜索错误干扰。关联 #68418。 |
-| [#68421：将请求队列停滞日志序列化](https://github.com/anomalyco/opencode/pull/68421) | OPEN | 调整诊断数据的日志输出方式，改善 Electron 渲染进程中请求队列停滞信息的可读性，便于排障。关联 #68417。 |
-| [#68428：减少 CI 测试等待与冗余组合](https://github.com/anomalyco/opencode/pull/68428) | OPEN | 覆盖单元、浏览器及组件测试，目标是在保持 `src/` LCOV 覆盖率的同时缩短测试耗时；摘要未提供具体提速数据。 |
-| [#68425：加固 peer link 撤销流程](https://github.com/anomalyco/opencode/pull/68425) | CLOSED | 针对机器间 peer link 撤销补强中断安全性，并在回复时清理 `endedLinks`，属于 #68363 的后续加固。数据未说明是否已合并。 |
+> 下列“新增”“修复”均指 PR 提案内容，不代表已经上线。所提供的 PR 评论数为 `undefined`，无法据此评价讨论热度。
 
-**讨论热度说明**：PR 评论数未提供，不能据此判断讨论活跃程度；上述 PR 的点赞数均为 0。
+| PR | 状态 | 功能或修复内容 |
+|---|---|---|
+| [#68447 Agent 模型回退链](https://github.com/anomalyco/opencode/pull/68447) | **OPEN** · `needs:compliance` | 为 Agent 增加可选 `fallback` 模型列表；遇到可重试的供应商故障时，后续尝试切换备用模型，而非持续重试原模型。对应 Issue #68446。 |
+| [#68434 保留旧布局 MCP 的协议配置](https://github.com/anomalyco/opencode/pull/68434) | **OPEN** | 修复顶层 `mcp.<name>` 配置读取过程中 `protocol` 字段丢失的问题，使旧布局中的显式协议设置得以保留。 |
+| [#68431 补齐 Responses 推理增量流](https://github.com/anomalyco/opencode/pull/68431) | **OPEN** | 针对 #68430，为 Responses 路由补充 `response.reasoning_text.delta` 处理，改善兼容服务的实时推理显示。 |
+| [#68433 推理文本流式处理的另一修复方案](https://github.com/anomalyco/opencode/pull/68433) | **OPEN** | 同样针对 #68430，补齐各 Responses 路由的推理文本增量处理。与 #68431 存在重叠，应关注后续方案收敛，不能视为两项独立成果。 |
+| [#68439 提示压缩检查点遗漏的子 Agent](https://github.com/anomalyco/opencode/pull/68439) | **OPEN** | 记录检查点未列出的运行中子 Agent 数量，并向父 Agent 提供提示。重点是消除“静默遗漏”，并非已确认取消 20 项限制。 |
+| [#68449 批处理终端面板输入](https://github.com/anomalyco/opencode/pull/68449) | **OPEN** | 将连续输入合并处理，减少逐键发送帧及逐帧等待 PTY 守护进程往返的开销，改善突发输入场景。 |
+| [#68429 实验性会话上下文用量接口](https://github.com/anomalyco/opencode/pull/68429) | **OPEN** | 新增 `GET /api/experimental/session/:sessionID/context/usage`，用于查询会话上下文用量。值得集成监控或用量展示的开发者关注，但接口仍属实验性质。 |
+| [#68443 SDK 环境编写入口](https://github.com/anomalyco/opencode/pull/68443) | **OPEN** | 增加 `@opencode/sdk/environment` 与 `/effect` 子路径，为环境扩展提供 Promise 与 Effect 风格的编写入口；属于环境层级整理系列的第三部分。 |
+| [#68442 WorkspaceProvider 与 HostIdentity](https://github.com/anomalyco/opencode/pull/68442) | **CLOSED，合并状态未知** | 引入 `WorkspaceProvider` 和职责更窄的 `HostIdentity`，并修复 `keepWarm` 定时触发相关问题；属于同一系列的第二部分。 |
+| [#68435 提升环境与工作区契约](https://github.com/anomalyco/opencode/pull/68435) | **CLOSED，合并状态未知** | 调整 `Environment`、`Workspace` 与 `Tool.RegistrationError` 等契约，作为 SDK 和工作区环境层级整理的第一部分，为后续抽象调整铺路。 |
 
 ## 4. 功能需求趋势
 
-**今日仅有 1 条 Issue，不足以判断社区整体需求排名。** 结合该 Issue 与 PR，可观察到以下方向：
+以下是从全部 Issues 提炼的方向，仅代表本次样本，不等同于社区整体优先级。
 
-- **文件与目录上下文接入的可靠性**：目录拖入失败是今日唯一直接反馈；新建文件链接解析修复也指向文件上下文工作流的一致性。相关：[Issue #68424](https://github.com/anomalyco/opencode/issues/68424)、[PR #68427](https://github.com/anomalyco/opencode/pull/68427)。
-- **更精准、低噪声的错误反馈**：工具校验错误聚焦失败字段，文件搜索减少权限报错干扰。相关：[PR #68423](https://github.com/anomalyco/opencode/pull/68423)、[PR #68422](https://github.com/anomalyco/opencode/pull/68422)。
-- **工程效率与可维护性**：CI 耗时优化和诊断日志改进体现了对开发、排障效率的投入。相关：[PR #68428](https://github.com/anomalyco/opencode/pull/68428)、[PR #68421](https://github.com/anomalyco/opencode/pull/68421)。
-
-本批数据没有体现出新模型支持、IDE 集成等方向的新增需求，不能据此推断这些方向的整体热度。
+- **桌面端工作流更完整**：项目分类解决“管理多个项目”，网站实时预览解决“验证生成结果”，说明需求正从编码入口扩展到项目组织与交付流程。参见 [#68436](https://github.com/anomalyco/opencode/issues/68436)、[#68450](https://github.com/anomalyco/opencode/issues/68450)。
+- **Agent 更可靠、状态更透明**：模型回退链关注故障后的持续执行，压缩遗漏问题关注多 Agent 状态的完整呈现。参见 [#68446](https://github.com/anomalyco/opencode/issues/68446)、[#68438](https://github.com/anomalyco/opencode/issues/68438)。
+- **开放集成与协议兼容**：网站 AI 后端诉求、MCP 配置问题和 vLLM 流式推理问题，共同指向与外部应用及服务协同工作的需求。参见 [#68451](https://github.com/anomalyco/opencode/issues/68451)、[#68432](https://github.com/anomalyco/opencode/issues/68432)、[#68430](https://github.com/anomalyco/opencode/issues/68430)。
+- **使用连续性与可迁移性**：Windows 一键迁移、目录占用以及 `/btw` 连续追问，分别涉及跨设备、文件系统和对话层面的工作流中断。参见 [#68448](https://github.com/anomalyco/opencode/issues/68448)、[#68444](https://github.com/anomalyco/opencode/issues/68444)、[#68440](https://github.com/anomalyco/opencode/issues/68440)。
+- **用量展示的一致性**：有用户希望 Desktop/Web 在中文等语言下统一使用 K/M，而非“万”等本地化单位，以便直接比较 token 数量。这是显示规范诉求，不是新增计量能力。参见 [#68437](https://github.com/anomalyco/opencode/issues/68437)。
 
 ## 5. 开发者关注点
 
-1. **文档承诺与实际体验需要一致**：已声明支持的目录附件仍可能在桌面端失败，影响用户对核心输入流程的信任。关注 [#68424](https://github.com/anomalyco/opencode/issues/68424)。
-2. **文件操作后的状态应及时可用**：新建文件链接不应因索引刷新延迟而暂时失效。关注 [#68427](https://github.com/anomalyco/opencode/pull/68427)。
-3. **错误信息要能直接指导修复**：校验错误应定位失败值，停滞日志应保留可读诊断信息，而非堆积完整输入或难以解析的对象。关注 [#68423](https://github.com/anomalyco/opencode/pull/68423)、[#68421](https://github.com/anomalyco/opencode/pull/68421)。
-4. **跨平台与中断边界仍需加固**：Windows 目录权限、peer link 撤销中的中断处理，都是可靠性的具体边界。关注 [#68422](https://github.com/anomalyco/opencode/pull/68422)、[#68425](https://github.com/anomalyco/opencode/pull/68425)。
-5. **测试提速不能以覆盖率退化为代价**：CI 优化方案明确以保留覆盖率为目标，后续值得观察实际耗时收益及验证结果。关注 [#68428](https://github.com/anomalyco/opencode/pull/68428)。
+1. **兼容 API 不应只满足最终结果正确，还要完整支持流式事件。** 接入 vLLM 等服务时，需要关注增量事件是否正确传递，而非仅检查请求最终成功。[#68430](https://github.com/anomalyco/opencode/issues/68430)
+2. **重试不等于容灾。** 同模型重试无法充分应对持续限流或供应商故障；备用模型策略是值得跟踪的可靠性增强。[#68446](https://github.com/anomalyco/opencode/issues/68446)
+3. **配置兼容与上下文裁剪应避免静默丢失。** MCP 协议字段被丢弃、子 Agent 超限后无提示，都会增加排障难度，也容易让系统呈现与实际状态不一致。[#68432](https://github.com/anomalyco/opencode/issues/68432)、[#68438](https://github.com/anomalyco/opencode/issues/68438)
+4. **Windows 生命周期管理仍是实际痛点。** 文件句柄释放与配置、会话、插件迁移，直接影响项目整理和更换设备的成本。[#68444](https://github.com/anomalyco/opencode/issues/68444)、[#68448](https://github.com/anomalyco/opencode/issues/68448)
+5. **SDK 扩展开发者应关注环境契约调整。** 今日系列 PR 涉及工作区提供者和 SDK 编写入口，后续合并情况及接口变化值得持续跟踪。[#68435](https://github.com/anomalyco/opencode/pull/68435)、[#68442](https://github.com/anomalyco/opencode/pull/68442)、[#68443](https://github.com/anomalyco/opencode/pull/68443)
 
 </details>
 
 <details>
 <summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
 
-过去24小时无活动。
+# Pi 社区动态日报｜2026-12-05
+
+## 今日速览
+
+过去 24 小时，提供的数据中有 **3 条 Issue 更新，均已关闭**，讨论集中在会话恢复可靠性，以及分支摘要对文件操作的记录完整性。另有 **1 条开放中的 PR**，旨在减少 TUI 编辑器按词后退时的正则重复编译开销；期间无新版本发布。
+
+> 数据说明：本次仅提供 3 条 Issue 和 1 条 PR，因此全部收录，不补足至 10 条。数据来源标注为 `badlogic/pi-mono`，但条目链接指向 `earendil-works/pi`，下文按条目提供的仓库生成链接。
+
+## 社区热点 Issues
+
+### 1. 临时 Agent 目录导致恢复命令失效
+**[#12844](https://github.com/earendil-works/pi/issues/12844) · CLOSED · 作者：jzhuge**
+
+- **问题**：当 `PI_CODING_AGENT_DIR` 指向仅在单次运行期间存在的临时 overlay 目录时，退出提示仍将该临时路径写入 `pi --agent-dir … --session …`。目录销毁后，用户可能无法通过提示命令找到会话。
+- **为什么重要**：影响采用临时运行环境、目录隔离或自定义启动脚本的开发者；恢复命令需要指向持久化资源，而非短生命周期入口。
+- **社区反应**：1 条评论、0 个 👍，已关闭。提供的数据未说明关闭原因，**不能据此确认已经修复**。
+
+### 2. 嵌套 Code Mode 调用中的文件路径未完整进入分支摘要
+**[#12843](https://github.com/earendil-works/pi/issues/12843) · CLOSED · 作者：ReLHHH**
+
+- **问题**：Code Mode 脚本读取、写入文件后，若后续调用失败，离开分支时生成的摘要可能遗漏此前已涉及的文件路径。
+- **为什么重要**：写入操作已经发生，摘要却可能未记录，导致返回父分支后的上下文与实际文件状态不一致。这关系到代理任务的可追溯性与上下文交接质量。
+- **社区反应**：1 条评论、0 个 👍，已关闭；暂无明确修复或合并信息。
+
+### 3. 信号退出状态可能导致终端丢弃恢复命令
+**[#12842](https://github.com/earendil-works/pi/issues/12842) · CLOSED · 作者：Immac**
+
+- **问题**：据反馈，Pi 收到 `SIGTERM`／`SIGHUP` 后以状态码 `0` 退出。对于依据退出状态决定是否保留 OSC 7577 恢复命令的终端，这可能导致恢复信息丢失。
+- **为什么重要**：影响系统关机、重启等场景下的会话延续能力，暴露出应用退出语义与终端集成之间的兼容性边界。
+- **社区反应**：1 条评论、0 个 👍，已关闭；现有摘要未给出处理结论。
+
+## 重要 PR 进展
+
+### 将按词后退使用的标点正则提升至模块作用域
+**[#12845](https://github.com/earendil-works/pi/pull/12845) · OPEN · 作者：linchengfu**
+
+- **修复内容**：`findWordBackward` 原先在每次按词后退时，都会根据不变的 `PUNCTUATION_REGEX` 重新创建全局正则；该 PR 将其改为模块级一次编译。
+- **价值**：减少编辑器高频按键路径上的重复工作，属于针对 TUI 交互热路径的小规模性能优化。
+- **当前进展**：仍处于开放状态，尚未合并；0 个 👍，评论数未提供。摘要中没有基准测试数据，实际性能收益尚待验证。
+
+## 功能需求趋势
+
+基于本次有限样本，讨论更偏向**可靠性完善**，而非新增功能：
+
+| 方向 | 观察 | 相关条目 |
+|---|---|---|
+| **会话恢复可靠性** | 3 条 Issue 中有 2 条涉及恢复命令，分别指向临时目录生命周期和终端信号退出兼容性 | [#12844](https://github.com/earendil-works/pi/issues/12844)、[#12842](https://github.com/earendil-works/pi/issues/12842) |
+| **分支上下文完整性** | 即使嵌套调用部分失败，摘要仍需反映已经发生的文件操作 | [#12843](https://github.com/earendil-works/pi/issues/12843) |
+| **TUI 热路径性能** | 开发工作关注高频编辑操作中的冗余开销 | [#12845](https://github.com/earendil-works/pi/pull/12845) |
+
+本批数据未出现 IDE 集成或新模型支持相关讨论，不宜据此推断更广泛的社区需求排序。
+
+## 开发者关注点
+
+- **恢复提示必须真正可执行**：提示中的目录应在运行结束后仍然可用，尤其要覆盖临时 overlay 场景。[#12844](https://github.com/earendil-works/pi/issues/12844)
+- **异常退出后的恢复链路不能断**：除输出恢复命令外，还需考虑信号处理、退出码与终端保留策略的配合。[#12842](https://github.com/earendil-works/pi/issues/12842)
+- **失败不能抹去已发生的副作用**：分支摘要应保留失败前已完成的文件读写记录，避免后续代理或开发者误判状态。[#12843](https://github.com/earendil-works/pi/issues/12843)
+- **高频交互应避免重复计算**：按词跳转等编辑热路径值得持续优化，但性能结论仍应以测试为依据。[#12845](https://github.com/earendil-works/pi/pull/12845)
 
 </details>
 
 <details>
 <summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
 
-# Qwen Code 社区动态日报
-**日期：2026-12-05**  
-数据来源：[QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)｜统计范围：过去 24 小时
+# Qwen Code 社区动态日报｜2026-12-05
 
 ## 1. 今日速览
 
-今日动态集中在 **CI 可靠性、运行维护与性能诊断**：新增两条自动化故障报告，分别涉及 Java SDK 集成测试失败和 ECS runner 上的 CLI 更新失败。4 个开放 PR 则聚焦提示缓存下降诊断、worktree 清理重试退避，以及 lint 流水线提速与测试补强；过去 24 小时无新版本发布。
+今日动态主要集中在 **Managed Agent 的运行可靠性、MySQL 测试隔离与 CI 稳定性**，同时涉及 A2A 错误恢复和高延迟终端兼容性。模型切换相关 Issue 经排查指向消费端对会话状态的误判，已关闭；其余修复仍需关注后续验证结果。
 
-> 本次数据仅包含 2 条 Issue 和 4 条 PR，以下全部列出，不补足至 10 条。所有条目均为 OPEN；PR 评论数未提供，不能据此判断评审热度。
+过去 24 小时无新 Release。提供的数据包含 **5 条 Issue、6 条 PR**，下文全部列出，不补足至 10 条；PR 的 `CLOSED` 状态不代表已合并。
 
 ## 2. 社区热点 Issues
 
-### [#19218 Java SDK 主 CI 集成测试失败](https://github.com/QwenLM/qwen-code/issues/19218)
-- **问题概况**：`SDK Java` 工作流中的 `HostedPublicWorkspaceIT.wakeApprovalSurvivesParkingAndHarnessReplacementOnMySql(String)[1]` 测试失败，相关测试环境为 MySQL 8.4、Java 21。
-- **为什么重要**：测试名称涉及工作区停驻、测试 harness 替换后唤醒审批状态的保持，值得排查相关生命周期场景是否存在回归。不过，现有摘要不足以确认根因或实际用户影响。
-- **社区反应**：由 `github-actions[bot]` 自动创建，标记为 `type/bug`、`status/needs-triage`；当前 0 评论、0 👍，尚无人工分析反馈。
+### ① Managed Agent 消息队列清理范围需要限定到所属上下文
+**[Issue #19229](https://github.com/QwenLM/qwen-code/issues/19229)** · OPEN · P2 · 2 条评论
 
-### [#19217 ECS runner 集群 CLI 更新失败](https://github.com/QwenLM/qwen-code/issues/19217)
-- **问题概况**：`Update ECS Runner Qwen` 工作流未能更新至少一台 ECS 主机上的 CLI，部分主机仍运行旧版本；本次目标版本为 `0.29.4`。
-- **为什么重要**：runner 版本不一致可能影响自动化执行环境的一致性与故障复现，应关注失败节点范围及更新恢复情况。这里的目标版本不代表今日发布了新版本。
-- **社区反应**：由 `github-actions[bot]` 自动创建，标记为 `type/bug`、`scope/ci-cd`；当前 0 评论、0 👍，暂无维护者处置结论。
+- **问题**：MySQL 用户消息队列测试虽然已隔离到独立数据库，但定时调度器执行的清理操作仍是全局性的。
+- **重要性**：测试隔离不等于运行时作用域隔离，需要进一步明确消息清理的所有权边界，避免跨上下文干扰。
+- **社区反应**：作为 [PR #19228](https://github.com/QwenLM/qwen-code/pull/19228) 的后续问题提出，已有讨论，尚未关闭。
+
+### ② 模型选择被拒：应澄清 `activeTurn` 的语义
+**[Issue #19225](https://github.com/QwenLM/qwen-code/issues/19225)** · CLOSED · P2 · 3 条评论
+
+- **问题**：最初报告为回合结束后，模型选择请求仍遭遇 `SESSION_BUSY`。
+- **最新诊断**：消费应用将非空的 `WebShellSession.activeTurn` 直接视为“仍在忙碌”，从而引入了拒绝逻辑。
+- **重要性**：集成方不能仅凭 `activeTurn` 非空判断会话是否可切换模型，需要准确理解其生命周期语义。
+- **社区反应**：这是所给 Issue 中评论最多的一条，已关闭；关闭不意味着底层已有代码修复。
+
+### ③ 高延迟终端下 Kitty 键盘协议检测可能失败
+**[Issue #19221](https://github.com/QwenLM/qwen-code/issues/19221)** · OPEN · P2 · 2 条评论
+
+- **问题**：启动时协议探测仅等待 **200 ms**，高延迟连接可能无法及时返回响应。
+- **重要性**：影响远程终端场景下的协议识别与键盘交互兼容性，固定超时是否足够值得评估。
+- **社区反应**：已有 2 条评论，仍处于开放状态；当前摘要未给出确定的修复方案。
+
+### ④ Java SDK 的 MySQL 消息队列集成测试失败
+**[Issue #19226](https://github.com/QwenLM/qwen-code/issues/19226)** · OPEN · 待分诊 · 0 条评论
+
+- **问题**：主干 CI 中，`ManagedUserMessageMySqlIT.compensationRevisitsLockedRowsAfterFixedRoundDespiteInserts` 失败。
+- **重要性**：该测试涉及锁定行补偿处理在持续插入情况下的行为，是消息队列可靠性的验证环节。
+- **社区反应**：由 CI 机器人自动上报，暂无评论；相关测试隔离工作见 [PR #19228](https://github.com/QwenLM/qwen-code/pull/19228)，最终修复效果仍需验证。
+
+### ⑤ Managed Agent 故障门禁测试失败
+**[Issue #19222](https://github.com/QwenLM/qwen-code/issues/19222)** · OPEN · 待分诊 · 0 条评论
+
+- **问题**：`HostedAutomationFaultGatesIT.fg11cHarnessCrashesNeverRunTwiceOnMySql` 等测试失败。
+- **重要性**：涉及 Harness 崩溃后的防重复执行保障，是自动化任务恢复与执行一致性的关键验证。
+- **社区反应**：由机器人自动创建，尚无讨论；仅凭失败信息不能认定生产环境存在同类缺陷。
+
+> **讨论热度提示**：上述 Issue 均为 0 个 👍，评论数为 0–3 条。今日关注点主要由工程风险与修复关联性决定，而非大规模社区投票。
 
 ## 3. 重要 PR 进展
 
-以下 4 个 PR 均处于开放状态，尚不能视为已合并或已发布。
+| PR | 状态 | 功能或修复内容 | 关注价值 |
+|---|---|---|---|
+| [#19228：隔离 MySQL 用户消息队列测试](https://github.com/QwenLM/qwen-code/pull/19228) | OPEN | 将集成测试放入独立临时数据库，并确保测试上下文先关闭、数据库后删除。 | 减少测试间干扰；但全局清理作用域仍由 #19229 跟进。 |
+| [#19227：示例迁移至 pull-mode Harness](https://github.com/QwenLM/qwen-code/pull/19227) | OPEN | 将 `managed-agent-server` Docker Compose 示例及外部 E2E 配置从已退役的 push-mode 桥接迁移到拉取式工作轮询，并为示例对象存储增加预签名 HTTP `GET`/`PUT` 链接支持。 | 对齐当前执行架构，旨在打通外部 MCP E2E。 |
+| [#19224：A2A 转录读取失败后保持任务可恢复](https://github.com/QwenLM/qwen-code/pull/19224) | OPEN | 文件系统错误导致回复查询失败时，返回可重试 JSON-RPC 错误 `-32012`，不保存任务结果；读取恢复后，同一任务可报告完成。 | 避免暂时性存储错误固化为任务终态，改善恢复语义。 |
+| [#19223：移除无可用 Runner 的 CI 分支](https://github.com/QwenLM/qwen-code/pull/19223) | OPEN | 删除 `ecs-update-hz-15` 矩阵项及对应标签声明，更新守卫测试和注释。 | 清理无法被 Runner 接取的 CI 配置。 |
+| [#19220：让 ShellCheck 真正阻断问题](https://github.com/QwenLM/qwen-code/pull/19220) | CLOSED | 修正流水线末尾 `sed` 可能掩盖 ShellCheck 失败退出码的问题，并清理暴露出的存量问题。 | 提升静态检查门禁可信度；数据未提供是否合并。 |
+| [#19219：停驻交接测试统一等待释放](https://github.com/QwenLM/qwen-code/pull/19219) | CLOSED | 在替换停驻的 Harness 前，等待持久化放置状态释放，覆盖唤醒驱动审批场景。 | 减少交接测试中的时序竞争；数据未提供是否合并。 |
 
-| PR | 功能或修复内容 | 开发者价值 |
-|---|---|---|
-| [#19216 提示缓存下降原因日志](https://github.com/QwenLM/qwen-code/pull/19216) | 当同一聊天两次请求之间的缓存输入量下降时，在 debug 日志中输出可能原因；若提示内容发生变化，则指出首个变化部分，例如模型、工具声明或系统指令。 | 增强缓存行为可观测性，辅助排查缓存命中下降；日志给出的是“可能原因”，并非确定性归因。 |
-| [#19215 worktree 保留清理失败后指数退避](https://github.com/QwenLM/qwen-code/pull/19215) | 为 `qwen serve` 的 worktree 保留清理扫描加入按候选项计算的指数退避，避免快照捕获或保护检查失败后持续重复尝试。 | 降低重复失败带来的无效操作，改善长期运行场景的维护稳定性。 |
-| [#19214 并行执行 ShellCheck](https://github.com/QwenLM/qwen-code/pull/19214) | 将 ShellCheck 调用改为 `xargs -P <jobs> -n 1 shellcheck`，并发数取 `min(availableParallelism(), 8)`。 | 通过有上限的逐文件并行检查缩短 lint 等待时间；摘要未提供实测提速数据。 |
-| [#19213 补充增量 Oxlint 编排测试](https://github.com/QwenLM/qwen-code/pull/19213) | 补充增量 Oxlint 检查流程的编排测试，并将 `AGENTS.md` 中的 lint 注释修正为 `Oxlint + ESLint checks`。 | 提升 lint 流水线变更的回归保护，并使开发指引与实际检查流程一致。 |
+*所给 PR 评论数均未提供，无法据此判断评审热度。*
 
 ## 4. 功能需求趋势
 
-**仅从今日两条 Issues 看，信号全部来自自动化故障报告，尚不能推断广泛的用户功能需求。** 当前可识别的方向是：
+今日 Issue 均为缺陷或 CI 故障报告，**没有足够证据支持“新增功能需求排行”**。从全部 Issue 可提炼出以下需求方向：
 
-- **集成测试与生命周期可靠性**：Java SDK 测试失败提示需要关注工作区状态转换相关场景的验证与排障。参考：[Issue #19218](https://github.com/QwenLM/qwen-code/issues/19218)。
-- **执行环境版本一致性**：ECS runner 更新失败凸显自动化基础设施的版本维护问题。参考：[Issue #19217](https://github.com/QwenLM/qwen-code/issues/19217)。
+- **Managed Agent 的隔离与恢复可靠性**：消息队列清理边界、补偿处理和崩溃后防重复执行占据主要关注面，说明运行正确性是当前工程重点。  
+  关联：[#19229](https://github.com/QwenLM/qwen-code/issues/19229)、[#19226](https://github.com/QwenLM/qwen-code/issues/19226)、[#19222](https://github.com/QwenLM/qwen-code/issues/19222)
+- **更明确的会话状态契约**：集成方需要清楚区分“存在回合对象”与“当前不可操作”，降低模型切换等消费逻辑的误判风险。  
+  关联：[#19225](https://github.com/QwenLM/qwen-code/issues/19225)
+- **远程终端交互适配**：协议探测需要考虑高延迟链路，而不只覆盖本地低延迟环境。  
+  关联：[#19221](https://github.com/QwenLM/qwen-code/issues/19221)
 
-结合 PR，可补充观察到 **缓存诊断能力**与 **CI 执行效率**两个开发方向，但不应将其等同于已得到广泛社区支持的需求。参考：[PR #19216](https://github.com/QwenLM/qwen-code/pull/19216)、[PR #19214](https://github.com/QwenLM/qwen-code/pull/19214)。
+本次数据未出现 IDE 集成、新模型支持或性能优化方面的明确新增诉求。
 
 ## 5. 开发者关注点
 
-今日数据尚不足以识别“高频用户反馈”，但可归纳出以下工程痛点：
+1. **区分测试问题与运行时问题**：独立数据库能改善测试隔离，但不能替代对全局清理作用域的修正。  
+   参考：[#19228](https://github.com/QwenLM/qwen-code/pull/19228)、[#19229](https://github.com/QwenLM/qwen-code/issues/19229)
 
-- **异常原因需要更直接可见**：缓存输入量下降时，开发者需要知道哪些提示组成部分发生变化，减少手动比对成本。[PR #19216](https://github.com/QwenLM/qwen-code/pull/19216)
-- **后台维护任务应避免反复失败重试**：worktree 清理遇到捕获或检查异常后，需要合理退避，而非每轮立即重试。[PR #19215](https://github.com/QwenLM/qwen-code/pull/19215)
-- **CI 提速需要配套回归保护**：ShellCheck 并行化与 Oxlint 编排测试分别针对执行耗时和流程正确性，体现效率与稳定性并重。[PR #19214](https://github.com/QwenLM/qwen-code/pull/19214)、[PR #19213](https://github.com/QwenLM/qwen-code/pull/19213)
-- **自动化告警仍待人工确认**：两条故障 Issue 均无评论，下一步应关注根因、影响范围及修复结论，而非仅依据告警标题判断严重程度。[Issue #19218](https://github.com/QwenLM/qwen-code/issues/19218)、[Issue #19217](https://github.com/QwenLM/qwen-code/issues/19217)
+2. **暂时性故障应允许恢复**：A2A 转录读取失败不应固化任务结果；Harness 崩溃后的重复执行保障也需要持续验证。  
+   参考：[#19224](https://github.com/QwenLM/qwen-code/pull/19224)、[#19222](https://github.com/QwenLM/qwen-code/issues/19222)
+
+3. **CI 要既能运行，也能真实报错**：无 Runner 的矩阵项、被管道掩盖的退出码、异步释放未完成等问题，都在削弱门禁信号的可信度。  
+   参考：[#19223](https://github.com/QwenLM/qwen-code/pull/19223)、[#19220](https://github.com/QwenLM/qwen-code/pull/19220)、[#19219](https://github.com/QwenLM/qwen-code/pull/19219)
+
+4. **集成契约与示例需要保持准确**：`activeTurn` 的使用语义和 Harness 接入方式，都可能直接影响消费应用的实现正确性。  
+   参考：[#19225](https://github.com/QwenLM/qwen-code/issues/19225)、[#19227](https://github.com/QwenLM/qwen-code/pull/19227)
+
+**后续重点**：关注 MySQL 队列隔离与清理边界是否形成完整修复、Managed Agent 故障门禁是否恢复，以及 pull-mode 示例和 A2A 恢复方案的验证结果。
 
 </details>
 
 <details>
 <summary><strong>DeepSeek TUI</strong> — <a href="https://github.com/Hmbown/DeepSeek-TUI">Hmbown/DeepSeek-TUI</a></summary>
 
-过去24小时无活动。
+# DeepSeek TUI 社区动态日报
+**日期：2026-12-05｜统计范围：过去 24 小时**
+
+> **数据说明：**标注的数据来源为 `Hmbown/DeepSeek-TUI`，但所提供的 Issue、PR 均指向 `codewhale-hq/Codewhale`，存在仓库归属不一致。以下仅依据所给条目整理，链接指向其实际标注仓库，不将这些动态视为已核实的 DeepSeek TUI 官方进展。
+
+## 1. 今日速览
+
+今日数据包含 **2 条更新的 Issue、1 条更新的 PR，无新版本发布**，讨论集中在安全告警可见性、运行中指令的跨轮次交付，以及技能上下文更新语义。相关 Issue 均尚无评论或点赞，PR 仍处于开放状态，目前不足以判断社区共识或修复成效。
+
+## 2. 社区热点 Issues
+
+*本次仅提供 2 条 Issue，全部列出，不足 10 条不作补充。*
+
+### #7690：安全巡检无法读取告警，风险状态未知
+- **状态：**OPEN｜作者：`devin-ai-integration[bot]`
+- **问题：**夜间安全巡检无法读取代码扫描和 Dependabot 告警列表：`GITHUB_CODEWHALE_SECURITY_PAT` 未配置，默认集成令牌也不具备相应访问权限。
+- **为什么重要：****无法读取告警不等于没有告警。**当前开放告警数量未知，这会影响安全态势判断与后续修复排期。
+- **社区反应：**0 条评论、0 个赞，尚无公开讨论或处置结果。
+- **链接：**[Issue #7690](https://github.com/codewhale-hq/Codewhale/issues/7690)
+
+### #7688：运行中追加的 steer 指令可能在回合结束后再次交付
+- **状态：**OPEN｜作者：`SparkofSpike`
+- **问题：**发送给运行中回合的 steer 指令，有时会在该回合结束后再次到达模型，被当成用户在新回合重复提出的指令。
+- **为什么重要：**可能造成重复执行、任务意图偏移或对话状态混乱，涉及交互式 Agent 的输入消费与回合生命周期边界。
+- **验证情况与社区反应：**报告者表示无法在当前代码树复现；目前 0 条评论、0 个赞。不能据此认定问题已修复或仍可稳定触发。
+- **链接：**[Issue #7688](https://github.com/codewhale-hq/Codewhale/issues/7688)
+
+## 3. 重要 PR 进展
+
+*本次仅提供 1 条 PR，不足 10 条不作补充。*
+
+### #7689：标记旧技能快照被替代，并修正文档
+- **状态：**OPEN｜作者：`SparkofSpike`
+- **修改内容：**
+  - 在后生成的 skills 快照中，明确标记其替代先前快照。
+  - 修正 `always_load` 相关文档。
+- **技术意义：**现有技能快照通过普通 `<system-reminder>` 渲染；当技能状态变化并重新生成上下文时，明确新旧快照的替代关系，有助于减少模型同时参考过期配置与当前配置的歧义。
+- **进展判断：**摘要称这两项改动来自 #7666 相关工作、尚未进入 `main`；该 PR 仍开放，不能视为已交付。
+- **互动情况：**0 个赞；评论数字段缺失，无法判断讨论活跃度。
+- **链接：**[PR #7689](https://github.com/codewhale-hq/Codewhale/pull/7689)
+
+## 4. 功能需求趋势
+
+样本有限，以下是当日条目反映的方向，**不代表已形成高频需求或热度排名**。
+
+| 方向 | 当日信号 | 开发价值 |
+|---|---|---|
+| **Agent 回合与输入一致性** | steer 指令可能跨回合重复交付 | 明确输入归属、消费状态及回合结束边界，降低重复执行风险。[#7688](https://github.com/codewhale-hq/Codewhale/issues/7688) |
+| **动态技能上下文管理** | 新快照需显式替代旧快照 | 使模型更准确地识别当前有效技能配置。[#7689](https://github.com/codewhale-hq/Codewhale/pull/7689) |
+| **安全巡检可观测性** | 自动巡检受令牌配置和权限限制 | 区分“零告警”与“无法读取”，避免安全状态被误判。[#7690](https://github.com/codewhale-hq/Codewhale/issues/7690) |
+
+本次数据未提供 IDE 集成、性能优化或新模型支持方面的明确需求信号。
+
+## 5. 开发者关注点
+
+- **异步交互问题难以复现。**steer 异常在当前代码树无法复现；后续排查宜关注输入标识、消费记录与回合结束时序，而非仅依赖表面行为判断。[#7688](https://github.com/codewhale-hq/Codewhale/issues/7688)
+- **上下文更新需要明确失效语义。**追加新技能快照之外，还需让模型知道旧快照不再有效；这也是此次 PR 的核心修复方向。[#7689](https://github.com/codewhale-hq/Codewhale/pull/7689)
+- **自动化安全巡检依赖正确的凭据与权限。**当前痛点是无法获知告警状态，而非已确认存在多少漏洞；应优先恢复读取能力并重新核验。[#7690](https://github.com/codewhale-hq/Codewhale/issues/7690)
+
+**总体判断：**当日工作更偏向可靠性与状态语义修正，而非新增功能。后续值得跟踪 steer 问题的复现证据、技能快照 PR 的合并状态，以及安全巡检读取权限是否恢复。
 
 </details>
 

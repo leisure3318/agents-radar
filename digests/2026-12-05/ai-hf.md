@@ -1,66 +1,46 @@
 # Hugging Face 热门模型日报 2026-12-05
 
-> 数据来源: [Hugging Face Hub](https://huggingface.co/) | 共 5 个模型 | 生成时间: 2026-12-05 03:22 UTC
+> 数据来源: [Hugging Face Hub](https://huggingface.co/) | 共 1 个模型 | 生成时间: 2026-12-05 09:25 UTC
 
 ---
 
 # Hugging Face 热门模型日报
-**日期：2026-12-05｜基于所提供的 5 个模型快照**
+**日期：2026-12-05｜口径：所提供的周点赞榜样本，共 1 个模型**
 
 ## 今日速览
-
-Qwen4 社区衍生模型占据本期榜单 **3 个席位**，热点集中在去拒答微调与 GGUF 本地部署。两款 Qwen4 GGUF 模型的下载量分别达到 **81,066** 和 **63,594**，显示量化分发是这一样本中最活跃的使用入口。专业应用方面，Google MedGemma 医疗模型与 PaddleOCR 文档识别模型值得关注，其中 PaddleOCR-VL-1.8 的展示点赞数最高，为 **422**。整体来看，本期热点更偏向社区改造、部署便利性与垂直任务，而非单纯追逐通用模型规模。
-
-> **口径说明：**榜单顺序沿用所提供的周点赞趋势排序；展示点赞数、下载数的统计周期未注明，不据此重排。以下分类按主要用途归档，不重复收录；模型能力与许可证仍需查阅模型卡确认。
+今日样本中唯一上榜的模型是 Black Forest Labs 的 **flung-8b**，获得 **138 次点赞、223 次下载**。其任务标注为 `text-generation`，并带有 `feature-extraction`、`language-flow` 标签，值得关注其语言生成与特征提取定位。模型同时标注 `transformers` 和 `safetensors`，提供了接入常见工具链的线索，但实际架构、权重开放情况与使用许可仍需核查模型卡。由于样本仅有一个模型，本日报不据此推断全站趋势，也不将上榜等同于当日发布。
 
 ## 热门模型
 
-### 🧠 语言模型
-本期没有单独归入此类的基础语言模型；相关 Qwen4 衍生版本统一列入“微调与量化”。
+### 🧠 语言模型（LLM、对话模型、指令微调）
 
-### 🎨 多模态与生成
-本期具有图文任务标签的模型，按其主要定位归入下方“专用模型”或“微调与量化”；未出现独立的图像、视频或音频生成模型。
+#### [black-forest-labs/flung-8b](https://huggingface.co/black-forest-labs/flung-8b)
+- **作者：** black-forest-labs
+- **点赞数：** 138
+- **下载数：** 223
+- **一句话说明：** 一款名称标示为 8B、任务标注为文本生成的模型，凭借周点赞热度进入所提供榜单，其 `language-flow` 与特征提取标签构成值得进一步核验的技术看点。
+- **关注要点：** 现有信息不足以确认其是否为对话或指令模型，也无法判断具体架构、基准性能及硬件需求。
 
-### 🔧 专用模型
+### 🎨 多模态与生成（图像、视频、音频、文本到X）
+本次样本暂无相关模型；不因作者身份将 flung-8b 归为图像或多模态模型。
 
-#### [google/medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it)
-- **作者：**google｜**点赞：**182｜**下载：**1,886
-- **一句话说明：**MedGemma 系列医疗方向指令模型，带有图文与 any-to-any 任务标签，其关注点在于医疗专业化与多模态能力的结合，实际输入输出范围及临床适用性需进一步核验。
+### 🔧 专用模型（代码、数学、医疗、嵌入）
+暂无独立条目。flung-8b 虽带有 `feature-extraction` 标签，但尚不足以确认其为专用嵌入模型。
 
-#### [PaddlePaddle/PaddleOCR-VL-1.8](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8)
-- **作者：**PaddlePaddle｜**点赞：**422｜**下载：**14,489
-- **一句话说明：**面向 OCR 与文档理解的视觉语言模型，本期样本中展示点赞数最高，体现了社区对文档数字化、识别与解析工具的持续关注。
-
-### 📦 微调与量化
-
-#### [orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF)
-- **作者：**orcarouter｜**点赞：**295｜**下载：**81,066
-- **一句话说明：**Qwen4 的社区去拒答处理版 GGUF 分发，面向 llama.cpp 等本地运行生态，以本期最高下载量凸显了便捷部署与社区改造版本的吸引力。
-
-#### [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)
-- **作者：**AtomicChat｜**点赞：**282｜**下载：**63,594
-- **一句话说明：**标注为图文任务的 Qwen4 社区 Uncensored GGUF 版本，同时切中本地推理和去拒答需求，但多模态支持范围仍需结合模型卡与运行后端确认。
-
-#### [OpenUncensored/Qwen4-35B-A3B-Uncensored](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored)
-- **作者：**OpenUncensored｜**点赞：**206｜**下载：**1,734
-- **一句话说明：**采用 Transformers／Safetensors 格式的 Qwen4 社区 Uncensored 衍生模型，为研究、继续微调及与 GGUF 版本进行行为对比提供了候选对象。
-
-> **注意：**“Uncensored／abliterated”是社区命名或处理方式，不代表能力增强，也不保证拒答行为被完全移除。
+### 📦 微调与量化（社区微调、GGUF、AWQ）
+本次样本未出现明确的社区微调或量化版本；`safetensors` 是权重存储格式，不代表量化。
 
 ## 生态信号
-
-本期样本中，Qwen4 以三个社区衍生版本占据主要席位，势头集中于去拒答改造与本地部署。两款 GGUF 的下载量明显高于同家族非 GGUF 条目，显示便捷分发和推理工具适配的重要性，但不能据此断言性能更优。MedGemma 与 PaddleOCR 则体现垂直任务热度。榜单呈现开放权重及社区再加工的活力；由于缺少闭源对照，且许可证未核验，不宜推断整体市场份额或认定全部符合严格开源定义。
+本次榜单仅能说明 flung-8b 获得了一定社区关注，尚不足以判断哪个模型家族持续走强。`language-flow` 标签为研究方向提供线索，但不能据此认定具体架构。Hub 托管及 `safetensors` 标签也不等于开放权重或开源许可，需检查文件与授权条款。样本未见 GGUF、AWQ 或社区微调版本，因此无法判断量化、衍生模型及开放生态相对闭源服务的整体走势。
 
 ## 值得探索
+*样本仅含一个模型，以下给出该模型的两个探索方向，不额外虚构推荐条目。*
 
-1. **[PaddleOCR-VL-1.8](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8)**  
-   适合有文档处理需求的团队优先测试，重点评估复杂版式、表格及扫描件上的识别与解析效果。
+1. **[flung-8b：核查语言生成机制](https://huggingface.co/black-forest-labs/flung-8b)**  
+   优先阅读模型卡与配置，确认 `language-flow` 的具体含义，以及生成方式、支持语言和推理依赖，判断其技术差异。
 
-2. **[orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF)**  
-   适合探索本地推理部署；建议比较不同量化档位的内存占用、速度、任务质量及去拒答处理带来的行为变化。
-
-3. **[google/medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it)**  
-   适合开展医疗多模态研究，优先验证专业准确性、幻觉与隐私风险；未经临床验证，不应直接用于诊疗决策。
+2. **[flung-8b：验证特征提取用途](https://huggingface.co/black-forest-labs/flung-8b)**  
+   若模型确实提供相应接口，可测试表示提取、语义相似度等任务；不要仅凭标签将其当作成熟的检索嵌入模型使用。
 
 ---
 *本日报由 [agents-radar](https://github.com/leisure3318/agents-radar) 自动生成。*

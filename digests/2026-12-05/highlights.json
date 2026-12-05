@@ -1,68 +1,68 @@
 {
   "zh": {
     "ai-cli": [
-      "Codex发布0.176.0-alpha.15，暂无变更说明",
-      "Claude Code聚焦桌面工作流与Agent Teams",
-      "OpenCode录得7条PR，涉及附件与文件链接",
-      "Qwen Code提交4条PR，关注缓存与worktree",
-      "Codex出现Windows Hook问题反馈",
-      "9款CLI工具共录得10条Issue、12条PR"
+      "Codex发布0.176.0-alpha.16，变更说明缺失",
+      "Claude Code更新34条Issue，计费归属受关注",
+      "OpenCode更新13条PR，聚焦模型回退与MCP",
+      "Qwen Code推进Managed Agent与故障恢复",
+      "Gemini CLI推进VS Code的JSONC兼容",
+      "Pi关注会话恢复与分支摘要完整性"
     ],
     "ai-agents": [
-      "OpenClaw日录62条PR更新，46条待合并",
-      "OpenClaw推动聊天内完成插件安装与授权",
-      "OpenClaw提交本地记忆写入安全相关补丁",
-      "OpenClaw跟进会话续接与Slack路由问题",
-      "Ollama视觉认证头修复PR关闭，合并待核验",
-      "OpenClaw工具策略时序修复PR关闭，合并待核验"
+      "OpenClaw更新69条PR，可靠性加固成主线",
+      "OpenClaw多项P1反馈：健康检查正常却停工",
+      "OpenClaw的Windows更新失败被标P0",
+      "OpenClaw关闭父子会话完成通知修复PR",
+      "OpenClaw关闭一次性任务回复丢失修复PR",
+      "OpenClaw关闭MCP断连授权失效相关PR"
     ],
     "ai-skills": [
-      "5个Skill首次收录，全部来自Hot榜",
-      "outclass-design安装量62，具体功能待核验",
-      "eidos让架构规格、代码与测试同步演进",
-      "eidos要求每项不变量绑定对应测试",
-      "multi-agent-review以六代理并行评审计划",
-      "multi-agent-review仅在意见分歧时启用推理裁决"
+      "5个新收录Skill均登Hot榜，聚焦开发治理",
+      "outclass-design以62次安装领跑，功能待核",
+      "eidos获13次安装，推动规格代码测试同步",
+      "eidos要求每项架构不变量绑定测试",
+      "multi-agent-review让六名评审并行审计划",
+      "multi-agent-review仅在意见分歧时调用推理档"
     ],
     "ai-trending": [
-      "Decepticon登榜，自主红队Agent日增28星",
-      "Decepticon是本期唯一AI热榜项目",
-      "Decepticon基于Python，面向安全测试自动化",
-      "Decepticon总星数与日增数据冲突，待核验",
-      "Decepticon自主程度与模型依赖尚待确认",
-      "Decepticon授权边界与隔离机制值得核查"
+      "Decepticon成唯一样本，今日新增28星",
+      "Decepticon瞄准自主红队安全测试",
+      "Decepticon基于Python，实际自主程度待验证",
+      "Decepticon总星数标0，与日增28存在矛盾",
+      "Decepticon授权边界与人工审核机制待核查",
+      "AI主题搜索无结果，单项目不足判断行业趋势"
     ],
     "ai-web": [
-      "Anthropic披露预训练损失曲线，讨论发展节奏",
-      "Kaplan回应OpenAI关于能力发展节奏的提议",
-      "Claude Science定位科研工作台，强调可审计产物",
-      "Claude Science原文发布于6月，非12月新品",
-      "Anthropic经济团队整合指数、资助与企业访谈",
-      "Anthropic新增收录3篇，OpenAI无新增抓取"
+      "Anthropic披露预训练损失曲线，讨论能力增速",
+      "Kaplan回应OpenAI：如何衡量前沿模型进步",
+      "Claude Science主打科研工具整合与可审计产物",
+      "Claude Science原发于6月，非12月新品",
+      "Anthropic经济研究整合指数、资助与企业访谈",
+      "OpenAI官网本次无新增抓取，不代表发布放缓"
     ],
     "ai-hn": [
-      "自主发现帖获339分、140评，领跑AI话题",
-      "Claude越狱话题获331分、187评",
-      "OpenAI收入目标担忧与科技股抛售报道受关注",
-      "Anthropic能力度量文章获158分、73评",
-      "OpenAI四维庞加莱预印本主张引热议，待验证",
-      "Million-Bench尝试让AI在现实世界创建公司"
+      "OpenAI Dot主动发现话题获559分、248评",
+      "Claude越狱话题热议，模型可控性再受关注",
+      "OpenAI四维庞加莱论文获187分，证明待验证",
+      "OpenAI矩阵乘法论文跨题价值引181分关注",
+      "Anthropic能力度量文章获167分、86评",
+      "LLM用汇编写C64三维游戏，获119分"
     ],
     "ai-hf": [
-      "Qwen4社区衍生模型占据榜单3席",
-      "Qwen4去拒答GGUF版下载量达81,066",
-      "AtomicChat版Qwen4 GGUF下载量达63,594",
-      "PaddleOCR-VL-1.8获422赞，居样本首位",
-      "Google MedGemma医疗模型获182赞",
-      "OpenUncensored版Qwen4提供继续微调候选"
+      "flung-8b成周点赞榜样本唯一模型",
+      "Black Forest Labs的flung-8b获138赞",
+      "flung-8b获223次下载，标注文本生成任务",
+      "flung-8b带language-flow标签，架构待核",
+      "flung-8b标注特征提取，嵌入用途仍待验证",
+      "flung-8b标注safetensors，开放许可待核"
     ],
     "ai-community": [
-      "Dev.to：Agent工具调用成功仍可能错过UI时限",
-      "Agent验收需区分接口成功与用户可见结果",
-      "Agent可靠性测试应覆盖界面反馈与时延",
-      "Dev.to谈AI与后量子密码：先盘点，别恐慌",
-      "后量子密码准备从资产盘点与风险评估入手",
-      "Dev.to两文仅获4赞、2赞，均无评论"
+      "人工审批到第50次会失效？Dev.to文章获11评",
+      "MCP不是权限边界：工具权限仍须独立约束",
+      "Cloudflare审计Skill引入第二Agent反证",
+      "FDE项目为何失败？定制代码陷阱引讨论",
+      "开发者用Python复核Taalas，质疑两项数字",
+      "AI项目失败复盘获11赞：别只展示成功案例"
     ]
   },
   "en": {}

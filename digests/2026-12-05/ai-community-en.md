@@ -1,6 +1,6 @@
 # Tech Community AI Digest 2026-12-05
 
-> Sources: [Dev.to](https://dev.to/) (2 articles) + [Lobste.rs](https://lobste.rs/) (0 stories) | Generated: 2026-12-05 04:42 UTC
+> Sources: [Dev.to](https://dev.to/) (9 articles) + [Lobste.rs](https://lobste.rs/) (0 stories) | Generated: 2026-12-05 09:25 UTC
 
 ---
 
