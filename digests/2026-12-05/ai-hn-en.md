@@ -1,6 +1,6 @@
 # Hacker News AI Community Digest 2026-12-05
 
-> Source: [Hacker News](https://news.ycombinator.com/) | 30 stories | Generated: 2026-12-05 03:22 UTC
+> Source: [Hacker News](https://news.ycombinator.com/) | 30 stories | Generated: 2026-12-05 04:42 UTC
 
 ---
 
