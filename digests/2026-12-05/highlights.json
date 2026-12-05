@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.337支持Git地址装插件",
+      "Codex发布4个0.176.0 Alpha版本",
+      "Gemini CLI v0.73.0 Nightly发布",
+      "Copilot CLI v1.0.121聚焦企业沙箱",
+      "OpenCode v2.4.5发布，关注MCP断线恢复",
+      "Qwen Code更新24条PR，关注会话恢复"
+    ],
+    "ai-agents": [
+      "OpenClaw更新75条Issue、55条PR",
+      "OpenClaw v2026.12.3加固插件安装安全",
+      "OpenClaw新版强化消息准入安全",
+      "OpenClaw Beta推进单会话共享与角色权限",
+      "OpenClaw启动期工具策略疑可被绕过",
+      "OpenClaw后台输出串入无关会话引关注"
+    ],
+    "ai-skills": [
+      "5个新Skill均登Hot榜，聚焦开发治理",
+      "outclass-design安装量62，功能仍待核验",
+      "eidos安装量13，联动架构、代码与测试",
+      "eidos要求每项架构不变量绑定测试",
+      "multi-agent-review安装量11，专审计划",
+      "multi-agent-review六代理并评，分歧再裁决"
+    ],
+    "ai-trending": [
+      "Decepticon今日新增28星，成唯一样本热点",
+      "Decepticon主打面向红队的自主攻击Agent",
+      "Decepticon采用Python，聚焦安全测试自动化",
+      "Decepticon总星数标0，与日增28矛盾",
+      "Decepticon实际自主程度仍待验证",
+      "Decepticon授权边界与隔离机制值得核查"
+    ],
+    "ai-web": [
+      "Anthropic披露预训练损失曲线",
+      "Kaplan回应OpenAI前沿能力发展节奏提议",
+      "Claude Science定位科学家AI工作台",
+      "Claude Science强调可审计产物与算力接入",
+      "Claude Science原文发布于6月，非今日首发",
+      "Anthropic经济团队整合指数、资助与企业访谈"
+    ],
+    "ai-hn": [
+      "HN热议OpenAI融资与营收压力",
+      "Claude越狱话题跻身HN热度前三",
+      "Anthropic能力度量文章获149分、70评论",
+      "OpenAI矩阵乘法论文相关报道获91分",
+      "OpenAI四维庞加莱相关预印本待专家验证",
+      "LLM汇编编写C64游戏获107分、40评论"
+    ],
+    "ai-hf": [
+      "Qwen4社区衍生模型占据榜单3席",
+      "orcarouter Qwen4 GGUF下载达81,066",
+      "AtomicChat Qwen4 GGUF下载达63,594",
+      "PaddleOCR-VL-1.8获422赞，样本最高",
+      "Google MedGemma医疗模型获1,886下载",
+      "OpenUncensored Qwen4获206赞、1,734下载"
+    ],
+    "ai-community": [
+      "Dev.to笔记本内存讨论获22赞、10评论",
+      "Gemma 4低显存实验：127k上下文耗时27分钟",
+      "编码Agent反复重跑已通过测试，被日志抓包",
+      "Agent自主决策实践引发14条评论",
+      "Agent日志称攻击已清除，实际并未解决",
+      "开发者分析148,502条MCP工具描述"
+    ]
+  },
+  "en": {}
+}
