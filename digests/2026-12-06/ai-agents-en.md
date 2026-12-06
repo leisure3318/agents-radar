@@ -1,6 +1,6 @@
 # OpenClaw Ecosystem Digest 2026-12-06
 
-> Issues: 75 | PRs: 71 | Projects covered: 13 | Generated: 2026-12-06 02:59 UTC
+> Issues: 13 | PRs: 49 | Projects covered: 13 | Generated: 2026-12-06 04:16 UTC
 
 - [OpenClaw](https://github.com/openclaw/openclaw)
 - [NanoBot](https://github.com/HKUDS/nanobot)
@@ -49,14 +49,14 @@ _(English digest skipped to save LLM tokens — see the Chinese report for full 
 <details>
 <summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
 
-No activity in the last 24 hours.
+_(English digest skipped to save LLM tokens — see the Chinese report for full details.)_
 
 </details>
 
 <details>
 <summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
 
-_(English digest skipped to save LLM tokens — see the Chinese report for full details.)_
+No activity in the last 24 hours.
 
 </details>
 
@@ -77,7 +77,7 @@ No activity in the last 24 hours.
 <details>
 <summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
 
-_(English digest skipped to save LLM tokens — see the Chinese report for full details.)_
+No activity in the last 24 hours.
 
 </details>
 
