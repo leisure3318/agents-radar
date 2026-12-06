@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Codex一天连发7个0.176.0 Alpha",
+      "Gemini CLI发布0.73.0 Nightly",
+      "OpenCode更新50条PR，聚焦审批与插件",
+      "Claude Code现工具结果错配反馈",
+      "Qwen Code聚焦子代理编排与调度性能",
+      "Copilot CLI关注冷启动与沙箱初始化"
+    ],
+    "ai-agents": [
+      "OpenClaw发布v2026.10.35稳定分支",
+      "Gateway专用版叠加安全与性能修复",
+      "OpenClaw一天更新75条Issue、71条PR",
+      "OpenClaw出现Beta升级阻断P1问题",
+      "Telegram配置热重启问题列为P1",
+      "原生Codex多分钟响应准备问题列为P1"
+    ],
+    "ai-skills": [
+      "Prisma旗下5个Skill齐登Hot榜",
+      "prisma-orm-setup获47次安装",
+      "prisma-postgres-setup获46次安装",
+      "prisma-client-api获47次安装",
+      "prisma-mongodb-upgrade获45次安装",
+      "prisma-database-setup首次收录"
+    ],
+    "ai-trending": [
+      "Strata单日增804星，领跑AI样本",
+      "llama.cpp单日增173星，本地推理受关注",
+      "两大推理项目包揽样本98.6%新增星",
+      "Strata主打三大桌面平台一键安装",
+      "Figma MCP指南增14星，连接设计工作流",
+      "榜单总star数据异常，项目规模待核实"
+    ],
+    "ai-web": [
+      "Anthropic与OpenAI联合披露密码学弱点",
+      "未发布模型测试发现弱点，攻击条件未披露",
+      "联合声明：不影响NIST后量子密码标准",
+      "两家公司称密码学发现不构成即时公众威胁",
+      "Anthropic与OpenAI加快后量子密码迁移",
+      "Kaplan公开损失曲线，探讨前沿推进边界"
+    ],
+    "ai-hn": [
+      "密码学联合声明相关投稿获1051分",
+      "OpenAI mcpfs获119分、58条评论",
+      "Qe宣称推理速度达llama.cpp两倍",
+      "15款模型静默覆盖指令评测引关注",
+      "D20 Bench用代码评估AI游戏主持能力",
+      "报道：DeepMind生成近2.8万篇论文形式化结果"
+    ],
+    "ai-hf": [
+      "Qwen4 MoE衍生模型包揽本次榜单两席",
+      "Strata版Qwen4获273879次下载",
+      "Strata版Qwen4获216赞，带GGUF标签",
+      "Looped-Qwen4获170赞，下载数仍为零",
+      "Looped-Qwen4探索循环与递归深度",
+      "两款Qwen4衍生模型许可证仍待核验"
+    ],
+    "ai-community": [
+      "会向玩家学习的忍者游戏获54赞、26评论",
+      "Agent酿成事故谁负责？讨论获15赞",
+      "AGENTS.md老化引关注：压缩后护栏还在吗",
+      "NestJS用AsyncLocalStorage隔离AI请求",
+      "租GPU前估算LLM吞吐：简单公式引关注",
+      "Google ADK等三套Agent框架同任务对比"
+    ]
+  },
+  "en": {}
+}
