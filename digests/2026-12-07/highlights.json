@@ -1,68 +1,68 @@
 {
   "zh": {
     "ai-cli": [
-      "Codex连发6个0.176.0 Alpha",
-      "Qwen Code发布CLI正式版及SDK、桌面版",
-      "Gemini CLI新nightly与前日哈希相同",
-      "Claude Code更新50条Issue，暂无新版",
-      "OpenCode各有50条Issue与PR更新",
-      "MCP授权与多代理隔离成CLI共同焦点"
+      "Codex发布0.176.0-alpha.30",
+      "Codex录得16条Issue，反馈量居首",
+      "Claude Code九条Bug聚焦权限与会话",
+      "OpenCode九条PR领跑开发活动",
+      "Qwen Code五条PR覆盖daemon与IDE",
+      "Gemini CLI两条反馈指向Windows路径"
     ],
     "ai-agents": [
-      "OpenClaw发布v2026.12.4",
-      "OpenClaw修补共享聊天恢复时的越权风险",
-      "OpenClaw更新70条Issue、80条PR",
-      "OpenClaw已有ACP断线恢复修复PR",
-      "OpenClaw新增Moonshot CN配置修复PR",
-      "OpenClaw仍有macOS启动与Kimi可用性问题"
+      "OpenClaw升级2026.12.4后被报崩溃循环",
+      "OpenClaw更新41条PR，34条待合并",
+      "Deepgram模型选择已有修复PR待审",
+      "OpenClaw的Windows升级修复待审",
+      "ACP回复同步问题已有开放修复PR",
+      "Deepgram同题多补丁，审查协调成考验"
     ],
     "ai-skills": [
-      "飞书5款Skill齐登Hot榜，各218次安装",
-      "飞书站会报告Skill首入日报，功能待核实",
-      "飞书会议总结Skill登榜，输入格式待确认",
-      "lark-markdown登榜，格式能力待核验",
-      "lark-calendar登榜，日程操作范围未知",
-      "飞书OpenAPI探索Skill登榜，文档待核验"
+      "飞书五款Skill进入Hot榜，各有218次安装",
+      "lark-workflow-standup-report上榜",
+      "lark-workflow-meeting-summary上榜",
+      "lark-markdown上榜，格式能力待核实",
+      "lark-calendar上榜，日程操作范围待核实",
+      "lark-openapi-explorer上榜，文档待查"
     ],
     "ai-trending": [
       "icm-architect报日增2723星，数据待核",
-      "basalt报日增304星，瞄准Blackwell",
-      "icm-architect用文件夹结构表达Agent架构",
+      "icm-architect以文件夹表达Agent架构",
       "icm-architect支持既有工作空间重构",
-      "basalt主打C++本地推理，暂无性能实测",
-      "两款Trending项目总星数均为0，口径异常"
+      "basalt报日增304星，瞄准本地推理",
+      "basalt用C++优化Blackwell推理",
+      "两项目总星数显示为零，榜单口径存疑"
     ],
     "ai-web": [
-      "抓取公告称Anthropic完成IPO，尚待核验",
-      "Anthropic公告称发行11.27亿股",
-      "Anthropic公告列发行价83美元",
-      "Anthropic公告称募资935亿美元，费用未扣",
-      "Anthropic公告日期冲突，非今日上市证据",
-      "Anthropic同步私募正文截断，条款未明"
+      "Anthropic新收录IPO公告，真实性待核",
+      "Anthropic公告称IPO募资约935亿美元",
+      "Anthropic公告称发行价为每股83美元",
+      "Anthropic公告称公司获约916亿美元毛额",
+      "Anthropic公告称超额配售1.47亿股",
+      "Anthropic公告日期冲突，非今日上市确证"
     ],
     "ai-hn": [
-      "OpenAI广告收入年化口径帖获340分",
-      "Claude被指用用户token准备错误报告",
-      "太空数据中心可行性争议引来150条评论",
-      "Mirage宣称22MB集成视觉、OCR等能力",
-      "LLM蜜罐部署经验帖获73分",
-      "PreTrainBench让Agent用16张H100训练模型"
+      "OpenAI广告收入年化口径获340分",
+      "Claude生成问题报告耗用户token引热议",
+      "太空数据中心可行性引159条评论",
+      "Mirage称22MB集成多模态能力，获70分",
+      "LLM蜜罐网络实战获87分、16条评论",
+      "提示缓存称成本降至三分之一，测试却出问题"
     ],
     "ai-hf": [
       "Qwen4-35B-A3B衍生版包揽三席",
-      "ISTA量化版获565赞，下载仍为0",
-      "SC117去拒答版累计下载约77.7万",
-      "OBLITERATUS衍生版获347赞",
-      "GSQ-RCO-GGUF主打混合精度量化",
-      "两款Qwen4去拒答版标注图文任务，能力待核"
+      "ISTA-DASLab量化版获565赞居首",
+      "ISTA-DASLab版下载为零，采用情况待察",
+      "OBLITERATUS去拒答版获347赞",
+      "SC117量化版下载达777324次",
+      "两款Qwen4衍生版标注图文任务，能力待验"
     ],
     "ai-community": [
-      "Agent声称已改代码，Git分支却零变化",
-      "作者称AI修复数据管道后悄然丢失38%行",
-      "MCP共享知识库：跨客户端仍须逐人授权",
-      "假设提示注入已成功，如何堵住数据外流",
-      "Agent工具门禁四类失败案例引发讨论",
-      "Python无序集合可能让提示缓存重启即失效"
+      "Dev.to成本优化文称缓存与路由可省70%",
+      "27B游戏决策模型称耗时0.76秒",
+      "Rust记忆服务器真实查询失效，作者分享修复",
+      "TypeScript代码库如何衡量Agent就绪度",
+      "DroidPath称Android控制提速7500倍",
+      "DroidPath称成本降至二百分之一，基线待核"
     ]
   },
   "en": {}
