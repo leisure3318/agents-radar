@@ -63,7 +63,24 @@
       "TypeScript代码库如何衡量Agent就绪度",
       "DroidPath称Android控制提速7500倍",
       "DroidPath称成本降至二百分之一，基线待核"
+    ],
+    "ai-weekly": [
+      "Codex发布0.174.0正式版及8个预览版",
+      "OpenClaw 2026.12.4被报冷启动崩溃",
+      "Claude Code会话恢复与计费问题受关注",
+      "Anthropic与OpenAI披露密码学弱点发现",
+      "Anthropic提议以损失等指标协调能力推进",
+      "llama.cpp与Blackwell项目basalt上榜"
     ]
   },
-  "en": {}
+  "en": {
+    "ai-weekly": [
+      "Codex 0.174.0 lands alongside eight preview releases",
+      "Gemini CLI, Copilot CLI and Qwen Code see releases",
+      "Agent tools shift focus to reliability and cost visibility",
+      "Anthropic reports AI-assisted EDK II flaw discovery",
+      "OpenCode and OpenClaw show substantial engineering work",
+      "AI security research and crypto disclosures lead debate"
+    ]
+  }
 }
