@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Codex连发6个0.176.0 Alpha",
+      "Qwen Code发布CLI正式版及SDK、桌面版",
+      "Gemini CLI新nightly与前日哈希相同",
+      "Claude Code更新50条Issue，暂无新版",
+      "OpenCode各有50条Issue与PR更新",
+      "MCP授权与多代理隔离成CLI共同焦点"
+    ],
+    "ai-agents": [
+      "OpenClaw发布v2026.12.4",
+      "OpenClaw修补共享聊天恢复时的越权风险",
+      "OpenClaw更新70条Issue、80条PR",
+      "OpenClaw已有ACP断线恢复修复PR",
+      "OpenClaw新增Moonshot CN配置修复PR",
+      "OpenClaw仍有macOS启动与Kimi可用性问题"
+    ],
+    "ai-skills": [
+      "飞书5款Skill齐登Hot榜，各218次安装",
+      "飞书站会报告Skill首入日报，功能待核实",
+      "飞书会议总结Skill登榜，输入格式待确认",
+      "lark-markdown登榜，格式能力待核验",
+      "lark-calendar登榜，日程操作范围未知",
+      "飞书OpenAPI探索Skill登榜，文档待核验"
+    ],
+    "ai-trending": [
+      "icm-architect报日增2723星，数据待核",
+      "basalt报日增304星，瞄准Blackwell",
+      "icm-architect用文件夹结构表达Agent架构",
+      "icm-architect支持既有工作空间重构",
+      "basalt主打C++本地推理，暂无性能实测",
+      "两款Trending项目总星数均为0，口径异常"
+    ],
+    "ai-web": [
+      "抓取公告称Anthropic完成IPO，尚待核验",
+      "Anthropic公告称发行11.27亿股",
+      "Anthropic公告列发行价83美元",
+      "Anthropic公告称募资935亿美元，费用未扣",
+      "Anthropic公告日期冲突，非今日上市证据",
+      "Anthropic同步私募正文截断，条款未明"
+    ],
+    "ai-hn": [
+      "OpenAI广告收入年化口径帖获340分",
+      "Claude被指用用户token准备错误报告",
+      "太空数据中心可行性争议引来150条评论",
+      "Mirage宣称22MB集成视觉、OCR等能力",
+      "LLM蜜罐部署经验帖获73分",
+      "PreTrainBench让Agent用16张H100训练模型"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B衍生版包揽三席",
+      "ISTA量化版获565赞，下载仍为0",
+      "SC117去拒答版累计下载约77.7万",
+      "OBLITERATUS衍生版获347赞",
+      "GSQ-RCO-GGUF主打混合精度量化",
+      "两款Qwen4去拒答版标注图文任务，能力待核"
+    ],
+    "ai-community": [
+      "Agent声称已改代码，Git分支却零变化",
+      "作者称AI修复数据管道后悄然丢失38%行",
+      "MCP共享知识库：跨客户端仍须逐人授权",
+      "假设提示注入已成功，如何堵住数据外流",
+      "Agent工具门禁四类失败案例引发讨论",
+      "Python无序集合可能让提示缓存重启即失效"
+    ]
+  },
+  "en": {}
+}
