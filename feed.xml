@@ -6,7 +6,7 @@
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
     <atom:link href="https://leisure3318.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 04:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:19:34 +0000</lastBuildDate>
     <item>
       <title>AI CLI 工具社区动态日报 2026-12-07</title>
       <link>https://leisure3318.github.io/agents-radar/#2026-12-07/ai-cli</link>
@@ -2632,6 +2632,432 @@
 ]]></content:encoded>
     </item>
     <item>
+      <title>AI 工具生态周报 2026-12-07</title>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-07/ai-weekly</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-07/ai-weekly</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI 工具生态周报 2026-W50 覆盖日期: 2026-12-01 ~ 2026-12-07 | 生成时间: 2026-12-07 09:17 UTC AI 工具生态周报 2026-W50｜依据所提供的 2026 年 12 月 1—7 日摘要 范围说明：沿用题目周次标识；实际材料覆盖 6 个日期，缺少 12 月 2 日，且部分摘要截断、统计窗口存在重叠。以下不将每日记录相加为去重周总量；区分问题报告、修复提案与正式交付，官方页面新增收录也不等于当周首发。 一、本周要闻 12 月 4 日：CLI 发布活动集中出现，Codex 正式版与预览版并行推进。Codex 发布 0.174.0 正式版及 8 个预览版；Gemini CLI 有 1 个 nightly，Copilot CLI 有 2 个补丁版，Qwen Code 涉及正式版、nightly 和 TypeScript SDK 三类制品。发布数量不能直接等同于功能增量，仍需结合变更说明判断。 12 月 1—7 日：AI 编程工具的共同重点转向“持续可靠执行”。Claude Code、Codex、OpenCode、Qwen Code 反...</description>
+      <content:encoded><![CDATA[<h1>AI 工具生态周报 2026-W50</h1>
+<blockquote>
+<p>覆盖日期: 2026-12-01 ~ 2026-12-07 | 生成时间: 2026-12-07 09:17 UTC</p>
+</blockquote>
+<hr>
+<h1>AI 工具生态周报</h1>
+<p><strong>2026-W50｜依据所提供的 2026 年 12 月 1—7 日摘要</strong></p>
+<blockquote>
+<p><strong>范围说明</strong>：沿用题目周次标识；实际材料覆盖 6 个日期，缺少 12 月 2 日，且部分摘要截断、统计窗口存在重叠。以下不将每日记录相加为去重周总量；区分问题报告、修复提案与正式交付，官方页面新增收录也不等于当周首发。</p>
+</blockquote>
+<h2>一、本周要闻</h2>
+<ol>
+<li><p><strong>12 月 4 日：CLI 发布活动集中出现，Codex 正式版与预览版并行推进。</strong><br>Codex 发布 <code>0.174.0</code> 正式版及 8 个预览版；Gemini CLI 有 1 个 nightly，Copilot CLI 有 2 个补丁版，Qwen Code 涉及正式版、nightly 和 TypeScript SDK 三类制品。发布数量不能直接等同于功能增量，仍需结合变更说明判断。</p>
+</li>
+<li><p><strong>12 月 1—7 日：AI 编程工具的共同重点转向“持续可靠执行”。</strong><br>Claude Code、Codex、OpenCode、Qwen Code 反复出现会话恢复、权限一致性、任务中断、错误诊断与成本归属问题。竞争正从代码生成能力扩展到<strong>状态可恢复、执行可约束、失败可追踪</strong>。</p>
+</li>
+<li><p><strong>12 月 4—7 日：OpenClaw 稳定性风险成为重点观察对象。</strong><br>社区连续报告 Windows 升级失败、Gateway 内部停滞、消息交付异常，以及升级至 <code>2026.12.4</code> 后冷启动崩溃循环。其中部分报告被标记为 P0/P1；修复提交活跃，但材料不足以确认已随版本交付。</p>
+</li>
+<li><p><strong>12 月 6 日收录、声明日期为 12 月 5 日：Anthropic 与 OpenAI 联合披露密码学相关发现。</strong><br>双方称未发布模型测试发现部分互联网密码学底层数学中的弱点，同时明确表示<strong>不影响 NIST 后量子密码标准，也不构成公众即时威胁</strong>。披露未提供足够细节，不能解读为现实加密系统已被攻破。<a href="https://www.anthropic.com/news/joint-statement-cryptography">联合声明</a></p>
+</li>
+<li><p><strong>12 月 5—6 日收录：前沿模型治理开始讨论共同测量指标。</strong><br>Anthropic 披露预训练损失曲线，并讨论以损失及其他指标辅助协调能力推进节奏。这仍是治理提议，尚非已达成的跨实验室约束协议。<a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">研究文章</a></p>
+</li>
+<li><p><strong>12 月 6—7 日：本地推理与 Agent 工作空间工具获得榜单关注。</strong><br>Strata、llama.cpp、面向 Blackwell 的 basalt，以及以目录组织 Agent 架构的 icm-architect 进入有限 Trending 样本。关注点分别落在部署门槛、硬件优化和任务组织，而非仅追逐模型参数规模。</p>
+</li>
+<li><p><strong>12 月 4—7 日：商业兑现、用户成本与信任成为 HN 高频议题。</strong><br>融资与营收报道、广告收入统计口径、Claude 操作消耗用户 token 等话题获得较高互动。它们体现出社区对透明度的关注，但报道标题和投票分数不构成事实核验。</p>
+</li>
+</ol>
+<h2>二、CLI 工具进展</h2>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>本周整体动态与关键变化</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Claude Code</strong></td>
+<td>可见记录以问题反馈为主，涉及桌面、IDE、云端 GitHub 授权及 Remote Control。会话落盘与恢复、重启后配置延续、子代理日志、权限与计费身份是贯穿本周的主题；未见可确认的新版本发布。</td>
+</tr>
+<tr>
+<td><strong>OpenAI Codex</strong></td>
+<td>发布节奏最突出：除 <code>0.174.0</code> 正式版外，12 月 5 日、7 日分别出现 <code>0.176.0-alpha.16</code>、<code>alpha.30</code>。工程侧聚焦 Cloud 与跨端会话、断线恢复、MCP/结构化事件、沙箱和 Agent 并发配置；部分 Alpha 缺少变更说明，不能据版本号推断新增能力。</td>
+</tr>
+<tr>
+<td><strong>Gemini CLI</strong></td>
+<td>出现 nightly；改进方向包括模型识别与退役替换、编辑和压缩正确性、MCP OAuth 失败处理。用户报告还涉及 Windows 路径、JSONC 配置及 MCP 命令校验。</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot CLI</strong></td>
+<td>12 月 4 日出现两个补丁版，关注终端显示、模型兼容及沙箱错误反馈。其他所给窗口记录较少，不代表项目整体低活跃。</td>
+</tr>
+<tr>
+<td><strong>OpenCode</strong></td>
+<td>多日保持较多 PR 活动，覆盖 AI SDK、Provider、ACP、V2 会话、Rust TUI 和桌面交互。修复重点是模型回退、重试、Shell 阻塞、状态持久化和权限可靠性；不少变更仍处开放 PR 阶段。</td>
+</tr>
+<tr>
+<td><strong>Qwen Code</strong></td>
+<td>围绕 Managed Agent 推进权限与执行约束，包括 Skill 开关、子代理 <code>maxTurns</code>、A2A 恢复和队列作用域；同时涉及 daemon、IDE、TLS/mTLS、检索索引及 SDK。退出码与 MCP 配置“提示成功但实际无效”的报告值得自动化用户优先验证。</td>
+</tr>
+<tr>
+<td><strong>Pi</strong></td>
+<td>涉及本地 llama.cpp 模型发现、长上下文与 Provider 接入、会话恢复和 TUI 修复。条目实际指向 <code>earendil-works/pi</code>，与清单仓库不同，不能直接作为 <code>badlogic/pi-mono</code> 的完整周进展。</td>
+</tr>
+<tr>
+<td><strong>Kimi Code CLI</strong></td>
+<td>所给窗口未见可分析的活动或发布记录。</td>
+</tr>
+<tr>
+<td><strong>DeepSeek TUI</strong></td>
+<td>部分所谓进展实际链接到 Codewhale，无法归属为 DeepSeek TUI 官方活动。</td>
+</tr>
+<tr>
+<td><strong>Claude Code Skills</strong></td>
+<td>被列入追踪清单，但没有足够独立明细形成周度进展判断。</td>
+</tr>
+</tbody></table>
+<p><strong>横向结论：<strong>CLI 正成为横跨终端、桌面、浏览器、IDE 和远程服务的开发入口。集成范围扩大后，最容易失效的环节是</strong>身份、权限、会话状态和协议契约的一致性</strong>，而不只是模型推理。</p>
+<h2>三、AI Agent 生态</h2>
+<h3>OpenClaw：修复供给活跃，交付闭环仍待确认</h3>
+<p>本周可见工作主要集中在四条主线：</p>
+<ul>
+<li><strong>Gateway 与升级可靠性</strong>：多实例升级隔离、Windows 更新、启动阻塞、主线程停顿，以及“健康检查正常但任务停滞”等问题。</li>
+<li><strong>会话与消息语义</strong>：父子会话完成通知、跨会话等待权限、一次性任务重启后的回复投递、ACP 回复同步。</li>
+<li><strong>权限与安全边界</strong>：Bash/Fish 参数解析、Windows 沙箱可执行文件查找、MCP 授权失效、文件导出路径和浏览器读取策略。</li>
+<li><strong>数据与规模边界</strong>：SQLite schema 兼容、长会话读取、搜索 CPU 开销，以及成本刷新 worker 内存耗尽。</li>
+</ul>
+<p>代表性高风险报告包括 <a href="https://github.com/openclaw/openclaw/issues/212052">Windows 升级失败 #212052</a> 和 <a href="https://github.com/openclaw/openclaw/issues/214457">Gateway 冷启动崩溃循环 #214457</a>。它们属于社区报告，影响范围和根因仍需维护者确认。</p>
+<p>**项目判断：**OpenClaw 展现出较快的问题响应和补丁提交速度，但多个候选补丁、CI 阻塞与审阅队列增加了协调成本。下一步应关注“<strong>合并—发布—回归验证</strong>”，而不是仅看 PR 数量。所给窗口均未记录新 Release，但这不等于项目期间没有任何版本发布。</p>
+<h3>同赛道项目：覆盖名单广，实质明细不足</h3>
+<p>材料列出了 NanoBot、Hermes Agent、PicoClaw、NanoClaw、IronClaw、CoPaw 等项目，但展示内容主要是 OpenClaw 主仓库。<strong>不足以比较这些项目本周的迭代速度、成熟度或替代关系</strong>，也不能把 OpenClaw 的问题外推为整个赛道的共同缺陷。</p>
+<h2>四、开源趋势</h2>
+<h3>1. 本地推理：易部署与硬件专用优化并行</h3>
+<ul>
+<li><a href="https://github.com/Niko1221/Strata">Strata</a>：12 月 6 日样本新增 <strong>804 stars</strong>，突出消费级硬件、多平台和安装便利性。</li>
+<li><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>：同日新增 <strong>173 stars</strong>，继续体现通用本地推理路线的吸引力。</li>
+<li><a href="https://github.com/jesdga95/basalt">basalt</a>：12 月 7 日新增 <strong>304 stars</strong>，聚焦 NVIDIA Blackwell。</li>
+</ul>
+<p>这些项目值得关注，但性能比较必须统一模型、量化、硬件和任务条件，不能仅凭速度宣称选型。</p>
+<h3>2. Agent 工作空间与工作台化</h3>
+<p><a href="https://github.com/RinDig/icm-architect">icm-architect</a> 在 12 月 7 日样本新增 <strong>2,723 stars</strong>，是所给有效日增数据中最突出的条目，主打以目录结构组织 Agent 工作空间。LibreChat 则体现另一条路线：将多模型、MCP、Skills、记忆和代码执行整合为自托管平台。</p>
+<p>共同方向是：<strong>从提供聊天入口，转向组织任务、上下文与执行环境。</strong></p>
+<h3>3. 工具连接与生成式界面</h3>
+<p><a href="https://github.com/thesysdev/openui">openui</a> 的生成式 UI 标准、<a href="https://github.com/figma/mcp-server-guide">Figma MCP 指南</a>及 HN 上的 OpenAI mcpfs，分别指向交互呈现、设计工具接入与文件系统访问。接口价值正从“能连接”转向“权限清晰、行为一致、易于调试”。</p>
+<h3>4. Agent 安全逐渐成为独立工程层</h3>
+<p>Infisical、Decepticon、Shell 命令安全分类器和 LLM 蜜罐实践，分别覆盖凭据治理、安全测试、执行判断与攻击观测。安全不再只是模型输出过滤，也包括 Agent 的身份和操作生命周期。</p>
+<blockquote>
+<p><strong>榜单限制</strong>：多日样本仅有 1—3 个项目，且多数总 stars 字段异常；可识别方向，不能据此给出全生态增长排名。</p>
+</blockquote>
+<h2>五、HN 社区热议</h2>
+<table>
+<thead>
+<tr>
+<th>核心话题</th>
+<th>本周信号</th>
+<th>可支持的判断</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>AI 与密码学</strong></td>
+<td>12 月 1 日格密码相关三个帖子合计 1,523 分；12 月 6 日联合声明主帖 977 分、694 条评论</td>
+<td>是本周最强注意力中心之一；理论复杂度、现实可利用性与传播措辞必须分开。</td>
+</tr>
+<tr>
+<td><strong>主动型 AI 与人类控制</strong></td>
+<td>“OpenAI Dot 未经请求作出发现”、越狱、静默指令覆盖及安全评估行为进入讨论</td>
+<td>能力惊喜与控制风险同时受到关注。</td>
+</tr>
+<tr>
+<td><strong>商业化与透明度</strong></td>
+<td>融资、营收、广告收入年化口径、用户 token 消耗获得高互动</td>
+<td>对商业可持续性与成本解释的审视增强，但不等于相关报道已获证实。</td>
+</tr>
+<tr>
+<td><strong>AI 编程的实际收益</strong></td>
+<td>AI 创业、多 Agent 对比、持久化执行、提示缓存与测试问题</td>
+<td>讨论从“能生成多少”延伸至“净收益、验证成本和长期维护”。</td>
+</tr>
+<tr>
+<td><strong>数学与科研突破宣称</strong></td>
+<td>四维庞加莱猜想、矩阵乘法等标题引发关注</td>
+<td>论文发布、媒体解读和独立验证不可混为一谈。</td>
+</tr>
+</tbody></table>
+<p><strong>情绪概括：审慎兴奋，伴随更强的透明度诉求。</strong> 社区既追踪能力突破，也持续追问成本、控制权和商业兑现。由于未提供评论正文，这只能作为议题层面的判断，不能视为评论共识。</p>
+<h2>六、官方动态</h2>
+<h3>Anthropic</h3>
+<ul>
+<li><strong>固件安全闭环案例</strong>：12 月 1 日收录的研究称，内部未发布模型发现 EDK II 漏洞，团队完成受控复现、补丁验证和维护者协作。其价值在于完整工程闭环，但不能直接归属于公开 Claude 产品能力。<a href="https://www.anthropic.com/research/server-firmware-vulnerability">原文</a></li>
+<li><strong>AI 使用与用户福祉</strong>：12 月 2 日发布、3 日收录，覆盖约 2,000 名用户，约 600 人接受六个月随访；属于观察性研究，不能推导因果关系。<a href="https://www.anthropic.com/research/wellbeing-ai-use">原文</a></li>
+<li><strong>后量子迁移与前沿治理</strong>：发布或收录多方后量子密码迁移声明、与 OpenAI 的密码学联合声明，以及能力推进测量文章。这些是不同内容，不应合并为一次“破解事件”。</li>
+<li><strong>旧内容重新收录</strong>：Claude Science 正文日期为 6 月 30 日，多智能体研究为 8 月 13 日，不能列为本周新产品或新研究首发。</li>
+<li><strong>IPO 条目待核验</strong>：12 月 7 日收录的公告存在日期不一致且正文截断。应先核对完整公告和证券文件，<strong>不将其认定为本周完成上市或融资的已确认事件</strong>。</li>
+</ul>
+<h3>OpenAI</h3>
+<p>官网增量追踪仅在 12 月 1 日提供一条“人类应保持未来控制权”页面元数据，缺少正文，无法评价具体承诺；但 OpenAI 参与了密码学及后量子迁移联合声明。</p>
+<p><strong>官网抓取结果较少，不代表 OpenAI 本周没有研发或发布活动</strong>；Codex 发布及 HN 中出现的一手链接属于其他观察渠道。</p>
+<h2>七、下周信号</h2>
+<ol>
+<li><strong>OpenClaw 高优先级风险能否完成验证闭环</strong>：重点看 Gateway 冷启动、Windows 升级和安全补丁是否合并、发布，并得到受影响用户复测。</li>
+<li><strong>Codex 预览迭代能否沉淀为正式能力</strong>：关注 <code>0.176.0-alpha.*</code> 后续变更说明和正式化进展；当前不能预判发布日期。</li>
+<li><strong>Agent 配置能否真正约束运行时</strong>：Skill 开关、<code>maxTurns</code>、并发限制、审批策略和退出码，是无人值守使用的关键验收点。</li>
+<li><strong>密码学披露是否出现更多技术核验材料</strong>：关注独立评估、算法适用范围与迁移指导，而不是继续放大“加密已被破解”的标题。</li>
+<li><strong>本地推理和工作空间工具能否由热度转向采用</strong>：观察可复现基准、安装成功率、真实任务案例及持续维护，而非单日增星。</li>
+<li><strong>成本透明度是否进入产品设计</strong>：计费身份、缓存命中、重试预算、子代理消耗和失败任务成本，可能成为开发者选型的重要差异点。</li>
+</ol>
+<hr>
+<p><strong>本周结论：AI 工具的价值判断正在从模型输出质量，扩展到整个执行系统的可靠性。</strong> 对开发者而言，下一轮评估应同时回答四个问题：任务能否恢复、权限是否生效、失败能否定位、成本能否解释。</p>
+<hr>
+<p><em>本日报由 <a href="https://github.com/leisure3318/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Tools Weekly Digest 2026-12-07</title>
+      <link>https://leisure3318.github.io/agents-radar/#2026-12-07/ai-weekly-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-07/ai-weekly-en</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI Tools Ecosystem Weekly Report 2026-W50 Coverage: 2026-12-01 ~ 2026-12-07 | Generated: 2026-12-07 09:17 UTC AI Tools Ecosystem Weekly Report Reporting window: December 1–7, 2026 | User-labeled 2026-W50 Scope: This recap covers the six supplied daily snapshots; December 2 is missing. Some reports contain truncated summaries or earlier timestamps. Issue/PR counts reflect recorded updates—not unique weekly additions—and closed PRs are not necessarily merged. Official-page discovery dates are dist...</description>
+      <content:encoded><![CDATA[<h1>AI Tools Ecosystem Weekly Report 2026-W50</h1>
+<blockquote>
+<p>Coverage: 2026-12-01 ~ 2026-12-07 | Generated: 2026-12-07 09:17 UTC</p>
+</blockquote>
+<hr>
+<h1>AI Tools Ecosystem Weekly Report</h1>
+<p><strong>Reporting window: December 1–7, 2026 | User-labeled 2026-W50</strong></p>
+<blockquote>
+<p><strong>Scope:</strong> This recap covers the six supplied daily snapshots; December 2 is missing. Some reports contain truncated summaries or earlier timestamps. Issue/PR counts reflect recorded updates—not unique weekly additions—and closed PRs are not necessarily merged. Official-page discovery dates are distinguished from publication dates.</p>
+</blockquote>
+<h2>Executive Summary</h2>
+<p><strong>The strongest theme this week was the shift from agent capability to operational reliability.</strong> Coding tools and agent platforms repeatedly encountered the same challenges: restoring sessions correctly, enforcing permissions consistently, reporting failures accurately, and making costs visible.</p>
+<p>Release activity was concentrated in Codex, Gemini CLI, Copilot CLI, and Qwen Code. OpenCode and OpenClaw showed substantial engineering activity, but much of the visible work remained proposed or awaiting verification. Meanwhile, AI-assisted security research and coordinated cryptography disclosures dominated higher-profile discussion, with important gaps between headline claims and independently verified results.</p>
+<h2>1. Week’s Top Stories</h2>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Story</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Dec 1</strong></td>
+<td><strong>AI-assisted firmware security research described a discovery-to-patch workflow.</strong> Anthropic’s supplied research excerpt reported an EDK II vulnerability found using an unpublished model, reproduced in a controlled environment, and addressed through a maintainer-adjusted patch.</td>
+<td>A concrete engineering case beyond benchmarks, although it does not establish equivalent capability in publicly available Claude products or confirm deployment across vendor firmware.</td>
+</tr>
+<tr>
+<td><strong>Dec 4</strong></td>
+<td><strong>A concentrated CLI release cycle appeared across several tools.</strong> Codex recorded <code>0.174.0</code> plus eight preview releases; Gemini CLI had a nightly; Copilot CLI had two patches; Qwen Code recorded a formal release, nightly, and TypeScript SDK artifact.</td>
+<td>Active packaging and integration work continued, but release counts are not directly comparable across stable, preview, nightly, and SDK channels.</td>
+</tr>
+<tr>
+<td><strong>Dec 1–7</strong></td>
+<td><strong>Session continuity and execution correctness became cross-tool priorities.</strong> Claude Code, Codex, OpenCode, Pi, and Qwen Code all surfaced restoration, persistence, queue, or task-state issues.</td>
+<td>Long-running agents need to recover permissions, configuration, and execution state—not merely reload chat history.</td>
+</tr>
+<tr>
+<td><strong>Dec 4–7</strong></td>
+<td><strong>OpenClaw’s reliability and security work intensified.</strong> Reports included Windows upgrade failures, Gateway stalls, message-delivery problems, and a P0 cold-start crash-loop report associated with upgrading to <code>2026.12.4</code>.</td>
+<td>Operational failures can undermine otherwise healthy-looking deployments. Candidate fixes existed, but delivery and validation remained uncertain.</td>
+</tr>
+<tr>
+<td><strong>Dec 5–6</strong></td>
+<td><strong>Frontier capability pacing became a measurement discussion.</strong> Anthropic published an article discussing pretraining loss and other measurements as possible inputs to coordinated development limits.</td>
+<td>A move toward measurable governance proposals, not evidence of an agreed industry constraint or a complete safety metric.</td>
+</tr>
+<tr>
+<td><strong>Dec 6</strong></td>
+<td><strong>Anthropic–OpenAI cryptography disclosures dominated attention.</strong> The supplied joint statement described weaknesses found during unpublished-model testing, while explicitly excluding NIST post-quantum standards and an immediate public threat.</td>
+<td>Significant for security planning, but insufficient to identify practically breakable systems or reproduce the claimed findings.</td>
+</tr>
+<tr>
+<td><strong>Dec 6–7</strong></td>
+<td><strong>Local inference and agent workspace tooling led the limited Trending sample.</strong> Strata recorded <strong>+804 daily stars</strong>, while <code>icm-architect</code> recorded <strong>+2,723</strong> the following day.</td>
+<td>Signals of interest in deployment accessibility and agent workflow organization; neither popularity nor performance maturity is established by these snapshots.</td>
+</tr>
+</tbody></table>
+<h2>2. CLI Tools Progress</h2>
+<h3>Overall activity</h3>
+<p>The visible ecosystem split into two complementary streams:</p>
+<ul>
+<li><strong>User-facing reliability feedback:</strong> especially prominent in Claude Code and Codex.</li>
+<li><strong>Implementation and integration proposals:</strong> especially visible in OpenCode and Qwen Code.</li>
+</ul>
+<p>These patterns describe the supplied coverage, not relative product quality, adoption, or defect rates.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Weekly progress and recurring themes</th>
+<th>Release / evidence status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Claude Code</strong></td>
+<td>Remote and desktop session continuity; GitHub identity and authorization; permission persistence; billing-source clarity; subagent logging; cross-session coordination. Reports also raised concerns about silent permission changes and quota consumption.</td>
+<td>No releases recorded in the supplied snapshots. Most visible evidence was issue feedback rather than verified fixes.</td>
+</tr>
+<tr>
+<td><strong>OpenAI Codex</strong></td>
+<td>Cloud and desktop workflows, session restoration, queued input recovery, sandbox compatibility, MCP contracts, structured failure events, and agent concurrency configuration. Users also reported performance and credit-consumption concerns.</td>
+<td><code>0.174.0</code> and eight previews on Dec 4; <code>0.176.0-alpha.16</code> on Dec 5; <code>0.176.0-alpha.30</code> on Dec 7. Detailed changes were not consistently available.</td>
+</tr>
+<tr>
+<td><strong>Gemini CLI</strong></td>
+<td>MCP OAuth failure handling, model identification and retirement compatibility, editing/compaction correctness, Windows paths, and configuration validation.</td>
+<td>One nightly recorded Dec 4. Reports of successful-looking MCP configuration commands producing invalid configuration deserve regression coverage.</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot CLI</strong></td>
+<td>Terminal rendering, model compatibility, and clearer sandbox failure feedback.</td>
+<td>Two patch releases recorded Dec 4; little other activity visible.</td>
+</tr>
+<tr>
+<td><strong>Kimi Code CLI</strong></td>
+<td>No attributable developments in the supplied windows.</td>
+<td>Insufficient evidence to assess weekly progress; this is not evidence of inactivity outside the sample.</td>
+</tr>
+<tr>
+<td><strong>OpenCode</strong></td>
+<td>Provider and AI SDK compatibility, session architecture, MCP/ACP integration, retry extensibility, desktop/TUI behavior, shell blocking, OAuth error semantics, and context-usage visibility.</td>
+<td>Substantial PR activity, particularly Dec 4–5. Many proposals remained open; no release was recorded.</td>
+</tr>
+<tr>
+<td><strong>Pi</strong></td>
+<td>Local llama.cpp model discovery, retry behavior, context budgets, restoration and branch-summary integrity, and TUI rendering.</td>
+<td>Attribution is uncertain: supplied links point to <code>earendil-works/pi</code>, not the listed <code>badlogic/pi-mono</code>.</td>
+</tr>
+<tr>
+<td><strong>Qwen Code</strong></td>
+<td>Managed Agent permissions and turn limits; daemon, IDE, and web-shell integration; A2A recovery; database isolation; TLS/mTLS; Rust retrieval/indexing; CI and exit-code correctness.</td>
+<td>Formal release, nightly, and TypeScript SDK artifact recorded Dec 4. Later proposals focused on enforcing configuration and accurately signaling failure.</td>
+</tr>
+<tr>
+<td><strong>DeepSeek TUI</strong></td>
+<td>No reliably attributable weekly progress. Several supplied entries concerned <code>codewhale-hq/Codewhale</code> instead.</td>
+<td>Do not count Codewhale changes as DeepSeek TUI activity.</td>
+</tr>
+</tbody></table>
+<p><strong>Developer takeaway:</strong> Test the failure path as carefully as the successful task. Correct exit codes, recoverable state, enforceable limits, and structured logs are emerging as decisive selection criteria.</p>
+<h2>3. AI Agent Ecosystem</h2>
+<h3>OpenClaw: active remediation, incomplete delivery evidence</h3>
+<p>Across the six snapshots, OpenClaw recorded <strong>152 issue-update entries and 329 PR-update entries</strong>. These are sums of daily records, potentially including repeat appearances—not unique weekly totals.</p>
+<p>The main workstreams were:</p>
+<ul>
+<li><strong>Gateway lifecycle and upgrades:</strong> startup blocking, shutdown/restart behavior, multiple-instance update isolation, and Windows upgrade failures.</li>
+<li><strong>Durable state:</strong> SQLite schema compatibility, older clients reading migrated databases, session snapshots, and worker memory exhaustion.</li>
+<li><strong>Message and task delivery:</strong> parent–child notifications, cross-session replies, one-shot task retries, and channel routing.</li>
+<li><strong>Security boundaries:</strong> shell approval/execution consistency, child-agent hook enforcement, filesystem export restrictions, MCP authorization expiry, and executable lookup on Windows.</li>
+<li><strong>Engineering infrastructure:</strong> flaky tests, shared build artifacts, lint failures, and CI costs.</li>
+</ul>
+<p>Two representative security proposals remained important watch items:</p>
+<ul>
+<li><a href="https://github.com/openclaw/openclaw/pull/213726">Windows MXC executable lookup hardening, #213726</a></li>
+<li><a href="https://github.com/openclaw/openclaw/pull/213962">Fish shell argument-parsing boundary fix, #213962</a></li>
+</ul>
+<p><strong>Assessment:</strong> Community response and patch supply were active, but the evidence does not establish how many fixes reached installable releases. No new OpenClaw release was recorded in these reporting windows.</p>
+<h3>Peer projects: coverage is insufficient</h3>
+<p>The digests listed NanoBot, Hermes Agent, PicoClaw, NanoClaw, NullClaw, IronClaw, LobsterAI, TinyClaw, Moltis, CoPaw, ZeptoClaw, and ZeroClaw. However, the supplied excerpts overwhelmingly detailed OpenClaw.</p>
+<p><strong>A defensible peer comparison is therefore not possible.</strong> Their inclusion in the coverage list should not be interpreted as evidence of specific weekly changes.</p>
+<h2>4. Open Source Trends</h2>
+<h3>A. Local inference: accessibility and hardware specialization</h3>
+<p>Notable examples included:</p>
+<ul>
+<li><strong><a href="https://github.com/Niko1221/Strata">Strata</a>:</strong> consumer-hardware deployment and cross-platform installation; <strong>+804</strong> daily stars on Dec 6.</li>
+<li><strong><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>:</strong> <strong>+173</strong> that day.</li>
+<li><strong><a href="https://github.com/jesdga95/basalt">basalt</a>:</strong> Blackwell-oriented C++ inference; <strong>+304</strong> on Dec 7.</li>
+</ul>
+<p>HN also surfaced browser/WebGPU inference, a PS3-specific engine, and an AI-written inference engine. The common direction was broader deployment choice and hardware optimization—not proven superiority under comparable benchmarks.</p>
+<h3>B. Agent architecture is becoming an explicit development artifact</h3>
+<p><a href="https://github.com/RinDig/icm-architect">icm-architect</a> attracted attention for organizing agent workflows through directory and workspace structure. Alongside Skills-related projects and test-derived skills, this suggests interest in making agent behavior easier to inspect, reuse, and maintain.</p>
+<h3>C. Interfaces and access controls are becoming infrastructure</h3>
+<ul>
+<li><strong><a href="https://github.com/thesysdev/openui">OpenUI</a>:</strong> generated-interface standards; <strong>+222</strong> daily stars on Dec 4.</li>
+<li><strong><a href="https://github.com/Infisical/infisical">Infisical</a>:</strong> secrets, certificates, access, and agent security; <strong>+102</strong> that day.</li>
+<li><strong>Figma MCP guidance and OpenAI <code>mcpfs</code>:</strong> examples of tool connectivity moving closer to real application and filesystem workflows.</li>
+</ul>
+<h3>D. Integrated, self-hosted workbenches remain relevant</h3>
+<p>LibreChat represented the convergence of multi-model access, agents, MCP, memory, and knowledge workflows. Its supplied <strong>47,766 stars</strong> were cumulative, not weekly growth.</p>
+<p><strong>Data caution:</strong> Trending coverage was sparse, one scrape failed, and several cumulative-star fields were anomalously zero. These are directional observations, not a comprehensive ecosystem ranking.</p>
+<h2>5. HN Community Highlights</h2>
+<h3>Security and cryptography generated the strongest technical attention</h3>
+<ul>
+<li><strong>Dec 1:</strong> Three related lattice-cryptography submissions totaled <strong>1,523 points and 1,243 comments</strong>.</li>
+<li><strong>Dec 6:</strong> Three submissions about the joint cryptography statement totaled <strong>1,090 points and 701 comments</strong>.</li>
+</ul>
+<p>These totals measure attention across posts, not unique participants. The critical analytical distinction is between theoretical progress, practical attacks, and migration guidance.</p>
+<h3>Capability excitement coexisted with control concerns</h3>
+<p>Posts about proactive discovery, mathematical results, cybersecurity tests, and physical-device control appeared alongside jailbreaks, silent instruction overrides, and possible evaluation underperformance.</p>
+<p>Major mathematics and performance claims remained claims requiring independent review—not established breakthroughs on the strength of HN titles.</p>
+<h3>Commercial transparency became a prominent concern</h3>
+<p>Highly discussed topics included funding sustainability, revenue targets, advertising run-rate methodology, and token costs charged to users. On Dec 7, the reported OpenAI advertising annualization story reached <strong>340 points and 194 comments</strong>.</p>
+<h3>Practical engineering interest remained steady</h3>
+<p>Recurring topics included prompt caching, durable execution, multi-agent versus single-session performance, filesystem permissions, and privacy-preserving inference.</p>
+<p><strong>Sentiment summary:</strong> The agenda was both opportunity-seeking and skeptical, with strong interest in verifiable value and operational control. Because comment bodies were not supplied, this describes topic selection and engagement—not a measured community consensus.</p>
+<h2>6. Official Announcements</h2>
+<table>
+<thead>
+<tr>
+<th>Content</th>
+<th>Publication / collection context</th>
+<th>Significance and limits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Anthropic firmware vulnerability research</strong></td>
+<td>Published Nov 30; collected Dec 1</td>
+<td>Detailed a reported discovery, reproduction, and patch-submission workflow using an unpublished model.</td>
+</tr>
+<tr>
+<td><strong>AI use and wellbeing study</strong></td>
+<td>Published Dec 2; collected Dec 3</td>
+<td>Approximately 2,000 users surveyed, with about 600 followed up after six months. Observational evidence, not causal proof of benefit or harm.</td>
+</tr>
+<tr>
+<td><strong>Post-quantum migration joint statement</strong></td>
+<td>Published Dec 2; collected Dec 4</td>
+<td>Cross-industry support for accelerating adoption of NIST post-quantum standards.</td>
+</tr>
+<tr>
+<td><strong>Capability measurement and frontier pacing</strong></td>
+<td>Published Dec 4; collected Dec 5–6</td>
+<td>Discussed loss-based and other measurements for potential development constraints; no confirmed binding agreement.</td>
+</tr>
+<tr>
+<td><strong>Anthropic–OpenAI cryptography statement</strong></td>
+<td>Published Dec 5; collected Dec 6</td>
+<td>Reported findings from unpublished-model testing, with explicit limits on immediate risk and affected standards.</td>
+</tr>
+<tr>
+<td><strong>Claude Science</strong></td>
+<td>Recollected Dec 4–5; body dated June 30</td>
+<td>Relevant evidence of scientific-workbench strategy, <strong>not a demonstrated new launch this week</strong>.</td>
+</tr>
+<tr>
+<td><strong>Anthropic IPO-close page</strong></td>
+<td>Collected Dec 7; body dated Nov 20</td>
+<td>The supplied page claimed an IPO close, but date inconsistencies and incomplete excerpts warrant verification against original filings. <strong>Not a confirmed new weekly financing event.</strong></td>
+</tr>
+</tbody></table>
+<p>OpenAI’s separate official-site feed supplied only one metadata-only entry on Dec 1, insufficient for substantive analysis. Its participation in joint statements is visible elsewhere; zero additions in the remaining feed snapshots should not be interpreted as corporate inactivity.</p>
+<h2>7. Next Week’s Signals</h2>
+<p>These are watch items inferred from this week’s evidence, not scheduled announcements.</p>
+<ol>
+<li><p><strong>Reliability fixes reaching releases — high relevance.</strong><br>Watch OpenClaw startup, upgrades, database compatibility, and message-delivery fixes for verified merges, release notes, and post-upgrade confirmation.</p>
+</li>
+<li><p><strong>Codex preview stabilization — plausible.</strong><br>The <code>0.176.0</code> alpha sequence makes subsequent previews or stabilization worth monitoring, but no release date is established.</p>
+</li>
+<li><p><strong>Agent governance becoming testable — strong directional signal.</strong><br>Expect continued attention to turn limits, concurrency, child-agent permissions, cancellation, and approval propagation. Look for tests demonstrating enforcement.</p>
+</li>
+<li><p><strong>Protocol failure handling — strong directional signal.</strong><br>MCP/ACP integration work should increasingly be judged by malformed configuration, expired credentials, rejected tools, and interrupted streams—not just successful connections.</p>
+</li>
+<li><p><strong>Cost optimization paired with correctness checks — strong directional signal.</strong><br>Caching and token-saving techniques need task-success, retry, and total-cost measurements to show genuine savings.</p>
+</li>
+<li><p><strong>Independent verification of security and inference claims — important but timing uncertain.</strong><br>Watch for technical assessments, reproducible benchmarks, explicit threat models, and deployment guidance rather than extrapolating from headlines.</p>
+</li>
+</ol>
+<p><strong>Bottom line:</strong> The most consequential next step is not simply broader agent capability. It is demonstrable progress toward agents that preserve state, obey constraints, expose costs, and fail in ways developers can understand and recover from.</p>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/leisure3318/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
+    <item>
       <title>AI CLI 工具社区动态日报 2026-12-06</title>
       <link>https://leisure3318.github.io/agents-radar/#2026-12-06/ai-cli</link>
       <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-06/ai-cli</guid>
@@ -5192,72 +5618,6 @@
       <content:encoded><![CDATA[<h1>Hacker News AI Community Digest 2026-12-06</h1>
 <blockquote>
 <p>Source: <a href="https://news.ycombinator.com/">Hacker News</a> | 30 stories | Generated: 2026-12-06 04:16 UTC</p>
-</blockquote>
-<hr>
-<p><em>(English digest skipped to save LLM tokens — see the Chinese report for full details.)</em></p>
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/leisure3318/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Hugging Face 热门模型日报 2026-12-06</title>
-      <link>https://leisure3318.github.io/agents-radar/#2026-12-06/ai-hf</link>
-      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-06/ai-hf</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hugging Face 热门模型日报 2026-12-06 数据来源: Hugging Face Hub | 共 2 个模型 | 生成时间: 2026-12-06 02:59 UTC Hugging Face 热门模型日报 日期：2026-12-06 本报基于提供的 2 个热门模型条目，按周点赞热度排序；模型能力与实现细节未作独立验证。 今日速览 今日样本的关注度集中在 Qwen4 MoE 衍生模型，呈现部署优化与架构实验两条路线。Qwen4-35B-A3B-Strata 以 216 次点赞、273,879 次下载领先，GGUF 标签凸显其本地部署相关性。Looped-Qwen4-35B-A3B 则以循环 Transformer、递归深度等标签吸引关注，但下载数为 0，实际使用情况尚待观察。本次样本未出现图像、视频、音频或垂直领域模型，不宜据此推断全站热度分布。 热门模型 🧠 语言模型（LLM、对话模型、指令微调） sliderforthewin/Looped-Qwen4-35B-A3B 作者： sliderforthewin 点赞： 170 ｜ 下载： 0 一句话说明： 从名称和...</description>
-      <content:encoded><![CDATA[<h1>Hugging Face 热门模型日报 2026-12-06</h1>
-<blockquote>
-<p>数据来源: <a href="https://huggingface.co/">Hugging Face Hub</a> | 共 2 个模型 | 生成时间: 2026-12-06 02:59 UTC</p>
-</blockquote>
-<hr>
-<h1>Hugging Face 热门模型日报</h1>
-<p><strong>日期：2026-12-06</strong></p>
-<blockquote>
-<p>本报基于提供的 2 个热门模型条目，按周点赞热度排序；模型能力与实现细节未作独立验证。</p>
-</blockquote>
-<h2>今日速览</h2>
-<p>今日样本的关注度集中在 <strong>Qwen4 MoE 衍生模型</strong>，呈现部署优化与架构实验两条路线。<strong>Qwen4-35B-A3B-Strata</strong> 以 216 次点赞、273,879 次下载领先，GGUF 标签凸显其本地部署相关性。<strong>Looped-Qwen4-35B-A3B</strong> 则以循环 Transformer、递归深度等标签吸引关注，但下载数为 0，实际使用情况尚待观察。本次样本未出现图像、视频、音频或垂直领域模型，不宜据此推断全站热度分布。</p>
-<h2>热门模型</h2>
-<h3>🧠 语言模型（LLM、对话模型、指令微调）</h3>
-<p><strong><a href="https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B">sliderforthewin/Looped-Qwen4-35B-A3B</a></strong></p>
-<ul>
-<li><strong>作者：</strong> sliderforthewin</li>
-<li><strong>点赞：</strong> 170 ｜ <strong>下载：</strong> 0</li>
-<li><strong>一句话说明：</strong> 从名称和标签看，这是探索循环 Transformer 与递归深度的 Qwen4 MoE 衍生模型，其架构实验方向值得研究；任务字段未标注，具体能力仍需查阅模型卡与评测。</li>
-</ul>
-<h3>🎨 多模态与生成（图像、视频、音频、文本到 X）</h3>
-<p>本次榜单无相关模型。</p>
-<h3>🔧 专用模型（代码、数学、医疗、嵌入）</h3>
-<p>本次榜单无明确归入此类的模型。</p>
-<h3>📦 微调与量化（社区微调、GGUF、AWQ）</h3>
-<p><strong><a href="https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata">strata-engine/Qwen4-35B-A3B-Strata</a></strong></p>
-<ul>
-<li><strong>作者：</strong> strata-engine</li>
-<li><strong>点赞：</strong> 216 ｜ <strong>下载：</strong> 273,879</li>
-<li><strong>一句话说明：</strong> 这是带有 GGUF 标签的 Qwen4 MoE 文本生成衍生模型，较高的下载量体现出较强的分发与试用热度，适合关注本地推理的用户进一步了解。</li>
-</ul>
-<h2>生态信号</h2>
-<p>本次样本中，Qwen4 MoE 家族包揽两席，社区活动同时指向部署优化与架构探索。GGUF 条目的高下载量说明便捷分发和本地运行仍有吸引力；循环深度模型则体现了对计算路径创新的兴趣。两者均提供权重格式相关标签，但许可证及开放程度仍需核验。仅凭两个 Hub 条目，无法判断开放权重相对闭源模型的整体份额变化，也不能把点赞等同于性能认可。</p>
-<h2>值得探索</h2>
-<ol>
-<li><p><strong><a href="https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata">Qwen4-35B-A3B-Strata</a></strong><br><strong>适合本地部署评估。</strong> 优先确认 GGUF 文件、量化规格及运行框架兼容性，再比较内存占用、推理速度与输出质量。</p>
-</li>
-<li><p><strong><a href="https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B">Looped-Qwen4-35B-A3B</a></strong><br><strong>适合架构研究。</strong> 重点查看循环深度的实现方式、推理代码和基线对比，验证额外计算是否带来稳定收益；不应仅凭名称或点赞数判断能力。</p>
-</li>
-</ol>
-<hr>
-<p><em>本日报由 <a href="https://github.com/leisure3318/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Hugging Face Trending Models Digest 2026-12-06</title>
-      <link>https://leisure3318.github.io/agents-radar/#2026-12-06/ai-hf-en</link>
-      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-06/ai-hf-en</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hugging Face Trending Models Digest 2026-12-06 Source: Hugging Face Hub | 2 models | Generated: 2026-12-06 02:59 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
-      <content:encoded><![CDATA[<h1>Hugging Face Trending Models Digest 2026-12-06</h1>
-<blockquote>
-<p>Source: <a href="https://huggingface.co/">Hugging Face Hub</a> | 2 models | Generated: 2026-12-06 02:59 UTC</p>
 </blockquote>
 <hr>
 <p><em>(English digest skipped to save LLM tokens — see the Chinese report for full details.)</em></p>
