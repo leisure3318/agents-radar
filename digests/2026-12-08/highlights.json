@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.339扩展云模型入口",
+      "Codex连发8个Alpha，聚焦沙箱与容量问题",
+      "Gemini CLI发布v0.72.1及新版Nightly",
+      "Copilot CLI强化沙箱恢复与执行控制",
+      "OpenCode v2.4.6支持Gemini原生音视频读取",
+      "Qwen Code更新50条PR，推进托管Agent"
+    ],
+    "ai-agents": [
+      "OpenClaw发布v2026.12.6-beta.2",
+      "OpenClaw重启后保留已确认的后续任务",
+      "OpenClaw新版保留子智能体结果",
+      "OpenClaw恢复任务仍受原请求者权限约束",
+      "OpenClaw更新88条PR，66条仍待合并",
+      "OpenClaw跨平台告警：数据库锁与网关退出"
+    ],
+    "ai-skills": [
+      "skill-security登Hot榜，安装量42",
+      "skill-security结合静态扫描与语义复核",
+      "skill-security支持SARIF对接CI",
+      "skill-security要求凭证外传直接判拒装",
+      "resume-quantifier用追问补齐简历指标",
+      "happywan-pe安装量16，功能说明仍待核实"
+    ],
+    "ai-web": [
+      "Anthropic随机提供400个Claude Code账户",
+      "Claude Code研究：半年未见更多完成论文",
+      "Claude Code实验组稳健性检验使用高11百分点",
+      "受访研究者编码Agent常用率从20%升至40%",
+      "早期Agent用户表现更好，不等于因果收益",
+      "Anthropic新增两篇内容，实为同一研究"
+    ],
+    "ai-hn": [
+      "AI时代还值得学习吗？HN热议达506条评论",
+      "AI使用技能有长期价值吗？HN获295分",
+      "Amazon Ergo对比Claude代码审查引关注",
+      "Claude证明abc猜想？突破主张仍待核验",
+      "Frostbyte瞄准Claude Code任务协作",
+      "Verre用14MB Rust界面兼容多款编码助手"
+    ],
+    "ai-arxiv": [
+      "Proximal Actor-Critic重探长任务信用分配",
+      "Muon研究：切换训练数据后旧动量或致遗忘",
+      "JudgeFolio用投资组合思路加权LLM评审",
+      "GPT-2参数提取需特殊接口及7.5亿次查询",
+      "DejaVuBench检验Agent超长程经验学习",
+      "Swarm研究用反事实信用训练多Agent通信"
+    ],
+    "ai-hf": [
+      "cohere-transcribe-2.0获301赞",
+      "Cohere转写模型仅10次下载，性能待验证",
+      "Vidu-S3获168赞，主打图像到视频",
+      "Vidu-S3带视频编辑与视频到视频标签",
+      "Vidu-S3下载数为0，权重可用性待核实",
+      "两款热门模型均标注safetensors格式"
+    ],
+    "ai-community": [
+      "AI写了多少代码？Dev.to讨论获40赞",
+      "测试也要被测试：开源质量分析器获33赞",
+      "浏览器Agent该复用还是克隆会话？",
+      "七份AI缺陷报告交给真实SQLite验证",
+      "别只说小心：Agent沙箱权限引15条评论",
+      "Agent运行无法回放，间歇故障怎么查？"
+    ]
+  },
+  "en": {}
+}
