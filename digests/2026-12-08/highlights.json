@@ -1,68 +1,68 @@
 {
   "zh": {
     "ai-cli": [
-      "Claude Code v2.1.339扩展云模型入口",
-      "Codex连发8个Alpha，聚焦沙箱与容量问题",
-      "Gemini CLI发布v0.72.1及新版Nightly",
-      "Copilot CLI强化沙箱恢复与执行控制",
-      "OpenCode v2.4.6支持Gemini原生音视频读取",
-      "Qwen Code更新50条PR，推进托管Agent"
+      "Codex发布0.176.0-alpha.40",
+      "Claude Code更新17条Issue，权限问题受关注",
+      "OpenCode更新6条PR，推进原生CLI发布准备",
+      "Qwen Code遭遇MCP上下文超限反馈",
+      "Gemini CLI推进旧会话恢复与临时目录清理",
+      "Copilot CLI配置变更触发重新授权讨论"
     ],
     "ai-agents": [
-      "OpenClaw发布v2026.12.6-beta.2",
-      "OpenClaw重启后保留已确认的后续任务",
-      "OpenClaw新版保留子智能体结果",
-      "OpenClaw恢复任务仍受原请求者权限约束",
-      "OpenClaw更新88条PR，66条仍待合并",
-      "OpenClaw跨平台告警：数据库锁与网关退出"
+      "OpenClaw发布v2026.12.6-beta.3",
+      "OpenClaw新版降低云端首条请求丢失风险",
+      "OpenClaw修正子任务结束后的等待状态",
+      "OpenClaw改善大型会话列表分页",
+      "OpenClaw跨会话无回复已有开放修复PR",
+      "OpenClaw移动端审批范围问题待修复合并"
     ],
     "ai-skills": [
-      "skill-security登Hot榜，安装量42",
+      "skill-security以42次安装领跑本批新榜",
       "skill-security结合静态扫描与语义复核",
-      "skill-security支持SARIF对接CI",
-      "skill-security要求凭证外传直接判拒装",
-      "resume-quantifier用追问补齐简历指标",
-      "happywan-pe安装量16，功能说明仍待核实"
+      "skill-security可输出SARIF接入CI",
+      "skill-security要求凭证外传项直接拒装",
+      "resume-quantifier用追问补齐简历成果指标",
+      "happywan-pe获16次安装，功能仍待核实"
     ],
     "ai-web": [
       "Anthropic随机提供400个Claude Code账户",
-      "Claude Code研究：半年未见更多完成论文",
-      "Claude Code实验组稳健性检验使用高11百分点",
+      "Claude Code科研试验：半年未见论文产出增加",
+      "获配Claude Code组稳健性检验使用率高11点",
+      "Claude Code研究跟踪约250名早期采用者",
       "受访研究者编码Agent常用率从20%升至40%",
-      "早期Agent用户表现更好，不等于因果收益",
-      "Anthropic新增两篇内容，实为同一研究"
+      "Anthropic两篇新增内容实为同一项研究"
     ],
     "ai-hn": [
-      "AI时代还值得学习吗？HN热议达506条评论",
-      "AI使用技能有长期价值吗？HN获295分",
-      "Amazon Ergo对比Claude代码审查引关注",
-      "Claude证明abc猜想？突破主张仍待核验",
-      "Frostbyte瞄准Claude Code任务协作",
-      "Verre用14MB Rust界面兼容多款编码助手"
+      "两条Ask HN学习与技能讨论获961分834评",
+      "Frostbyte连接Claude Code与任务管理，获34分",
+      "Verre用14MB Rust界面整合多款编码助手",
+      "Amazon Ergo与Claude代码审查评测获关注",
+      "Claude协助证明abc猜想？声明尚待验证",
+      "OpenAI数学突破标题引关注，非首解庞加莱"
     ],
     "ai-arxiv": [
-      "Proximal Actor-Critic重探长任务信用分配",
-      "Muon研究：切换训练数据后旧动量或致遗忘",
-      "JudgeFolio用投资组合思路加权LLM评审",
-      "GPT-2参数提取需特殊接口及7.5亿次查询",
-      "DejaVuBench检验Agent超长程经验学习",
-      "Swarm研究用反事实信用训练多Agent通信"
+      "Action Decision Models学习动作后续价值",
+      "WebArena-Drift检验GUI智能体过期记忆",
+      "Short Hops探索免训练长程规划",
+      "新研究追踪教师错误如何传给学生模型",
+      "Outcome-Gated Reread细化token奖励归因",
+      "幻觉评估新论文：错误严重性比数量更关键"
     ],
     "ai-hf": [
-      "cohere-transcribe-2.0获301赞",
-      "Cohere转写模型仅10次下载，性能待验证",
+      "cohere-transcribe-2.0获301赞居榜首",
       "Vidu-S3获168赞，主打图像到视频",
-      "Vidu-S3带视频编辑与视频到视频标签",
-      "Vidu-S3下载数为0，权重可用性待核实",
-      "两款热门模型均标注safetensors格式"
+      "cohere-transcribe-2.0仅记录10次下载",
+      "Vidu-S3下载数为0，权重可用性待核查",
+      "Vidu-S3带视频编辑及视频到视频标签",
+      "两款热门模型均带safetensors标签"
     ],
     "ai-community": [
-      "AI写了多少代码？Dev.to讨论获40赞",
-      "测试也要被测试：开源质量分析器获33赞",
-      "浏览器Agent该复用还是克隆会话？",
-      "七份AI缺陷报告交给真实SQLite验证",
-      "别只说小心：Agent沙箱权限引15条评论",
-      "Agent运行无法回放，间歇故障怎么查？"
+      "Dev.to：Agent上线前先测幂等、重试与审批",
+      "记忆实践：作者称日期标注使准确率升至88.9%",
+      "代码编辑实验：64次生成有58次首token失败",
+      "Dev.to警示：空间交叉验证也可能分数虚高",
+      "Agent连续九次成功，第十次失败暴露模式",
+      "Dev.to聚焦训练后格式退化与评估失真"
     ]
   },
   "en": {}
