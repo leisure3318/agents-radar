@@ -1,0 +1,77 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Codex发布0.175.0及7个预发布版",
+      "Claude Code新增企业effort锁定",
+      "OpenCode发布v2.5.0及Rust预览版",
+      "Copilot CLI发布v1.0.123",
+      "Qwen Code连发CLI与SDK等4版",
+      "OpenCode与Qwen各录50条PR更新"
+    ],
+    "ai-agents": [
+      "OpenClaw录得89条Issue、88条PR",
+      "OpenClaw发布v2026.12.6",
+      "v2026.12.5强化证书续期连续性",
+      "Windows升级后出现插件激活失败反馈",
+      "SQLite-only会话压缩失败待关注",
+      "远程Chrome文件上传出现异常反馈"
+    ],
+    "ai-skills": [
+      "新发现5个Skill，聚焦部署与验证",
+      "azure-quotas上榜，安装量11,859",
+      "Azure配额检查支持Bash与PowerShell",
+      "Azure配额提升可追踪申请审批状态",
+      "AI Runway串联AKS检查与模型部署",
+      "AKS初始化支持KAITO等3类提供程序"
+    ],
+    "ai-trending": [
+      "6个Trending仓库均未通过AI筛选",
+      "AI主题搜索返回0个候选仓库",
+      "AI工具、Agent等5类榜单全部空缺",
+      "Trending总stars均为0，数据待核验",
+      "通用基础设施未被纳入AI热榜",
+      "样本不足，不能据此判断AI开源降温"
+    ],
+    "ai-web": [
+      "Claude参与搜寻新矮行星候选体",
+      "2014年公开望远镜档案藏发现线索",
+      "MIT团队与多大博士生平行发现候选体",
+      "跨领域研究者借Claude探索天体搜索",
+      "OpenAI新增部署差距主题入口",
+      "OpenAI新增Millennium相关入口"
+    ],
+    "ai-hn": [
+      "Anthropic关联捐款报道获562分",
+      "密码分析使用限制引发多帖讨论",
+      "Kimi K3.1 Pro安全评测引关注",
+      "Minimail获41分，主打Agent邮件",
+      "Hotline用短信电话连接编程Agent",
+      "Anthropic称PR数量每45天翻倍"
+    ],
+    "ai-arxiv": [
+      "逐层N-gram嵌入探索模型扩容新路",
+      "分块扩散模型被指重现反转诅咒",
+      "在策略蒸馏研究能力迁移与遗忘",
+      "毒性评分研究质疑已发表结果可复现性",
+      "模型自主调度探索，优化推理预算",
+      "AgentBlackBox用失败回放调试智能体"
+    ],
+    "ai-hf": [
+      "Cohere轻量语音模型获288赞",
+      "Qwen4衍生模型占据样本三席之二",
+      "Qwen4 Basalt下载量超232万",
+      "Qwen4 Strata下载量超33万",
+      "Strata主打GGUF量化与行为改造",
+      "Basalt获401赞，训练目标仍待核实"
+    ],
+    "ai-community": [
+      "Agent检查根本没运行？文章引19条评论",
+      "Agent运行28次，仅一次承认做不到",
+      "Intel Xe运行EmbeddingGemma 2",
+      "微调64.5%对基础64.0%，收益遭审视",
+      "20张猫照微调，或只改变输出格式",
+      "本地LLM英语流畅，匈牙利语却失灵"
+    ]
+  },
+  "en": {}
+}
