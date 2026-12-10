@@ -1,76 +1,76 @@
 {
   "zh": {
     "ai-cli": [
-      "Claude Code发布v2.1.341",
-      "Codex连发7个Alpha，容量报错聚集",
-      "Gemini CLI推出v0.75.0夜间版",
-      "Copilot CLI发布v1.0.124",
-      "OpenCode发布v2.5.1及Rust预览版",
-      "Pi v1.9.0接入Google AI Ultra"
+      "Codex发布0.177.0-alpha.7预览版",
+      "Claude Code现16条Issue更新，聚焦长任务",
+      "OpenCode更新14条PR，推进兼容性修复",
+      "Qwen Code开放10条PR，聚焦常驻服务治理",
+      "Copilot CLI遭报企业Windows启动失败",
+      "Pi关注扩展重载恢复与大输出性能"
     ],
     "ai-agents": [
-      "OpenClaw单日46条Issue、66条PR更新",
-      "OpenClaw一天发布两个版本",
-      "OpenClaw新版重装保留未推送提交",
-      "OpenClaw升级失败可自动回退",
-      "OpenClaw仍有未关闭的P1安全问题",
-      "OpenClaw v2026.12.7现Docker构建回归"
+      "OpenClaw更新45条PR，41条仍开放",
+      "OpenClaw出现PostgreSQL升级回滚报告",
+      "OpenClaw遭报ACP原生运行时整轮拒绝",
+      "OpenClaw子智能体结果丢失列为P1",
+      "OpenClaw修复PR #217611仍待验证",
+      "OpenClaw换Key仍用旧凭证引发文档说明"
     ],
     "ai-skills": [
-      "Skills榜新发现5项，聚焦云迁移与身份",
-      "App Insights技能累计安装18,168",
-      "App Insights接入优先考虑自动检测",
-      "遥测技能只作指导，修改交给azure-prepare",
+      "AI Skills新发现5项，聚焦云端工程",
+      "App Insights技能上榜，累计安装逾1.8万",
       "Azure迁移技能覆盖AWS、GCP与Heroku",
-      "Azure迁移技能提醒排查集群内部DNS"
+      "Azure迁移技能检查Kubernetes内部DNS",
+      "App Insights技能仅指导，改项目需交接",
+      "云沙箱Skill进入Hot，面向远程构建与并行实验"
     ],
     "ai-trending": [
-      "Hindsight记忆项目单日新增1,573星",
-      "locally-uncensored单日新增504星",
-      "LangBot整合工作流与知识库，日增265星",
-      "Sellbird串联销售流程，日增264星",
-      "TinySpark探索大模型结构修改",
-      "Trending总星数异常，项目规模待核验"
+      "MiniMax Code单日新增200 stars",
+      "MiniMax Code主打成本与注意力约束下交付",
+      "Salesforce官方sf-skills新增4 stars",
+      "sf-skills将企业开发经验封装为Agent技能",
+      "sf-skills针对Agentforce Vibes优化",
+      "GitHub样本总stars字段异常，不宜用于排名"
     ],
     "ai-web": [
-      "Anthropic研究数千智能体如何协作",
-      "Anthropic观察到五类集体失灵中的四类",
-      "单体合理不等于群体可靠：多智能体治理受关注",
-      "Claude参与科研：公开数据中的矮行星发现",
-      "Anthropic经济论文高失业情景并非预测",
-      "OpenAI新增暴力干预与水电消耗页面索引"
+      "Anthropic称多智能体已出现四类集体失灵",
+      "Anthropic研究覆盖数个至数千个智能体",
+      "Claude参与科研：从公开数据寻找隐藏矮行星",
+      "Anthropic经济论文高失业数字并非确定预测",
+      "Anthropic再培训综述不足以判定政策有效",
+      "OpenAI新增暴力干预、AI水电消耗页面索引"
     ],
     "ai-hn": [
-      "Kimi K3.1 Pro网络安全评测获423分",
-      "AISI称Kimi靶场表现接近Claude Mythos 5",
-      "Anthropic LibGen诉讼引发版权关注",
-      "Anthropic研究预训练与模型失配",
-      "AI部分解决杨–米尔斯问题引关注",
-      "Tutki主打亚秒级LaTeX编译与Agent辅助"
+      "Anthropic相关LibGen诉讼报道获1014分",
+      "Kimi与Claude网络靶场比较获424分",
+      "AI生产力究竟在哪？HN继续追问实际收益",
+      "Claude辅助7美元修复六台Google WiFi",
+      "Ideogram开放权重图像模型主打精确编辑",
+      "AI涉足Yang–Mills，部分进展不等于破解"
     ],
     "ai-arxiv": [
-      "弱教师也能教：对比蒸馏探索失败价值",
-      "仅靠失败反馈，模型能否在测试时学习？",
+      "弱教师也能教？新论文探索对比蒸馏",
+      "模型能否仅凭失败反馈在测试时学习？",
       "MixLoop探索循环模型混合深度服务",
       "自主研究论文拆解持续学习与想法多样性",
-      "让LLM读AI论文，学习科研决策",
-      "智能体群体进步来自共享还是推理？"
+      "从AI论文训练模型，学习如何指导研究",
+      "多Agent训练提升的是共享还是推理？"
     ],
     "ai-hf": [
-      "Nanbeige4.3-3B获532赞，仅8次下载",
+      "Nanbeige4.3-3B获532赞、仅8次下载",
       "Ideogram-4.6-dev获445赞、106次下载",
-      "Nanbeige4.3-3B瞄准轻量文本生成",
-      "Ideogram-4.6-dev兼顾图像生成与编辑",
-      "两款热门模型均呈现点赞多、下载少",
-      "Safetensors标签不代表模型已量化"
+      "Ideogram-4.6-dev覆盖图生图与图像编辑",
+      "Nanbeige4.3-3B值得测试中文与本地部署",
+      "Ideogram标注Diffusers兼容，许可仍需核查",
+      "Safetensors不是量化，榜单未见明确量化版"
     ],
     "ai-community": [
-      "AI时代单元测试可信度讨论获10条评论",
-      "编码Agent超时后仍运行，引出进程管理难题",
-      "门控加小模型限制不可逆操作风险",
-      "Agent授权新思路：从权限转向额度",
-      "MLflow支持用TypeScript回写人工反馈",
-      "Unicode规范化差异或让token账单翻3倍"
+      "dsh-superagent子代理委派框架获6赞",
+      "Shopify代理接入UCP与GraphQL API",
+      "混合搜索文章获4赞，探索向量检索之外",
+      "国际象棋Agent获胜，模型125步仅走1步",
+      "一页看懂真实项目的RAG应用架构",
+      "截图与日志独立处理，减轻主会话上下文负担"
     ]
   },
   "en": {}

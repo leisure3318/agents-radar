@@ -1,6 +1,6 @@
 # AI Open Source Trends 2026-12-10
 
-> Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-10 10:11 UTC
+> Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-10 11:31 UTC
 
 ---
 
