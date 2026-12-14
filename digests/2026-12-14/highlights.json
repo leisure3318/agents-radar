@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Copilot CLI发布v1.0.126-4",
+      "Qwen Code CLI与Desktop升至v0.30.0",
+      "Qwen Code TS SDK发布v0.1.52",
+      "Gemini CLI更新Nightly，聚焦ACP恢复",
+      "Claude Code用量与多会话问题受关注",
+      "Codex更新18条PR，关注安全与跨端一致性"
+    ],
+    "ai-agents": [
+      "OpenClaw更新33条Issue、52条PR",
+      "OpenClaw记录3个版本发布条目",
+      "v2026.12.12-beta.3改善推理连续性",
+      "OpenClaw Beta优化压缩后工具结果交回",
+      "重复卸载致数据丢失，问题关闭但上线未明",
+      "macOS更新反复要求凭据修复，P0仍开放"
+    ],
+    "ai-skills": [
+      "新发现5个Skill，聚焦Remotion与云部署",
+      "remotion-upgrade上榜，安装量7391",
+      "remotion-upgrade统一全套依赖版本",
+      "Remotion升级CLI可同步更新本地Skills",
+      "remotion-maps上榜，安装量7378",
+      "remotion-maps覆盖五类地图技术选型"
+    ],
+    "ai-trending": [
+      "openai/skills今日增99星，领跑AI样本",
+      "Shannon今日增83星，聚焦AI渗透测试",
+      "OpenAI Cookbook今日新增70星",
+      "3个AI Trending项目合计新增252星",
+      "知识冲突综述仓库获163星，进入活跃搜索",
+      "Shannon串联源码分析与漏洞验证，效果待测"
+    ],
+    "ai-web": [
+      "Anthropic研究称AI或使能力进步速度翻倍",
+      "Anthropic失对齐灾难风险评级仍为低",
+      "递归自我改进论文不等于自主改进已实现",
+      "MHS探索让智能体操控显微镜与机械臂",
+      "MHS称设备集成可由数周缩至数小时",
+      "OpenAI追踪记录去重仅2页，均缺正文"
+    ],
+    "ai-hn": [
+      "AI生成内容规模讨论获417分、262评",
+      "Claude复杂软件开发讨论获43分、75评",
+      "aot-llm探索将本地模型编成单个可执行文件",
+      "SphereLUT宣称零乘法推理，性能待验证",
+      "OMLX瞄准Apple平台本地推理优化",
+      "GLM-5.4上线Mistral Cloud帖子获4分"
+    ],
+    "ai-hf": [
+      "13个热门模型中，4个带Qwen4标签",
+      "两款Qwen4 GGUF下载约86万与104万",
+      "Ideogram Comfy版本获851赞、26.7万下载",
+      "ACE-Music-V1-Flash获648赞",
+      "Google实时音乐模型获约1.5万下载",
+      "Meta grog3d探索稀疏视角三维重建"
+    ],
+    "ai-community": [
+      "Agent评测通过却读错文档，执行追踪揭盲点",
+      "AI测试全绿后，开发者用113次变异检验",
+      "Agent能用20种工具，是否都该授权？",
+      "小样本LLM评测提升可能只是统计噪声",
+      "AI日志摘要被指是新数据管道，获12赞",
+      "并行编码Agent如何避免审查工作失控？"
+    ]
+  },
+  "en": {}
+}
