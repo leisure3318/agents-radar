@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.347新增审查评估",
+      "Codex连发7个Alpha，覆盖两条版本线",
+      "Qwen Code发布6项CLI、SDK等版本",
+      "OpenCode各有50条Issue和PR更新",
+      "MCP治理升温：超时、权限与认证成焦点",
+      "长任务可靠性与资源成本成为CLI竞争重点"
+    ],
+    "ai-agents": [
+      "OpenClaw更新61条Issue、77条PR",
+      "OpenClaw发布12.15测试版，新增侧聊",
+      "iPhone Side Chat不打断Agent主任务",
+      "ACP Agent支持执行中接收纠正消息",
+      "iOS凭据持久化问题被标记为P0",
+      "误删Agent、会话失效等P1问题待验证"
+    ],
+    "ai-skills": [
+      "Convex包揽5个新上榜Skill，均进Hot榜",
+      "5个Convex Skill安装量均为126",
+      "convex-expert覆盖后端编码与部署验证",
+      "convex-design将产品需求转为后端方案",
+      "convex-create-component聚焦组件封装",
+      "Convex技能强调先读版本文档再写代码"
+    ],
+    "ai-web": [
+      "Anthropic经济指数改为月更，覆盖Claude Code",
+      "经济指数数据约滞后45天公开，非实时",
+      "高AI暴露行业生产率增速加快幅度更高",
+      "就业与工资尚未显示明确AI影响",
+      "随机实验：编码代理未自动带来更多完成论文",
+      "MHS连接实验室与制造设备，并非今日首发"
+    ],
+    "ai-hn": [
+      "OpenAI Skydive获1608分、1375评论",
+      "OpenAI预印本宣称解决Beal猜想，待审查",
+      "Anthropic混淆Lean证明引发可理解性讨论",
+      "Anthropic Agent扩展研究获21分",
+      "HarnessKG探索超图记忆与上下文工程",
+      "Agent请求量、SDK体积与CI成本受关注"
+    ],
+    "ai-arxiv": [
+      "多轮失败研究聚焦模型自评与上下文丢失",
+      "冻结适配器仍会遗忘：共享LoRA漂移是隐患",
+      "PROF-GRPO复现检验过程过滤改进主张",
+      "Zevo探索自主模型开发与持续反馈",
+      "ActiveTool强调工具相关不等于能执行",
+      "五种递归自改进方法接受token效率评估"
+    ],
+    "ai-hf": [
+      "DeepSeek-V4.1-Flash获2683赞领跑",
+      "DeepSeek新榜模型支持图文输入、文本输出",
+      "Qwen4社区量化版下载量达107592",
+      "Qwen4量化版主打约10.6GB体积",
+      "DeepSeek Uncensored衍生版获343赞",
+      "三模型榜单呈现多模态与低资源部署热度"
+    ],
+    "ai-community": [
+      "AI靠跳过测试“修复”问题，获56赞44评论",
+      "多Agent软件工厂教程展示工单队列协作",
+      "Bifrost通过MCP让Claude管理AI网关",
+      "安全分类器抓全恶意操作，也误判全部正常操作",
+      "Gemma 4工具调用Agent跑上4GB显卡",
+      "AWS SRE作者称注入攻击成功数从12降至0"
+    ]
+  },
+  "en": {}
+}
