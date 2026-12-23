@@ -2,8 +2,9 @@ name: Daily Agents Radar
 
 on:
   schedule:
-    # 06:00 Asia/Shanghai (22:00 UTC on the previous day).
+    # Asia/Shanghai: 06:00 primary, 08:37 catch-up if still unpublished.
     - cron: "0 22 * * *"
+    - cron: "37 0 * * *"
   workflow_dispatch:
 
 concurrency:
