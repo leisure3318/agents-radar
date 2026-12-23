@@ -1,0 +1,77 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code连发3个补丁，最新v2.1.357",
+      "Codex发布0.180.0，增强CLI参数控制",
+      "Copilot CLI连发3版，聚焦多会话恢复",
+      "OpenCode发布v2.6.7及Rust客户端预览",
+      "Qwen Code四类发布，含Bun AOT预览",
+      "Gemini CLI关注敏感文件访问与恢复完整性"
+    ],
+    "ai-agents": [
+      "OpenClaw更新66条PR，50条仍待合并",
+      "OpenClaw新版Beta支持主动启用ID v2",
+      "OpenClaw远程访问升级可保留地址",
+      "OpenClaw恢复资料支持保存至1Password",
+      "OpenClaw被报重启后丢失已接受指令",
+      "OpenClaw被报流式截断及共享凭据覆盖"
+    ],
+    "ai-skills": [
+      "5个新上榜Skill均来自agent-skills-kit",
+      "tailwind双榜上榜，安装量标示941",
+      "frontend-design双榜上榜，能力待核实",
+      "nextjs登上双榜，框架版本尚未披露",
+      "react双榜上榜，具体工作流待确认",
+      "typescript双榜上榜，未读取到SKILL.md"
+    ],
+    "ai-trending": [
+      "NVIDIA/NOCA日增2518星，聚焦电脑操作",
+      "cinetic日增1949星，设计创意工作流受关注",
+      "NVIDIA/garak日增1025星，主打LLM安全扫描",
+      "MengTo/Skills日增920星，面向编码Agent",
+      "DeepSeek 3FS日增568星，聚焦AI存储",
+      "UI/UX设计Skill日增432星"
+    ],
+    "ai-web": [
+      "Anthropic：OSS Scanner已有594个项目加入",
+      "OSS Scanner报告问题中，21337个获修复",
+      "Claude辅助暗物质实验，不等于自主发现",
+      "Anthropic研究员Agent支出中位数约增百倍",
+      "Anthropic称尚无研究领域实现完全自动化",
+      "OpenAI新增记录去重为14页，均缺正文"
+    ],
+    "ai-hn": [
+      "Claude数据保留帖获638分、270条评论",
+      "工作中停用Claude？讨论达501条评论",
+      "Rattle代码来源审计引93条评论",
+      "15款LLM静默覆盖指令研究登上HN",
+      "Claude畸形结构化输出收费引关注",
+      "Mistral预览基于Nemotron 4的开放模型"
+    ],
+    "ai-arxiv": [
+      "HI-OPD探索长程Agent蒸馏，兼顾能力与成本",
+      "MAG让检索、重排与搜索规划共享参数",
+      "Anchored Feedback探索缺少工具轨迹的训练",
+      "负阶Rényi散度用于探索定向遗忘",
+      "用户陈述如何左右LLM建议？新论文拆解",
+      "极少外部标签能否打破自我改进错误循环？"
+    ],
+    "ai-hf": [
+      "NemoChonk Nano获2424赞，领跑样本",
+      "Muse-Glimmer获1532赞，量化版本活跃",
+      "NemoChonk Flash预览版标示422B/A24B",
+      "Unsloth的NemoChonk Nano量化版下载超200万",
+      "AtomicChat的Muse-Glimmer量化版下载超200万",
+      "NVIDIA Cascade模型获865赞，标示30B/A3B"
+    ],
+    "ai-community": [
+      "AWS删除权限实验：作者称Agent六次瞄准生产",
+      "AI让个人更快、团队更慢？文章引14条评论",
+      "商品页提示注入案例：购物Agent信任谁？",
+      "Claude Code被指将无权访问误判为不存在",
+      "保留所有数字的政策改写，仍可能改变授权",
+      "Agent昨日可用今日失灵？静默回归引关注"
+    ]
+  },
+  "en": {}
+}
