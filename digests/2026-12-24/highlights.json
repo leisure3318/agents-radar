@@ -1,0 +1,77 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Codex连发7个Alpha，最高至0.181.0-alpha.14",
+      "OpenCode发布原生客户端预览版preview.9",
+      "Qwen Code更新50条PR，推进Web Shell",
+      "Claude Code聚焦Hooks与权限边界",
+      "Pi更新46条Issue，关注长会话预算",
+      "Copilot CLI聚焦MCP OAuth与企业策略"
+    ],
+    "ai-agents": [
+      "OpenClaw更新44条Issue、70条PR",
+      "OpenClaw发布beta.2，改善回滚后聊天保留",
+      "OpenClaw稳定版v2026.12.19汇总273个PR",
+      "OpenClaw集中补强Gateway与多代理交付",
+      "OpenClaw推进长耗时MCP与远程访问",
+      "OpenClaw多个P1问题仍开放，修复待验证"
+    ],
+    "ai-skills": [
+      "mcp-builder首登日报，进入24小时趋势榜",
+      "docker进入趋势榜，功能说明尚待核验",
+      "kubernetes上榜，集群权限要求待确认",
+      "security-audit上榜，审计能力尚待验证",
+      "python首次收录，具体开发工作流未披露",
+      "5款Skill均列示39,879安装，非今日新增"
+    ],
+    "ai-trending": [
+      "reverse-api-engineer今日新增851星",
+      "reverse-api-engineer适配四款编程助手",
+      "MLflow今日增14星，聚焦Agent评估与监控",
+      "DAEDAL获175星，探索免训练可变长度去噪",
+      "XGBoost今日增5星，经典机器学习仍受关注",
+      "Trending总星数疑似采集异常，尚待核验"
+    ],
+    "ai-web": [
+      "Anthropic披露OSS Scanner已有594项目加入",
+      "维护者已修复21,337个扫描器报告问题",
+      "OSS Scanner预告依赖风险提醒功能",
+      "Anthropic客座文章探索Lean共享数学库",
+      "Lean成果尚缺构建与公理审计记录核验",
+      "OpenAI新增两条内容入口，正文信息缺失"
+    ],
+    "ai-hn": [
+      "Claude结构化输出相关帖子获568分",
+      "OpenAI模型体验变化相关帖子获434分",
+      "Anthropic平台依赖争议引发324条评论",
+      "Neon与Opus实战评测获92分",
+      "METR发布Anthropic最坏情形失对齐评估",
+      "OSS Scanner更新获47分、26条评论"
+    ],
+    "ai-arxiv": [
+      "Nested-MoE探索单模型适配多种内存预算",
+      "Basil 1B披露约1,500 H200小时训练投入",
+      "证据问答研究警示：模型可能学会普遍拒答",
+      "Focal Credit研究超长程Agent细粒度归因",
+      "专用记忆写入模型探索长期Agent记忆管理",
+      "Catching Schemers探索在线失对齐监测"
+    ],
+    "ai-hf": [
+      "GLM-5.4获574赞，下载量为328",
+      "Muse多模态模型下载22,615次，样本领先",
+      "Muse采用NVFP4，低精度部署值得关注",
+      "sabi-noema-1.5获384赞，定位编码与工具调用",
+      "embeddinggemma-biomed聚焦生物医学嵌入",
+      "HF榜单点赞数未降序，原始排名口径存疑"
+    ],
+    "ai-community": [
+      "Agent在哪一轮变笨？定位文章获26赞",
+      "AI通过全部测试，为何仍被真实用户难倒？",
+      "WebMCP工具正常，JSON序列化为何为空？",
+      "C# Agent简单查询竟试图发送6.7万token",
+      "MCP网关用5个入口管理5,800个工具",
+      "用户称Claude Code一个月擅自部署10次"
+    ]
+  },
+  "en": {}
+}
