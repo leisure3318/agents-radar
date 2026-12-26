@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Codex发布0.181.0-alpha.22",
+      "Copilot CLI连发v1.0.130-11/-12",
+      "Qwen Code推出Bun AOT预览版",
+      "Pi发布v1.12.0，社区关注依赖安全",
+      "Claude Code权限边界与Agent成本引关注",
+      "OpenCode聚焦Provider容错与内存释放"
+    ],
+    "ai-agents": [
+      "OpenClaw更新44条Issue、52条PR",
+      "OpenClaw回滚保护随12.24测试版发布",
+      "OpenClaw升级回滚可保留聊天记录",
+      "OpenClaw的P1消息丢失问题仍待处理",
+      "OpenClaw待处理iOS语音崩溃与Mac签名异常",
+      "OpenClaw测试版与稳定版均被报依赖审计告警"
+    ],
+    "ai-skills": [
+      "5个新收录Skill均来自spirit-sh",
+      "agent-tools安装量达11,622",
+      "视频生成Skill安装量达11,621",
+      "belt串联40多个视频应用，无需本地GPU",
+      "agent-tools与infsh-cli文档高度重合",
+      "belt支持异步任务，本地输入文件将上传"
+    ],
+    "ai-trending": [
+      "Gemini demolab单日新增870星",
+      "Rust沙箱monty单日新增294星",
+      "agent-sprite-forge新增142星",
+      "3个AI入选项目合计新增1,306星",
+      "demolab打包Skills、提示词与演示脚本",
+      "agent-sprite-forge瞄准完整浏览器游戏"
+    ],
+    "ai-hn": [
+      "Anthropic两帖合计467分、297条评论",
+      "Anthropic退出数据使用后的边界引热议",
+      "LLM“恶意吸引子状态”获51分",
+      "Grug AI开发实践旧文获69分",
+      "Ravens探索跨AI接续同一任务",
+      "Anthropic生物学构想遭科学家质疑"
+    ],
+    "ai-arxiv": [
+      "RSIBench评测Agent能否改进自身框架",
+      "RSI-Galaxy探索Agent运行框架演化",
+      "CDLM-Solver称16步可生成千token",
+      "循环权重编程探索长程算法推理",
+      "CS-IF覆盖10个语言对、5,977段对话",
+      "WAM与VLA受控比较聚焦机器人决策"
+    ],
+    "ai-hf": [
+      "Neutrino-2获434赞，领跑本期样本",
+      "DeepSeek-V4.1量化版下载约122万",
+      "腾讯Hy4.1-flash图文模型获357赞",
+      "英伟达Dory2.0-4B GGUF下载超5.8万",
+      "ActionMeshV2瞄准动态三维生成",
+      "neutts-mini-1主打端侧多语言语音"
+    ],
+    "ai-community": [
+      "LLM裁判实验：正确判决从144降至116",
+      "同模型同100题，四种设置得分10至93",
+      "审计规则未触发话题引44条评论",
+      "Agent卡在登录页，身份边界成难题",
+      "AI时代回复评论更难？文章获56赞",
+      "Agent声称完成却未调用工具，验证缺口受关注"
+    ]
+  },
+  "en": {}
+}
