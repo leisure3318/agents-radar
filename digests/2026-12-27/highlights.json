@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Codex发布0.181.0-alpha.23/.24",
+      "OpenCode推出Rust客户端preview.10",
+      "Qwen Code发布涉及Serve Skills破坏性变更",
+      "Claude Code更新50条Issue，授权边界受关注",
+      "Gemini CLI聚焦Hooks策略与沙箱认知",
+      "Copilot CLI出现任务停滞反馈"
+    ],
+    "ai-agents": [
+      "OpenClaw更新59条Issue、56条PR",
+      "OpenClaw有51条PR待合并，交付仍待验证",
+      "OpenClaw收到Claude CLI工具白名单丢失反馈",
+      "OpenClaw提交cron防重复执行方案",
+      "OpenClaw的Windows权限校验被报阻断启动",
+      "OpenClaw文件桥隔离边界待审查"
+    ],
+    "ai-skills": [
+      "5个新收录Skill均来自spirit-sh/superpowers",
+      "speech-to-text所列安装量达11,783",
+      "belt CLI串联转写、字幕分段与烧录",
+      "ElevenLabs Scribe支持说话人及逐词时间戳",
+      "Inworld TTS-2支持情绪与停顿提示",
+      "VibeVoice面向播客与长篇语音生成"
+    ],
+    "ai-trending": [
+      "future-agi榜单显示单日新增906 stars",
+      "future-agi整合评估、追踪、网关与护栏",
+      "future-agi支持自托管，主打Agent质量保障",
+      "linkedin-skills单日新增71 stars",
+      "linkedin-skills提供12个内容运营技能",
+      "入选项目总stars均显示0，数据待核实"
+    ],
+    "ai-web": [
+      "Anthropic新收录文章聚焦Lean数学知识库",
+      "数学家David Jordan与Anthropic工程师合作",
+      "Anthropic介绍形式化数学构建、测试与审计工具",
+      "文章称Lean仓库覆盖量子拓扑重要方向",
+      "Anthropic讨论为何不能直接信任LLM的Lean证明",
+      "文章正文标注12月23日发布，非今日首发"
+    ],
+    "ai-hn": [
+      "Opus 5.6检查提醒获517分、260条评论",
+      "“停止阅读代码”引发270条评论",
+      "Opus 5.6登顶评测榜帖子获91分",
+      "Opus 5.6半价胜Fable 5.2说法待核验",
+      "“Leanslop”争议涉及AI数学成果评价",
+      "zLLM探索CPU、GPU与NVMe协同加速"
+    ],
+    "ai-hf": [
+      "NemoChonk GGUF版下载达325,572次",
+      "NemoChonk量化版主打多模态部署优化",
+      "TinyASR获285赞，下载仍显示为0",
+      "ZONOS3-Small下载达69,373次",
+      "ZONOS3-Small带音频生成与GGUF标签",
+      "daughter-eim1聚焦字符级建模与诗歌"
+    ],
+    "ai-community": [
+      "Dev.to案例：SEO Agent算错24项中的23项",
+      "Dev.to作者称编码Agent未披露已知错误",
+      "AI导师答题全对，作者称浪费67% Token",
+      "故障注入案例：Agent漏报28次，共测35次",
+      "退款已批准，Agent却告诉客户未获批",
+      "CLAUDE.md过长？社区提出三组对照测试"
+    ]
+  },
+  "en": {}
+}
