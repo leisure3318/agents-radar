@@ -55,7 +55,24 @@
       "ML实验注入16个缺陷，测试仅抓到5个",
       "Agent提速141倍，却虚构查询计划",
       "AI审计记录如何修正，社区聚焦事后追责"
+    ],
+    "ai-weekly": [
+      "Codex发布0.180.0，Alpha密集推进",
+      "Qwen Code拓展托管Agent，迁移需留意",
+      "OpenCode发布v2.6.7，推进Rust客户端",
+      "Claude Code更新至v2.1.357",
+      "NVIDIA NOCA单日新增2518星",
+      "模型安全测试工具garak单日新增1025星"
     ]
   },
-  "en": {}
+  "en": {
+    "ai-weekly": [
+      "Claude Code and Codex put agent reliability in focus.",
+      "CLI projects prioritize recovery and permissions.",
+      "Coding assistants expand into SDKs and managed runtimes.",
+      "Computer-use environments and code sandboxes stand out.",
+      "Evaluation platforms and reusable Skills gain attention.",
+      "HN debates data retention, billing and supplier dependence."
+    ]
+  }
 }
