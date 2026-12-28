@@ -1,0 +1,61 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Codex连发8个Alpha，聚焦运行可靠性",
+      "Qwen发布nightly，v0.33.0流程失败",
+      "Claude Code聚焦Linux稳定性与会话恢复",
+      "OpenCode推进V2稳定性与MCP重连",
+      "Qwen推进Managed Agent与Git集成",
+      "Codex SDK向可嵌入Agent基础设施延伸"
+    ],
+    "ai-agents": [
+      "OpenClaw更新45条Issue、68条PR",
+      "OpenClaw有57条PR待合并，暂无新版本",
+      "OpenClaw手动压缩或致会话阻塞",
+      "OpenClaw子智能体被误判失败引关注",
+      "OpenClaw聚焦多账号与多Gateway隔离",
+      "OpenClaw缓存聊天与位置权限暴露隐私风险"
+    ],
+    "ai-skills": [
+      "5个新上榜Skill均来自agent-skills-kit",
+      "supabase上榜，所列安装量14,067",
+      "playwright上榜，所列安装量14,067",
+      "graphql上榜，所列安装量14,062",
+      "vue上榜，所列安装量14,062",
+      "prisma进入趋势榜，缺少SKILL.md待审阅"
+    ],
+    "ai-trending": [
+      "4个AI项目今日合计新增719 stars",
+      "NVIDIA/warp新增230星，领跑本次样本",
+      "Moltskin-Browser新增227星",
+      "Whisper新增204星，语音识别持续受关注",
+      "lusor新增58星，为Agent提供云端真机",
+      "浏览器与真机Agent底座合计新增285星"
+    ],
+    "ai-hn": [
+      "OpenAI完整BSD证明主张引关注，尚待核验",
+      "BSD相关4帖合计155分、35条评论",
+      "Anthropic员工涉致命权限争议获114评",
+      "“人类制作的软件”引发开发者关注",
+      "Rust的LLM政策成为社区讨论焦点",
+      "40C3前沿MoE模型消融议题获关注"
+    ],
+    "ai-hf": [
+      "NVIDIA Dory2.0为本次唯一入榜模型",
+      "Dory2.0记录325赞、7,023次下载",
+      "Dory2.0名称标示4B参数与BF16格式",
+      "Dory2.0标注Transformers与Safetensors",
+      "Dory2.0许可与商用条件仍待核查",
+      "Dory2.0是否当日新发布，尚无法确认"
+    ],
+    "ai-community": [
+      "AI嵌入式C教程被作者推倒重写，获50评",
+      "Agent检查时有权限，邮件发出时却已失效",
+      "10个AI助手为何反让团队陷入工具疲劳",
+      "ML实验注入16个缺陷，测试仅抓到5个",
+      "Agent提速141倍，却虚构查询计划",
+      "AI审计记录如何修正，社区聚焦事后追责"
+    ]
+  },
+  "en": {}
+}
