@@ -1,0 +1,61 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Codex发布0.181.0-alpha.33与.34",
+      "Copilot CLI发布v1.0.130-14与-15",
+      "Gemini CLI夜间发布失败被标记P0",
+      "Qwen Code录得6个跨端发布条目",
+      "OpenCode更新50条PR，聚焦权限与后台任务",
+      "Claude Code聚焦企业网关与无人值守任务"
+    ],
+    "ai-agents": [
+      "OpenClaw更新73条PR，60条待合并",
+      "OpenClaw列出4版，稳定与测试分支并行",
+      "beta.3强化共享Gateway账户会话隔离",
+      "beta.3重连时清理上一账户保存的聊天",
+      "beta.2保留未保存文件，支持中断后恢复",
+      "beta.2支持长对话从摘要失败中恢复"
+    ],
+    "ai-skills": [
+      "5个新上榜Skill均来自spirit-sh",
+      "agent-browser榜单安装量达11,445",
+      "agent-browser支持云端浏览器操作与录制",
+      "ai-image-generator整合生成、重绘与放大",
+      "新上榜Skills覆盖JavaScript与3D资产",
+      "inference.sh串起命令行试跑与应用集成"
+    ],
+    "ai-trending": [
+      "agent-wechat成今日唯一入选趋势项目",
+      "agent-wechat单日新增841 stars",
+      "agent-wechat以Rust打造微信替代客户端",
+      "agent-wechat提供桌面端、CLI与API",
+      "agent-wechat简介提及OpenClaw接入",
+      "agent-wechat总星数为0，与日增数据冲突"
+    ],
+    "ai-hn": [
+      "Anthropic相关争议主导HN今日讨论",
+      "HN前四帖合计4,516分，占样本约83%",
+      "Claude桌面检查检测帖获778分、272评",
+      "OWASP与NIST采购工具帖获33分",
+      "Nori CLI以避免编码工具锁定为卖点",
+      "Claude Opus 5.6评议帖仅6分、零评论"
+    ],
+    "ai-hf": [
+      "MAGI-2以287赞领跑本次双模型榜单",
+      "MAGI-2标注文本到视频，另带音频标签",
+      "MAGI-2下载数为0，权重可用性待核查",
+      "Muse-Glimmer量化版下载达100,632次",
+      "Muse-Glimmer量化版获228赞，支持图文输入",
+      "Muse-Glimmer带llama.cpp标签，适合关注本地部署"
+    ],
+    "ai-community": [
+      "Agent交付空列表却报成功，案例获55条评论",
+      "Dev.to模型对比帖获34赞、117条评论",
+      "Blender Agent工作流结合自然语言与MCP",
+      "Strands Box文章探索Kubernetes沙箱防护",
+      "技能可能是恶意软件：社区关注Agent供应链",
+      "77行Node.js示例为Agent加入人工审批"
+    ]
+  },
+  "en": {}
+}
