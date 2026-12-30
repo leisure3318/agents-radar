@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenCode发布v2.7.0，聚焦API编排",
+      "Copilot CLI连发两个版本，优化Fusion",
+      "Qwen Code预览版聚焦Managed Agent",
+      "Gemini CLI夜间构建失败标记P0",
+      "Claude Code与Codex各有50条Issue更新",
+      "DeepSeek TUI条目指向Codewhale新版本"
+    ],
+    "ai-agents": [
+      "OpenClaw更新33条Issue、58条PR",
+      "OpenClaw有44条PR待合并，审查承压",
+      "OpenClaw发布记录收录v2026.12.23",
+      "OpenClaw版本汇集69位贡献者、209次提交",
+      "OpenClaw恢复提示被报遗漏profile参数",
+      "OpenClaw聚焦多智能体生命周期与审批安全"
+    ],
+    "ai-skills": [
+      "5个新发现Skill均来自同一仓库",
+      "video-prompt-guide安装量达11,523",
+      "carousel-post-design安装量达11,520",
+      "视频提示词Skill串联Veo等应用调用",
+      "轮播设计Skill用HTML批量生成社媒图片",
+      "Logo、分镜与角色设定Skill进入趋势榜"
+    ],
+    "ai-trending": [
+      "raea今日新增295星，总星数异常待核",
+      "raea用React与TypeScript表达视觉内容",
+      "raea借Rust与Bevy实现本地GPU渲染",
+      "raea瞄准AI驱动的视频、3D与游戏创作",
+      "raea声称支持三大桌面系统，部署门槛待验",
+      "本期Trending仅1个仓库，难言整体趋势"
+    ],
+    "ai-hn": [
+      "Anthropic信任争议占据HN前十条",
+      "HN前三帖合计2,173分、940条评论",
+      "Claude设备扫描功能移除报道获628分",
+      "Claude Code上下文压缩变化引发讨论",
+      "Gmail API限制被指针对编码工具，尚待核实",
+      "Codex生成PR是否加重维护负担引关注"
+    ],
+    "ai-arxiv": [
+      "X0R尝试缓解Transformer高学习率发散",
+      "护栏研究追问：正确判断为何被后层推翻",
+      "新研究用上下文信息增益补充困惑度",
+      "Agent强化学习掩码被指导致长尾知识流失",
+      "Why Silicon Sampling Fails质疑模拟人群",
+      "MemGist探索面向长期任务的自主混合记忆"
+    ],
+    "ai-hf": [
+      "Llama 3 8B指令版下载量达416,951",
+      "MiniCPM-o-5_5以全模态定位上榜",
+      "MiniCPM获317赞、43次下载，采用待观察",
+      "Agent-Venus-35BA3B下载量达7,776",
+      "Agent-Venus带qwen4_moe与Agent标签",
+      "MiniCPM出现ONNX标签，部署支持待核"
+    ],
+    "ai-community": [
+      "Agent声称清空队列，CloudTrail却无调用",
+      "Ultimate尝试打通路由、MCP与契约测试",
+      "A2UI配合ADK与React约束生成式界面",
+      "Strands Box探索运行中动态调整Agent权限",
+      "编码Agent对同一robots.txt规则作相反判断",
+      "多Agent一致赞同，不代表结论正确"
+    ]
+  },
+  "en": {}
+}
