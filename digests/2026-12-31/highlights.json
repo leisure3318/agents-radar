@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Copilot CLI发布v1.0.130-19/-20",
+      "Qwen Code列出7条发布，推进Swarm",
+      "OpenCode推出Rust客户端预览版",
+      "Gemini CLI跨年Nightly构建失败",
+      "Codex额度归因与停止语义引关注",
+      "Claude Code权限边界与稳定性受关注"
+    ],
+    "ai-agents": [
+      "OpenClaw更新46条Issue、45条PR",
+      "OpenClaw暂无新版本，多项修复待合并",
+      "OpenClaw回退兼容PR关注数据库风险",
+      "OpenClaw外部内容信任处理现敏感变更",
+      "OpenClaw接口地址空白修正PR已关闭",
+      "OpenClaw更新器版本号兼容PR已关闭"
+    ],
+    "ai-skills": [
+      "5个新上榜Skill均来自同一仓库",
+      "youtube-thumbnail-maker安装量11643",
+      "缩略图Skill要求缩至120像素验收",
+      "自动化工作流Skill安装量11641",
+      "belt CLI串联批处理、并行与失败重试",
+      "新上榜Skill覆盖音效、视频与融资稿"
+    ],
+    "ai-trending": [
+      "GitHub趋势样本筛选后AI项目为零",
+      "唯一Trending条目为GPU固件工具",
+      "AI主题搜索返回零条结果",
+      "五类AI榜单均无可列示项目",
+      "样本不足，不能据此判断AI开源降温",
+      "GPU工具热度不等于AI推理需求增长"
+    ],
+    "ai-hn": [
+      "SpaceX据报用Anthropic训练Grok",
+      "Grok训练来源争议获453分、388评",
+      "Claude被指拒答数学问题，获88分",
+      "Claude桌面端据报移除隐藏扫描器",
+      "Claude退款与许可证争议密集出现",
+      "UI组件索引项目成为少数工程亮点"
+    ],
+    "ai-arxiv": [
+      "Toner利用输入几何改进Muon与AdamW",
+      "False Witnesses研究无关事实如何误导",
+      "新论文质疑LLM评估意识测量有效性",
+      "EchoCUA联合推测token与截图以加速",
+      "MemResidue追踪Agent记忆风险传播",
+      "Selection Regret关注机器人选型损失"
+    ],
+    "ai-hf": [
+      "facebook/stem-fission获285次点赞",
+      "stem-fission聚焦音乐音源分离",
+      "stem-fission下载数为0，采用规模待核",
+      "stem-fission权重与许可证尚待核验",
+      "HF本期仅1个模型，不足以判断全站趋势",
+      "stem-fission部署显存与速度值得核验"
+    ],
+    "ai-community": [
+      "changelog-bot v1.0.0获65赞、20评",
+      "Agent何时该询问用户？引发26条评论",
+      "AWS运维Agent探讨注入成功后如何限权",
+      "Agent无攻击也接触密码，最小权限受关注",
+      "Python核验虚构引用文章引发24条评论",
+      "关键词基线胜过嵌入模型，RAG评测受质疑"
+    ]
+  },
+  "en": {}
+}
