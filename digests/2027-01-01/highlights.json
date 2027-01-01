@@ -63,7 +63,24 @@
       "交易Agent重复买币，TLA+案例引16条评论",
       "编码Agent自结审查线程，作者审计3,692条",
       "Agent测试录制模型响应，回放替代逐次调用"
+    ],
+    "ai-monthly": [
+      "Codex发布0.180.0，正式与预览版并行",
+      "NVIDIA NOCA单日新增2518 Stars",
+      "Qwen Code推进托管Agent与Web Shell",
+      "OpenCode记录v2.6.7，原生预览升至10",
+      "OpenClaw升级与消息交付故障被标P0/P1",
+      "Qwen Code v0.33.0发布流程失败"
     ]
   },
-  "en": {}
+  "en": {
+    "ai-monthly": [
+      "AI coding tools shift from generation to execution.",
+      "Claude Code and Codex face reliability concerns.",
+      "OpenCode and Qwen Code surface execution concerns.",
+      "Recovery and permissions become shared priorities.",
+      "Browser, mobile and sandbox runtimes draw attention.",
+      "Reusable Skills and evaluation platforms gain attention."
+    ]
+  }
 }
