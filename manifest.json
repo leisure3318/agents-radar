@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T02:29:01.990Z",
+  "generated": "2027-01-01T09:00:04.428Z",
   "dates": [
     {
       "date": "2027-01-01",
@@ -19,7 +19,9 @@
         "ai-hf",
         "ai-hf-en",
         "ai-community",
-        "ai-community-en"
+        "ai-community-en",
+        "ai-monthly",
+        "ai-monthly-en"
       ]
     },
     {

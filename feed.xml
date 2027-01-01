@@ -6,7 +6,7 @@
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
     <atom:link href="https://leisure3318.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 02:29:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:04 +0000</lastBuildDate>
     <item>
       <title>AI CLI 工具社区动态日报 2027-01-01</title>
       <link>https://leisure3318.github.io/agents-radar/#2027-01-01/ai-cli</link>
@@ -4123,6 +4123,778 @@ belt app list --category image
 ]]></content:encoded>
     </item>
     <item>
+      <title>AI 工具生态月报 2027-01-01</title>
+      <link>https://leisure3318.github.io/agents-radar/#2027-01-01/ai-monthly</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2027-01-01/ai-monthly</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>AI 工具生态月报 2026-12 数据来源: 2 份周报 | 生成时间: 2027-01-01 08:58 UTC AI 工具生态月报 2026 年 12 月｜从“生成能力”走向“可靠交付” 资料与口径说明：本报告综合所提供的两份周报，主要反映 12 月 1—7 日、12 月 23—28 日两个非连续窗口；中旬材料不足，部分内容截断，未额外核验外部信息。因此，本文是基于有限样本的月度复盘，不是完整月度统计。版本发布、预发布、问题报告、修复提案分别表述；不将重叠窗口的活动量相加，也不将单日 Star 增量视为月度增长。 月度核心判断 12 月最显著的变化，不是 AI 工具能够完成更多任务，而是社区开始更严格地要求它们把任务可靠地做完。 这一变化贯穿三条主线： 产品侧：CLI 从终端助手向跨桌面、IDE、浏览器和云端的 Agent 入口扩展，竞争重点转向身份、权限和会话状态的一致性。 基础设施侧：执行环境、隔离运行、评估与可观测性获得关注，表明生态投入正在从“接入模型”延伸至“控制和验证执行”。 治理侧：成本归属、数据保留、人工审查和 AI 贡献管理成为持续议题。开发者信任越来越依赖可检...</description>
+      <content:encoded><![CDATA[<h1>AI 工具生态月报 2026-12</h1>
+<blockquote>
+<p>数据来源: 2 份周报 | 生成时间: 2027-01-01 08:58 UTC</p>
+</blockquote>
+<hr>
+<h1>AI 工具生态月报</h1>
+<h2>2026 年 12 月｜从“生成能力”走向“可靠交付”</h2>
+<blockquote>
+<p><strong>资料与口径说明</strong>：本报告综合所提供的两份周报，主要反映 <strong>12 月 1—7 日、12 月 23—28 日</strong>两个非连续窗口；中旬材料不足，部分内容截断，未额外核验外部信息。因此，本文是基于有限样本的月度复盘，不是完整月度统计。版本发布、预发布、问题报告、修复提案分别表述；不将重叠窗口的活动量相加，也不将单日 Star 增量视为月度增长。</p>
+</blockquote>
+<h2>月度核心判断</h2>
+<p><strong>12 月最显著的变化，不是 AI 工具能够完成更多任务，而是社区开始更严格地要求它们把任务可靠地做完。</strong></p>
+<p>这一变化贯穿三条主线：</p>
+<ul>
+<li><strong>产品侧</strong>：CLI 从终端助手向跨桌面、IDE、浏览器和云端的 Agent 入口扩展，竞争重点转向身份、权限和会话状态的一致性。</li>
+<li><strong>基础设施侧</strong>：执行环境、隔离运行、评估与可观测性获得关注，表明生态投入正在从“接入模型”延伸至“控制和验证执行”。</li>
+<li><strong>治理侧</strong>：成本归属、数据保留、人工审查和 AI 贡献管理成为持续议题。开发者信任越来越依赖可检查的执行记录，而非能力演示。</li>
+</ul>
+<p><strong>战略含义：工具选型应从比较功能清单，转向验证故障条件下的行为。</strong></p>
+<hr>
+<h2>一、月度要闻</h2>
+<p>以下按材料所记录的时间排列；“收录日期”不等于首次发布日期。</p>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>重要事件与里程碑</th>
+<th>月度意义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>12 月 1—7 日</strong></td>
+<td>多个 CLI 反复出现会话恢复、权限一致性、中断处理、错误诊断与成本归属议题</td>
+<td>“持续可靠执行”成为跨项目共同需求，而非个别产品的问题</td>
+</tr>
+<tr>
+<td><strong>12 月 4 日</strong></td>
+<td>Codex 记录 <code>0.174.0</code> 正式版及 8 个预览版；Gemini CLI、Copilot CLI、Qwen Code 同期出现不同类型制品</td>
+<td>正式版、Nightly、Alpha 与 SDK 并行，工具进入多轨交付阶段，也增加了版本治理成本</td>
+</tr>
+<tr>
+<td><strong>12 月 4—7 日</strong></td>
+<td>OpenClaw 社区集中报告 Windows 升级失败、Gateway 停滞、消息交付异常及升级后启动崩溃，部分被标记为 P0/P1</td>
+<td>Agent 产品的瓶颈从任务启动扩展到升级、运行和结果交付的完整链路</td>
+</tr>
+<tr>
+<td><strong>12 月 5—6 日收录</strong></td>
+<td>Anthropic 披露预训练损失曲线，并讨论以损失及其他指标辅助协调前沿能力推进节奏</td>
+<td>前沿模型治理开始探索更可测量的讨论基础，但尚不构成跨实验室约束协议</td>
+</tr>
+<tr>
+<td><strong>12 月 6—7 日</strong></td>
+<td>Strata、llama.cpp、basalt、icm-architect 进入有限 Trending 样本</td>
+<td>本地部署、硬件适配和 Agent 工作空间组织获得关注</td>
+</tr>
+<tr>
+<td><strong>12 月 23 日</strong></td>
+<td>NVIDIA NOCA 在当日快照中增加 <strong>2,518 Stars</strong>；Codex 记录正式版 <code>0.180.0</code></td>
+<td>执行环境成为开源关注方向；Codex 正式版与预发布并行的节奏延续</td>
+</tr>
+<tr>
+<td><strong>12 月 23—27 日</strong></td>
+<td>Qwen Code 推进 Managed Agent、Managed Git、Web Shell；OpenCode 记录 <code>v2.6.7</code>，原生客户端预览由 <code>preview.9</code> 推进至 <code>preview.10</code></td>
+<td>竞争单位从单一 CLI 扩展为托管运行环境、多端客户端与插件体系</td>
+</tr>
+<tr>
+<td><strong>12 月 23—28 日</strong></td>
+<td>OpenClaw 持续补强身份、远程访问、升级回滚和聊天保留；月底出现浏览器环境 Moltskin-Browser 与云端移动真机平台 lusor</td>
+<td>Agent 的操作范围拓展至桌面、浏览器和移动设备，恢复与审计的重要性同步上升</td>
+</tr>
+<tr>
+<td><strong>12 月 27—28 日</strong></td>
+<td>Qwen Code 摘要提示 Serve Skills 破坏性变更，随后记录 <code>v0.33.0</code> 发布流程失败</td>
+<td>发布活动不等于可用交付；迁移成本与制品状态成为采用前的必要检查项</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>二、CLI 工具月度进展</h2>
+<h3>1. 主要项目发展轨迹</h3>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>月初至月底的发展轨迹</th>
+<th>重要版本或记录</th>
+<th>月度判断</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Claude Code</strong></td>
+<td>月初集中于会话落盘、授权、配置延续和计费身份；月底延伸至 Hooks、权限继承、Remote Control 与 Linux 稳定性</td>
+<td>23 日记录 3 个补丁版本，最新 <code>v2.1.357</code></td>
+<td>跨端能力扩展后，权限是否覆盖子 Agent、分叉和远程执行成为关键</td>
+</tr>
+<tr>
+<td><strong>OpenAI Codex</strong></td>
+<td>月初推进 Cloud、跨端会话和断线恢复；月底继续投入 SDK 状态、认证、停止控制与云工作区恢复</td>
+<td><code>0.174.0</code> → <code>0.180.0</code>；其间及月底持续出现 Alpha，包含 <code>0.181.0-alpha</code></td>
+<td>样本内发布节奏最突出的项目之一，但预发布密度不能替代稳定性交付证据</td>
+</tr>
+<tr>
+<td><strong>Gemini CLI</strong></td>
+<td>从模型识别、编辑与压缩正确性，延伸到历史回退、UTF-8、敏感文件访问和 Hooks 策略</td>
+<td>月初有 Nightly，月底以修复提案为主</td>
+<td>工作重点偏向执行正确性和权限一致性；需区分便利执行模式与真正的沙箱隔离</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot CLI</strong></td>
+<td>月初改善终端显示、模型兼容和沙箱报错；月底投入启动、恢复、Windows/WSL 与 AHP 场景</td>
+<td>月初记录两个补丁版；月底为 <code>v1.0.130</code> 系列</td>
+<td>企业环境、跨平台兼容与恢复体验是主要观察点</td>
+</tr>
+<tr>
+<td><strong>OpenCode</strong></td>
+<td>从 Provider、ACP、V2 会话和 Rust TUI，推进至原生客户端预览、多端同步、插件接口和运行时治理</td>
+<td><code>v2.6.7</code>；<code>preview.9</code> → <code>preview.10</code></td>
+<td>产品边界扩张明显，插件契约、资源释放和回退语义决定扩张质量</td>
+</tr>
+<tr>
+<td><strong>Qwen Code</strong></td>
+<td>月初已围绕 Managed Agent、权限与队列展开；月底进一步拓展 SDK、Desktop、Web Shell、托管 Git 和分发体系</td>
+<td>多类制品并行；Bun AOT 预览；<code>v0.33.0</code> 发布流程失败记录</td>
+<td>样本内平台化信号最明确的项目之一，同时面临接口迁移和发布治理压力</td>
+</tr>
+<tr>
+<td><strong>Pi</strong></td>
+<td>持续涉及本地模型接入、长上下文、会话恢复；月底增加长会话性能、动态工具同步、扩展契约与文件保真</td>
+<td>26 日记录 <code>v1.12.0</code></td>
+<td>工程议题具体，但仓库归属存在不一致，不能据此形成某一仓库的完整月度结论</td>
+</tr>
+<tr>
+<td><strong>DeepSeek TUI／Codewhale</strong></td>
+<td>相关条目实际主要指向 Codewhale，涉及恢复、断流续接、持久化、性能及权限优先级</td>
+<td>无可靠的 DeepSeek TUI 官方版本归属</td>
+<td>应先完成项目身份核验，再评价进展</td>
+</tr>
+<tr>
+<td><strong>Kimi Code CLI</strong></td>
+<td>两个样本窗口均无足够活动记录</td>
+<td>无可确认记录</td>
+<td>只能判定样本缺少信号，不能推断停滞</td>
+</tr>
+</tbody></table>
+<h3>2. 社区规模变化：当前数据不足以形成月度排名</h3>
+<p>材料没有提供各主要 CLI 的月初、月末 Stars、独立贡献者、活跃用户或下载量，因而无法可靠计算社区规模变化。</p>
+<p>应区分：</p>
+<ul>
+<li><strong>发布频繁</strong>：说明交付活动密集，不必然代表用户增长。</li>
+<li><strong>Issue 较多</strong>：可能反映采用扩大，也可能反映质量压力。</li>
+<li><strong>PR 活跃</strong>：说明工程投入可见，不代表已经合并、发布或被用户采用。</li>
+</ul>
+<p><strong>本月能够支持的是工程方向判断，而非市场份额或社区增速排名。</strong></p>
+<hr>
+<h2>三、AI Agent 生态月报</h2>
+<h3>1. 生态格局：从交互入口竞争转向运行体系竞争</h3>
+<p>Qwen Code 的托管 Agent、Git 与 Web Shell，OpenCode 的多端客户端，以及 Codex 的云工作区恢复，共同显示出一个方向：</p>
+<blockquote>
+<p><strong>Agent 产品正在同时管理代码、环境、身份、任务状态和交付结果，而不再只是管理对话。</strong></p>
+</blockquote>
+<p>这会提高产品价值，也会扩大故障面。一次执行失败可能来自模型、协议、凭据、工作区、消息通道或升级迁移，单靠改善提示词无法解决。</p>
+<h3>2. OpenClaw：可靠性建设是本月最值得持续跟踪的案例</h3>
+<p>OpenClaw 的月度轨迹具有连续性：</p>
+<ul>
+<li><strong>月初</strong>：问题集中在升级、Gateway、冷启动和消息交付。</li>
+<li><strong>月底</strong>：可见 Beta 说明强化身份、远程访问、聊天保留及回滚保护。</li>
+<li><strong>仍待确认</strong>：后台结果未送达、重启后指令丢失、消息截断、压缩阻塞等问题是否进入稳定版本并得到验证。</li>
+</ul>
+<p>其中，<code>v2026.12.24-beta.1</code> 提到回滚时保留聊天记录并恢复 <code>HEARTBEAT.md</code>。这类变化说明，<strong>用户资产保护正在成为 Agent 产品升级机制的一部分</strong>。</p>
+<p>但材料不足以判断其整体故障率是否下降，不能以修复活跃替代稳定性结论。</p>
+<h3>3. 新兴关注点：执行环境与质量保障</h3>
+<table>
+<thead>
+<tr>
+<th>方向</th>
+<th>样本项目</th>
+<th>可见信号与解读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>桌面及其他执行环境</td>
+<td>NVIDIA NOCA</td>
+<td>单日新增 <strong>2,518 Stars</strong>，显示较强关注度，但缺少持续增长与采用数据</td>
+</tr>
+<tr>
+<td>浏览器、移动设备操作</td>
+<td>Moltskin-Browser、lusor</td>
+<td>Agent 的执行边界继续外扩，跨设备权限与结果验证将更重要</td>
+</tr>
+<tr>
+<td>模型安全测试</td>
+<td><code>garak</code></td>
+<td>对应快照单日新增 <strong>1,025 Stars</strong></td>
+</tr>
+<tr>
+<td>生成代码隔离执行</td>
+<td><code>monty</code></td>
+<td>对应快照单日新增 <strong>294 Stars</strong></td>
+</tr>
+<tr>
+<td>Agent 评估与可观测性</td>
+<td><code>future-agi</code></td>
+<td>对应快照单日新增 <strong>906 Stars</strong></td>
+</tr>
+<tr>
+<td>本地推理与工作空间组织</td>
+<td>Strata、llama.cpp、basalt、icm-architect</td>
+<td>反映对部署成本、硬件效率和任务组织的关注</td>
+</tr>
+</tbody></table>
+<p>上述数字来自不同快照，<strong>不宜直接横向排名，更不能相加为月度生态增长量</strong>。它们共同提供的信号是：关注正在向 Agent 的运行基础设施和验证工具扩散。</p>
+<hr>
+<h2>四、技术趋势总结</h2>
+<h3>趋势一：评价单位从“单次回答”升级为“任务生命周期”</h3>
+<p>本月反复出现恢复、取消、重试、回滚和最终投递问题。评价 Agent 的有效单位，正在从一次输出转向一次完整任务：</p>
+<p><strong>启动 → 执行 → 中断 → 恢复 → 验证 → 交付。</strong></p>
+<p>建议将断线恢复成功率、停止后残余执行、重复副作用、未提交文件保留率、结果送达率纳入内部评估。</p>
+<h3>趋势二：权限从配置选项变成全链路约束</h3>
+<p>子 Agent、远程控制、跨端会话和 MCP 增加了权限传播路径。真正需要验证的不是“是否有权限开关”，而是：</p>
+<ul>
+<li>显式拒绝能否覆盖缓存批准；</li>
+<li>恢复与重连后限制是否仍然生效；</li>
+<li>不同文件读取入口是否遵循同一策略；</li>
+<li>子 Agent 是否继承了正确边界。</li>
+</ul>
+<h3>趋势三：MCP 竞争进入生命周期管理阶段</h3>
+<p>“支持 MCP”逐渐成为基础能力，更有区分度的是 OAuth 失效处理、服务重启、重连、连接复用，以及恢复会话后的可用性。</p>
+<p><strong>协议接通只是起点，长期运行是否正确才体现成熟度。</strong></p>
+<h3>趋势四：可复用 Skills 与插件开始带来接口治理成本</h3>
+<p>Skills、插件和动态工具扩大了复用能力，也引入版本兼容、接口契约和迁移问题。Qwen Code 的 Serve Skills 破坏性变更提示表明，扩展生态需要明确的兼容策略，而不仅是更多组件。</p>
+<h3>趋势五：本地部署与托管平台并行发展</h3>
+<p>两者并非简单替代：</p>
+<ul>
+<li>本地路线强调数据边界、硬件利用率和环境可控；</li>
+<li>托管路线强调持续运行、协作、调度和跨端恢复。</li>
+</ul>
+<p><strong>混合部署值得关注，但材料尚不足以确认其已成为主流。</strong></p>
+<hr>
+<h2>五、社区生态健康度</h2>
+<h3>1. 可见活跃度与风险对比</h3>
+<p>以下为样本内的定性评估，不是全月量化榜单。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>可见活动特征</th>
+<th>积极信号</th>
+<th>主要观察风险</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Codex</td>
+<td>正式版与 Alpha 密集并行</td>
+<td>持续投入 SDK、云端和运行控制</td>
+<td>预发布能力与稳定能力容易混淆</td>
+</tr>
+<tr>
+<td>OpenCode</td>
+<td>PR 议题广，客户端与运行时并进</td>
+<td>插件、多端与底层工程同步推进</td>
+<td>产品面扩大带来的兼容性负担</td>
+</tr>
+<tr>
+<td>Qwen Code</td>
+<td>多形态、多制品、高平台化投入</td>
+<td>托管执行与开发工作流整合</td>
+<td>破坏性变更、发布失败与迁移成本</td>
+</tr>
+<tr>
+<td>OpenClaw</td>
+<td>问题反馈和修复提案均较活跃</td>
+<td>核心可靠性问题得到持续关注</td>
+<td>严重故障是否完成稳定版闭环</td>
+</tr>
+<tr>
+<td>Claude Code</td>
+<td>反馈覆盖多端、权限和会话</td>
+<td>问题呈现较具体的使用场景</td>
+<td>权限继承、成果保全和成本透明</td>
+</tr>
+<tr>
+<td>Gemini CLI、Copilot CLI</td>
+<td>修复与兼容性改进持续可见</td>
+<td>工程议题明确</td>
+<td>材料不足以比较响应与解决效率</td>
+</tr>
+<tr>
+<td>Pi 等</td>
+<td>有具体技术活动，但存在归属问题</td>
+<td>本地模型与扩展能力受到关注</td>
+<td>数据归属影响评估可信度</td>
+</tr>
+</tbody></table>
+<h3>2. 开发者参与度：有讨论深度，缺少结构性指标</h3>
+<p>HN 与项目反馈不仅讨论模型能力，还涉及是否继续人工读代码、如何管理 AI 贡献、数据保留及计费。这表明社区对<strong>验证责任和维护成本</strong>的关注上升。</p>
+<p>但当前缺少独立贡献者数、首次响应时间、PR 合并周期、问题重开率和维护者集中度，尚不能判断：</p>
+<ul>
+<li>社区是否在扩大；</li>
+<li>贡献是否过度依赖少数维护者；</li>
+<li>修复速度是否跟得上问题增长。</li>
+</ul>
+<p><strong>健康度的核心不是“有多少活动”，而是“问题是否形成可验证的解决闭环”。</strong></p>
+<hr>
+<h2>六、官方动态回顾</h2>
+<h3>Anthropic：产品可靠性与前沿治理双线推进</h3>
+<p><strong>产品层面</strong>，Claude Code 的补丁和社区反馈体现出跨端开发工具进入细节打磨阶段。权限继承、Remote Control、Hooks 和会话恢复，直接影响其能否进入更长期、更高约束的工作流。</p>
+<p><strong>研究与治理层面</strong>，披露预训练损失曲线并讨论能力推进节奏，具有建立共同测量语言的意义。但损失及其他指标如何对应实际能力、如何形成可执行安排，仍需后续证据；不能将提议表述为已建立的行业机制。</p>
+<h3>OpenAI：Codex 强化完整开发工作流</h3>
+<p>从 <code>0.174.0</code> 到 <code>0.180.0</code>，以及持续的 Alpha 活动，可以观察到 Codex 对跨端、云工作区、SDK 和执行控制的持续投入。</p>
+<p>其战略方向不只是提升代码输出，而是承接更完整的开发过程。相应地，用户会更关注：</p>
+<ul>
+<li>云端失联后能否取回工作成果；</li>
+<li>停止操作是否真正终止执行；</li>
+<li>SDK 是否保留足够状态；</li>
+<li>正式版与预发布能力是否边界清楚。</li>
+</ul>
+<h3>联合声明：应保留风险沟通边界</h3>
+<p>材料还记录了 Anthropic 与 OpenAI 关于密码学相关发现的联合声明。按所给摘要，双方明确表示<strong>不影响 NIST 后量子密码标准，也不构成公众即时威胁</strong>。</p>
+<p>本报告仅将其作为官方沟通事件记录，不据此推断现实加密系统已被攻破，也不延伸判断相关技术细节或安全影响。</p>
+<hr>
+<h2>七、下月展望</h2>
+<p>以下为趋势推演，并非已确认的发布计划。</p>
+<table>
+<thead>
+<tr>
+<th>观察方向</th>
+<th>可能出现的后续变化</th>
+<th>建议验证的证据</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>可靠性修复兑现</strong></td>
+<td>预发布与开放 PR 逐步进入正式版</td>
+<td>发布说明、回归测试、问题重开情况</td>
+</tr>
+<tr>
+<td><strong>托管 Agent 平台化</strong></td>
+<td>会话、Git、Shell、调度与权限进一步整合</td>
+<td>长任务恢复、凭据隔离、资源回收能力</td>
+</tr>
+<tr>
+<td><strong>多端客户端成熟度</strong></td>
+<td>原生客户端继续迭代，跨端同步成为重点</td>
+<td>状态一致性、插件兼容、文件撤销语义</td>
+</tr>
+<tr>
+<td><strong>执行环境扩展</strong></td>
+<td>浏览器与移动设备 Agent 受到更多试用</td>
+<td>可重复任务成功率，而非演示数量</td>
+</tr>
+<tr>
+<td><strong>Skills 与插件治理</strong></td>
+<td>兼容性和迁移说明的重要性上升</td>
+<td>版本约束、弃用政策、回滚路径</td>
+</tr>
+<tr>
+<td><strong>评估工具融入开发流程</strong></td>
+<td>安全测试、隔离执行与可观测性进一步结合</td>
+<td>CI 集成、故障定位和回归阻断效果</td>
+</tr>
+<tr>
+<td><strong>成本与信任透明度</strong></td>
+<td>用量归因、日志与数据保留机制受到更多审视</td>
+<td>子任务成本分解、审计记录、明确的数据政策</td>
+</tr>
+</tbody></table>
+<h3>面向战略决策的建议</h3>
+<ol>
+<li><strong>选型采用两阶段评估</strong>：先验证功能覆盖，再进行断网、重启、取消、权限变更和升级回滚测试。</li>
+<li><strong>生产环境固定稳定版本</strong>：Alpha、Nightly 与新客户端预览置于隔离试验环境，避免把试验能力视为生产承诺。</li>
+<li><strong>优先投入可观测性与成果保全</strong>：确保知道任务运行到哪里、为何失败、产生何种副作用，以及产物存放位置。</li>
+<li><strong>审慎解读热度</strong>：单日 Stars 适合发现项目，不足以支持长期采用；后续需观察维护连续性和实际使用。</li>
+<li><strong>建立自己的月度指标</strong>：至少持续记录任务完成率、恢复成功率、重复执行率、单位任务成本和严重问题修复周期。</li>
+</ol>
+<hr>
+<h2>结语</h2>
+<p><strong>2026 年 12 月的主线，是 AI 工具从“能力展示”进一步走向“工程兑现”。</strong></p>
+<p>CLI 正成为跨环境的开发入口，Agent 正接管更长的任务链，执行环境与质量保障工具也因此获得更高关注。但能力边界扩大，并不自动意味着成熟度提高。</p>
+<p>未来更值得持续投入的项目，将是那些不仅能执行任务，而且能在断线、升级、权限变化和局部失败后，仍然保存状态、控制副作用，并交付可验证成果的项目。</p>
+<hr>
+<p><em>本日报由 <a href="https://github.com/leisure3318/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Tools Monthly Digest 2027-01-01</title>
+      <link>https://leisure3318.github.io/agents-radar/#2027-01-01/ai-monthly-en</link>
+      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2027-01-01/ai-monthly-en</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>AI Tools Ecosystem Monthly Report 2026-12 Sources: 2 weekly reports | Generated: 2027-01-01 08:58 UTC AI Tools Ecosystem Monthly Report December 2026 — From Generation to Reliable Execution Executive assessment: December’s clearest signal was a shift in competition from generating code to reliably completing work. Across CLI tools and agent platforms, development increasingly centered on session recovery, permission consistency, interruption handling, message delivery, execution isolation, and c...</description>
+      <content:encoded><![CDATA[<h1>AI Tools Ecosystem Monthly Report 2026-12</h1>
+<blockquote>
+<p>Sources: 2 weekly reports | Generated: 2027-01-01 08:58 UTC</p>
+</blockquote>
+<hr>
+<h1>AI Tools Ecosystem Monthly Report</h1>
+<h2>December 2026 — From Generation to Reliable Execution</h2>
+<p><strong>Executive assessment:</strong> December’s clearest signal was a shift in competition from generating code to reliably completing work. Across CLI tools and agent platforms, development increasingly centered on session recovery, permission consistency, interruption handling, message delivery, execution isolation, and cost visibility.</p>
+<p>The broader ecosystem also moved beyond the coding assistant itself. Browser and mobile execution environments, evaluation platforms, sandboxed runtimes, and reusable Skills attracted attention—suggesting that the next competitive layer is the infrastructure surrounding the model.</p>
+<h3>Scope and methodology</h3>
+<p>This retrospective synthesizes the two supplied reports, dated <strong>December 7 and December 28</strong>. Its strongest coverage is <strong>December 1–7 and December 22–28</strong>, with incomplete daily snapshots and truncated source sections. It is therefore a <strong>partial-month assessment</strong>, not a complete December census.</p>
+<p>Throughout this report:</p>
+<ul>
+<li>Releases, prereleases, issue reports, and proposed fixes are treated separately.</li>
+<li>Issue and PR updates are not interpreted as new contributions or completed deliveries.</li>
+<li>Single-day star gains indicate attention, not sustained growth or adoption.</li>
+<li>Missing activity means insufficient evidence—not project inactivity.</li>
+<li>Official announcements are assessed from the supplied summaries, without independent verification.</li>
+</ul>
+<hr>
+<h2>1. Month’s Top Stories</h2>
+<table>
+<thead>
+<tr>
+<th>Date / window</th>
+<th>Event or milestone</th>
+<th>Strategic significance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>December 1–7</strong></td>
+<td><strong>Reliable execution emerged as a common priority across coding tools.</strong> Claude Code, Codex, OpenCode, and Qwen Code repeatedly surfaced recovery, permissions, interruption, diagnostics, and cost-attribution concerns.</td>
+<td>Operational correctness is becoming as important as generation quality. Tools increasingly need to preserve work and enforce policy across long-running, distributed sessions.</td>
+</tr>
+<tr>
+<td><strong>December 4</strong></td>
+<td><strong>A concentrated CLI release window highlighted rapid iteration.</strong> Codex recorded stable <code>0.174.0</code> and eight prereleases; Gemini CLI recorded a nightly; Copilot CLI recorded two patches; Qwen Code activity spanned stable, nightly, and TypeScript SDK artifacts.</td>
+<td>Projects are managing multiple delivery channels simultaneously. Release volume alone, however, does not establish feature maturity.</td>
+</tr>
+<tr>
+<td><strong>December 4–7</strong></td>
+<td><strong>OpenClaw reliability reports exposed deployment risks.</strong> Reports included Windows upgrade failures, Gateway stalls, message-delivery problems, and crash loops after upgrading to <code>2026.12.4</code>; some were labeled P0/P1.</td>
+<td>Agent platforms face infrastructure-grade expectations. A responsive health check is insufficient if tasks or messages silently stop progressing.</td>
+</tr>
+<tr>
+<td><strong>December 5–6; recorded December 6–7</strong></td>
+<td><strong>Official research communications expanded discussion of frontier governance and responsible disclosure.</strong> Anthropic discussed capability-pacing metrics; Anthropic and OpenAI issued a joint cryptography-related statement.</td>
+<td>Governance discussions increasingly involve measurement and disclosure practices. Neither item should be interpreted as an implemented cross-laboratory agreement or evidence of an immediate public security crisis.</td>
+</tr>
+<tr>
+<td><strong>December 6–7</strong></td>
+<td><strong>Local inference and agent-workspace projects attracted attention.</strong> Examples included Strata, llama.cpp, Blackwell-oriented basalt, and icm-architect.</td>
+<td>Infrastructure interest remained distributed across local deployment, hardware optimization, and organizing agent work—not just larger models.</td>
+</tr>
+<tr>
+<td><strong>December 23–28</strong></td>
+<td><strong>Codex’s visible stable baseline advanced to <code>0.180.0</code>, while <code>0.181.0-alpha</code> development continued.</strong> The December 28 window recorded eight Alpha releases.</td>
+<td>The project maintained parallel stabilization and experimentation tracks, with attention to authentication, SDK state, workspace recovery, and runtime control.</td>
+</tr>
+<tr>
+<td><strong>December 23–27</strong></td>
+<td><strong>Qwen Code’s trajectory increasingly resembled a managed-agent platform.</strong> Managed Agent, Managed Git, Web Shell, Desktop, SDK, and Bun AOT preview work appeared alongside CLI development.</td>
+<td>Product scope is expanding from a terminal interface toward hosted execution and orchestration. That expansion also increases migration, permissions, and release-management complexity.</td>
+</tr>
+<tr>
+<td><strong>December 23–28</strong></td>
+<td><strong>Execution environments and assurance tooling became prominent ecosystem signals.</strong> NVIDIA NOCA, Moltskin-Browser, lusor, garak, monty, and future-agi appeared in the supplied coverage.</td>
+<td>The surrounding stack—where agents run, how they are constrained, and how their results are evaluated—is becoming a major area of competition.</td>
+</tr>
+</tbody></table>
+<p><strong>Monthly interpretation:</strong> The opening and closing snapshots point in the same direction. Reliability was not a brief maintenance theme; it remained a cross-project concern throughout the observed month.</p>
+<hr>
+<h2>2. CLI Tools Monthly Progress</h2>
+<h3>Comparative overview</h3>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Development trajectory and visible releases</th>
+<th>Community and maturity assessment</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Claude Code</strong></td>
+<td>Early-month coverage emphasized desktop, IDE, cloud GitHub authorization, Remote Control, persistence, permissions, and billing identity. December 23 recorded three patch versions, latest <code>v2.1.357</code>. Later feedback continued around Hooks, Linux stability, recovery, and permission inheritance.</td>
+<td>Feedback spans many execution surfaces. This suggests a broad operational support burden, but the supplied material does not quantify user or contributor growth.</td>
+</tr>
+<tr>
+<td><strong>OpenAI Codex</strong></td>
+<td>Visible stable versions advanced from <code>0.174.0</code> to <code>0.180.0</code>; Alpha development moved from <code>0.176.0-alpha</code> snapshots to <code>0.181.0-alpha</code>. Work emphasized cloud and cross-device sessions, SDK state, authentication, sandboxing, MCP, and stopping execution.</td>
+<td>Release cadence is the clearest activity signal. High prerelease frequency demonstrates iteration, not necessarily production readiness.</td>
+</tr>
+<tr>
+<td><strong>Gemini CLI</strong></td>
+<td>Nightly activity and reliability-oriented proposals covered model replacement, editing and compression correctness, MCP OAuth, <code>/rewind</code>, UTF-8, sensitive-file access, and Hooks policies.</td>
+<td>The visible trajectory is consistency hardening. The record is insufficient to compare community growth or stable-release throughput with peers.</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot CLI</strong></td>
+<td>Early-month patches addressed terminal display, model compatibility, and sandbox diagnostics. Late-month <code>v1.0.130</code>-series activity focused on startup, recovery, Windows/WSL, and AHP scenarios.</td>
+<td>Enterprise policy and MCP OAuth integration make predictable environment behavior an important differentiator. Contributor and adoption metrics are absent.</td>
+</tr>
+<tr>
+<td><strong>OpenCode</strong></td>
+<td>Early work covered providers, AI SDK integration, ACP, V2 sessions, Rust TUI, and desktop interaction. Late snapshots recorded <code>v2.6.7</code> and native-client previews moving from <code>preview.9</code> to <code>preview.10</code>.</td>
+<td>Broad visible PR activity and multiple client surfaces suggest substantial development breadth. Integration complexity—not just feature delivery—is a central risk.</td>
+</tr>
+<tr>
+<td><strong>Qwen Code</strong></td>
+<td>Expanded Managed Agent capabilities, execution constraints, daemon and IDE integration, TLS/mTLS, SDKs, hosted workflows, Desktop, and distribution options. Late coverage flagged a Serve Skills breaking change and a failed <code>v0.33.0</code> release workflow.</td>
+<td>Platform ambition is evident. Release availability and migration readiness must be verified separately from development activity.</td>
+</tr>
+<tr>
+<td><strong>Pi</strong></td>
+<td>Coverage included local llama.cpp discovery, provider support, long-context behavior, recovery, dynamic tools, extension contracts, credentials, and file fidelity. December 26 recorded <code>v1.12.0</code>.</td>
+<td>Repository attribution is inconsistent. These signals should not be combined into a definitive activity history for <code>badlogic/pi-mono</code>.</td>
+</tr>
+<tr>
+<td><strong>DeepSeek TUI / Codewhale</strong></td>
+<td>Linked activity concerned Codewhale features such as Fleet recovery, interrupted-stream continuation, persistence, performance, and permission precedence.</td>
+<td>The evidence supports discussion of the linked Codewhale work, not attribution to DeepSeek TUI’s official development.</td>
+</tr>
+<tr>
+<td><strong>Kimi Code CLI</strong></td>
+<td>No analyzable activity appeared in the supplied windows.</td>
+<td>No conclusion about project health or momentum is justified.</td>
+</tr>
+<tr>
+<td><strong>Claude Code Skills</strong></td>
+<td>Tracked in the early report, but without sufficient independent detail.</td>
+<td>A project-level monthly growth or release assessment is not possible.</td>
+</tr>
+</tbody></table>
+<h3>What changed competitively</h3>
+<p><strong>1. CLI tools are becoming distributed application platforms.</strong><br>Terminal interfaces increasingly connect to desktop applications, IDEs, browser experiences, remote workspaces, and managed services. Identity, policy, and state now need to remain consistent across those surfaces.</p>
+<p><strong>2. Recovery semantics matter more than feature labels.</strong><br>“Supports sessions” says little about whether a tool can recover after a network failure, restore MCP services, retrieve uncommitted files, or preserve permissions after a restart.</p>
+<p><strong>3. Release channels require separate evaluation.</strong><br>Codex’s stable/Alpha split, OpenCode’s native previews, and Qwen Code’s multiple artifacts illustrate why adoption decisions should distinguish:</p>
+<ul>
+<li>Announced capability</li>
+<li>Available artifact</li>
+<li>Stable implementation</li>
+<li>Verified behavior in the target environment</li>
+</ul>
+<p><strong>4. Community growth cannot be ranked from these reports.</strong><br>There are no consistent monthly contributor, installation, retention, or CLI star-growth series. The evidence supports comparisons of visible engineering focus—not market share.</p>
+<hr>
+<h2>3. AI Agent Ecosystem Monthly Review</h2>
+<h3>OpenClaw: from startup reliability to end-to-end delivery</h3>
+<p>OpenClaw’s observed month combined active remediation with unresolved operational concerns.</p>
+<p>Early-month reports concentrated on:</p>
+<ul>
+<li>Upgrade failures and cold-start crashes</li>
+<li>Gateway stalls and misleading health signals</li>
+<li>Parent–child session notifications</li>
+<li>Restart-safe delivery of one-time task results</li>
+<li>Authorization and sandbox boundary behavior</li>
+</ul>
+<p>Late-month work expanded into:</p>
+<ul>
+<li>OpenClaw ID v2 activation</li>
+<li>Remote-access address preservation</li>
+<li>Recovery-kit storage in 1Password</li>
+<li>Chat preservation during upgrades and rollbacks</li>
+<li>Restoration of <code>HEARTBEAT.md</code></li>
+<li>Background-task tracking, worker handoffs, cron deduplication, and compression cancellation</li>
+</ul>
+<p>The late snapshots nevertheless continued to report message truncation, lost instructions after restart, undelivered background results, and compression blocking.</p>
+<p><strong>Assessment:</strong> OpenClaw illustrates a broader agent-platform challenge: successful execution and successful delivery are different outcomes. A task may run while its result is lost, delayed, duplicated, or disconnected from the correct conversation. The supplied record does not establish that the reported fixes reached stable releases.</p>
+<h3>Execution environments broadened beyond repositories</h3>
+<p>Late-month attention included:</p>
+<ul>
+<li><strong>NVIDIA NOCA:</strong> a <strong>2,518-star single-day increase</strong> in the December 23 snapshot.</li>
+<li><strong>Moltskin-Browser:</strong> a browser runtime appearing in December 28 coverage.</li>
+<li><strong>lusor:</strong> a cloud-based physical mobile-device platform appearing in the same late-month window.</li>
+</ul>
+<p>These signals suggest growing interest in agents operating across real application environments. They do <strong>not</strong> establish retention, deployment scale, or comparative reliability.</p>
+<h3>Assurance tools gained visibility</h3>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>Role described in the source</th>
+<th align="right">Reported single-day star gain</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>garak</strong></td>
+<td>Model security testing</td>
+<td align="right"><strong>1,025</strong></td>
+</tr>
+<tr>
+<td><strong>monty</strong></td>
+<td>Isolated execution of generated code</td>
+<td align="right"><strong>294</strong></td>
+</tr>
+<tr>
+<td><strong>future-agi</strong></td>
+<td>Agent evaluation and observability</td>
+<td align="right"><strong>906</strong></td>
+</tr>
+</tbody></table>
+<p>These projects address complementary needs: testing model behavior, constraining generated-code execution, and observing agent outcomes.</p>
+<p><strong>Landscape shift:</strong> The agent ecosystem is becoming more layered. Models and orchestration remain important, but execution environments, isolation, evaluation, and delivery infrastructure are gaining strategic weight.</p>
+<h3>Local inference remained a parallel investment theme</h3>
+<p>Strata, llama.cpp, and basalt point to continuing interest in deployment control and hardware efficiency. The sample does not show local systems replacing hosted models. It instead suggests a heterogeneous ecosystem in which local inference and managed agents develop simultaneously.</p>
+<hr>
+<h2>4. Technical Trend Summary</h2>
+<h3>4.1 Durable execution is replacing the one-shot interaction model</h3>
+<p>Repeated work on persistence, reconnects, resumability, compression, and asynchronous handoffs indicates a shift toward long-lived workflows.</p>
+<p>The important unit of success is increasingly <strong>a recoverable task with preserved results</strong>, rather than a completed model response.</p>
+<h3>4.2 Permissions are becoming a lifecycle property</h3>
+<p>Permission concerns appeared across child agents, Hooks, remote execution, cached approvals, sensitive-file access, and session recovery.</p>
+<p>A one-time approval dialog is not enough. Effective policy must survive delegation, reconnection, retries, and changes in interface.</p>
+<h3>4.3 MCP maturity is moving from connectivity to operations</h3>
+<p>The recurring problems were not simply whether MCP was supported. They involved:</p>
+<ul>
+<li>OAuth failure handling</li>
+<li>Service startup after session restoration</li>
+<li>Reconnection and connection reuse</li>
+<li>Configuration that reports success without taking effect</li>
+<li>Dynamic tool synchronization</li>
+</ul>
+<p>Interoperability now depends on lifecycle behavior, not just protocol compatibility.</p>
+<h3>4.4 Cancellation, retries, and rollback need precise semantics</h3>
+<p>Several reports expose distinctions that product interfaces can obscure:</p>
+<ul>
+<li>Stopping generation versus stopping execution</li>
+<li>Retrying a request versus duplicating a side effect</li>
+<li>Rewinding a conversation versus undoing file changes</li>
+<li>Keeping an environment alive versus keeping its executor reachable</li>
+</ul>
+<p>These distinctions become critical when agents perform unattended or state-changing work.</p>
+<h3>4.5 Evaluation, isolation, and observability are complementary</h3>
+<p>Security testing cannot substitute for sandboxing, and sandboxing cannot confirm task correctness. The attention around garak, monty, and future-agi supports a layered assurance approach.</p>
+<h3>4.6 Cost transparency is part of reliability</h3>
+<p>Billing identity, token consumption, structured-output costs, and cost attribution appeared alongside technical defects. Users need to understand not only whether work completed, but what consumed resources and which account or workflow incurred the cost.</p>
+<hr>
+<h2>5. Community Health Assessment</h2>
+<h3>Activity comparison: qualitative, not a leaderboard</h3>
+<table>
+<thead>
+<tr>
+<th>Project / group</th>
+<th>Early-month signal</th>
+<th>Late-month signal</th>
+<th>Health interpretation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Codex</strong></td>
+<td>Stable and frequent Alpha releases</td>
+<td>Continued stable/Alpha progression</td>
+<td>Strong visible iteration; stability gains require separate verification</td>
+</tr>
+<tr>
+<td><strong>OpenCode</strong></td>
+<td>Broad PR activity across providers and interfaces</td>
+<td>Stable release plus native-client previews</td>
+<td>Active, wide-ranging engineering with growing integration demands</td>
+</tr>
+<tr>
+<td><strong>Qwen Code</strong></td>
+<td>Managed-agent controls and infrastructure</td>
+<td>Broader platform scope, migration warning, failed release workflow</td>
+<td>High ambition and activity, accompanied by delivery-process risk</td>
+</tr>
+<tr>
+<td><strong>Claude Code</strong></td>
+<td>Extensive cross-surface issue feedback</td>
+<td>Patch releases and persistent reliability concerns</td>
+<td>Active feedback loop; insufficient evidence to measure resolution effectiveness</td>
+</tr>
+<tr>
+<td><strong>OpenClaw</strong></td>
+<td>Severe operational reports and repair work</td>
+<td>Recovery features plus continuing delivery concerns</td>
+<td>Engaged development, but unresolved operational confidence</td>
+</tr>
+<tr>
+<td><strong>Gemini / Copilot CLI</strong></td>
+<td>More limited visible release and issue snapshots</td>
+<td>Continued hardening work</td>
+<td>Insufficiently uniform coverage for a defensible relative ranking</td>
+</tr>
+</tbody></table>
+<h3>Positive signals</h3>
+<ul>
+<li>Maintainers and users are engaging with difficult operational edge cases.</li>
+<li>Feedback extends beyond feature requests to reproducibility, authorization, recovery, and deployment behavior.</li>
+<li>Evaluation and security tooling are attracting attention alongside headline agent products.</li>
+</ul>
+<h3>Warning signals</h3>
+<ul>
+<li>Similar failure categories persisted across both observation windows.</li>
+<li>Broadening product scope increases the number of states maintainers must support.</li>
+<li>Preview activity and issue closure can be mistaken for stable delivery.</li>
+<li>Repository misattribution weakens ecosystem measurement.</li>
+</ul>
+<p>HN discussion also showed sustained concern about data retention, billing, human code review, and management of AI-generated contributions. These are useful indicators of developer priorities, but discussion intensity is not representative adoption research.</p>
+<p><strong>Overall assessment:</strong> The visible ecosystem was active and technically engaged, but operational maturity remained uneven. More features and faster releases were not consistently matched by demonstrated end-to-end reliability.</p>
+<hr>
+<h2>6. Official Announcements Review</h2>
+<h3>Anthropic: capability measurement as a governance input</h3>
+<p>The supplied report describes Anthropic’s publication of pretraining-loss information and discussion of loss and other metrics as potential inputs to coordinating frontier capability advancement.</p>
+<p>Strategically, this shifts part of the governance debate toward measurable indicators. However:</p>
+<ul>
+<li>A proposed metric is not a complete safety framework.</li>
+<li>Public discussion does not establish cross-laboratory agreement.</li>
+<li>The source does not demonstrate an implemented pacing mechanism.</li>
+</ul>
+<p>For open-source developers, the relevance is primarily to future evaluation and disclosure norms, rather than an immediate tooling requirement.</p>
+<h3>Anthropic and OpenAI: joint disclosure communication</h3>
+<p>The supplied summary describes a statement dated December 5, recorded December 6, concerning cryptography-related findings from unreleased-model testing. It also reports the statement’s explicit qualifications: <strong>no impact on NIST post-quantum standards and no immediate public threat</strong>.</p>
+<p>The appropriate strategic takeaway is about disclosure coordination and careful communication of model-enabled research claims. The summary does not support claims that deployed encryption was broadly compromised.</p>
+<h3>Limits of the official-content record</h3>
+<p>The supplied material contains more detail about these research communications than about either company’s broader monthly strategy. Codex release activity and Claude Code patches demonstrate product iteration, but do not by themselves establish new company-wide strategies.</p>
+<p><strong>Bottom line:</strong> December’s visible official content combined fast product development with discussion of measurement and disclosure. Broader conclusions would require a fuller announcement record.</p>
+<hr>
+<h2>7. Next Month’s Outlook</h2>
+<p>The following are <strong>January 2027 watchpoints</strong>, not confirmed roadmaps.</p>
+<table>
+<thead>
+<tr>
+<th>Direction</th>
+<th>Confidence</th>
+<th>Evidence to watch</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Continued recovery and execution-control work</strong></td>
+<td>High</td>
+<td>Stable fixes for interrupted sessions, executor reconnection, cancellation, and saved-work retrieval</td>
+</tr>
+<tr>
+<td><strong>More explicit permission-inheritance behavior</strong></td>
+<td>High</td>
+<td>Tests and documentation covering child agents, cached approvals, Hooks, remote sessions, and restored sessions</td>
+</tr>
+<tr>
+<td><strong>Greater emphasis on MCP lifecycle reliability</strong></td>
+<td>High</td>
+<td>OAuth recovery, service restart behavior, reconnect guarantees, and configuration validation</td>
+</tr>
+<tr>
+<td><strong>Managed-agent platform consolidation</strong></td>
+<td>Medium–high</td>
+<td>Qwen Code migration guidance, verified release artifacts, and clearer boundaries between CLI and hosted services</td>
+</tr>
+<tr>
+<td><strong>Native-client stabilization</strong></td>
+<td>Medium</td>
+<td>OpenCode preview progression and evidence of plugin and multi-client compatibility</td>
+</tr>
+<tr>
+<td><strong>Stronger assurance-tool adoption</strong></td>
+<td>Medium</td>
+<td>Integration into CI, repeat usage, contributor retention, and deployment evidence beyond star spikes</td>
+</tr>
+<tr>
+<td><strong>Broader browser and mobile agent execution</strong></td>
+<td>Medium</td>
+<td>Reproducible completion rates, isolation controls, and recoverable execution—not demonstrations alone</td>
+</tr>
+</tbody></table>
+<h3>Recommended priorities for decision-makers</h3>
+<ol>
+<li><strong>Evaluate failure paths before expanding autonomy.</strong> Test disconnection, restart, cancellation, expired credentials, and interrupted upgrades.</li>
+<li><strong>Use stable channels by default.</strong> Adopt previews only where specific benefits justify their operational risk.</li>
+<li><strong>Verify policy across every execution surface.</strong> Include child agents, IDEs, remote workspaces, and restored sessions.</li>
+<li><strong>Measure completed and delivered outcomes.</strong> Track duplicate actions, missing results, recovery success, and preserved artifacts.</li>
+<li><strong>Treat popularity as a discovery signal.</strong> Require evidence of maintainability, integration quality, and sustained use before standardizing.</li>
+</ol>
+<h2>Final Assessment</h2>
+<p>December’s observed ecosystem was not defined by a single breakthrough release. Its more consequential development was a shared recognition that useful agents must be <strong>recoverable, controllable, observable, and trustworthy across failures</strong>.</p>
+<p>The projects best positioned for the next stage will not necessarily be those shipping the most previews or attracting the largest daily star spikes. They will be those that turn increasingly complex agent workflows into predictable, verifiable outcomes.</p>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/leisure3318/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
+    <item>
       <title>AI CLI 工具社区动态日报 2026-12-31</title>
       <link>https://leisure3318.github.io/agents-radar/#2026-12-31/ai-cli</link>
       <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-31/ai-cli</guid>
@@ -7822,71 +8594,6 @@ belt app list --category image
       <content:encoded><![CDATA[<h1>ArXiv AI Research Digest 2026-12-31</h1>
 <blockquote>
 <p>Source: <a href="https://arxiv.org/">ArXiv</a> (cs.AI, cs.CL, cs.LG) | 50 papers | Generated: 2026-12-31 02:05 UTC</p>
-</blockquote>
-<hr>
-<p><em>(English digest skipped to save LLM tokens — see the Chinese report for full details.)</em></p>
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/leisure3318/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Hugging Face 热门模型日报 2026-12-31</title>
-      <link>https://leisure3318.github.io/agents-radar/#2026-12-31/ai-hf</link>
-      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-31/ai-hf</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hugging Face 热门模型日报 2026-12-31 数据来源: Hugging Face Hub | 共 1 个模型 | 生成时间: 2026-12-31 02:05 UTC Hugging Face 热门模型日报 日期：2026-12-31｜按周点赞数排序｜样本：1 个模型 本报基于所提供的榜单整理，未独立核验模型页面、论文或权重开放情况；结论仅代表该样本。 今日速览 今日样本中最值得关注的是 Facebook 的 stem-fission，定位于音乐音源分离，属于音频到音频模型。该模型获得 285 次点赞，显示出社区对音乐处理工具的关注。下载数记录为 0，尚不能据此判断实际使用规模，也不宜直接解读为无人使用。本期仅包含一个模型，无法据此推断 Hugging Face 全站趋势。 热门模型 🧠 语言模型（LLM、对话模型、指令微调） 本期样本暂无。 🎨 多模态与生成（图像、视频、音频、文本到 X） facebook/stem-fission 作者： facebook 点赞数： 285 下载数： 0 任务： audio-to-audio 标签： stem-fission、...</description>
-      <content:encoded><![CDATA[<h1>Hugging Face 热门模型日报 2026-12-31</h1>
-<blockquote>
-<p>数据来源: <a href="https://huggingface.co/">Hugging Face Hub</a> | 共 1 个模型 | 生成时间: 2026-12-31 02:05 UTC</p>
-</blockquote>
-<hr>
-<h1>Hugging Face 热门模型日报</h1>
-<p><strong>日期：2026-12-31｜按周点赞数排序｜样本：1 个模型</strong></p>
-<blockquote>
-<p>本报基于所提供的榜单整理，未独立核验模型页面、论文或权重开放情况；结论仅代表该样本。</p>
-</blockquote>
-<h2>今日速览</h2>
-<p>今日样本中最值得关注的是 Facebook 的 <strong>stem-fission</strong>，定位于音乐音源分离，属于音频到音频模型。该模型获得 <strong>285 次点赞</strong>，显示出社区对音乐处理工具的关注。下载数记录为 <strong>0</strong>，尚不能据此判断实际使用规模，也不宜直接解读为无人使用。本期仅包含一个模型，无法据此推断 Hugging Face 全站趋势。</p>
-<h2>热门模型</h2>
-<h3>🧠 语言模型（LLM、对话模型、指令微调）</h3>
-<p>本期样本暂无。</p>
-<h3>🎨 多模态与生成（图像、视频、音频、文本到 X）</h3>
-<h4><a href="https://huggingface.co/facebook/stem-fission">facebook/stem-fission</a></h4>
-<ul>
-<li><strong>作者：</strong> facebook</li>
-<li><strong>点赞数：</strong> 285</li>
-<li><strong>下载数：</strong> 0</li>
-<li><strong>任务：</strong> audio-to-audio</li>
-<li><strong>标签：</strong> <code>stem-fission</code>、<code>music</code>、<code>source-separation</code>、<code>arxiv:2612.27694</code></li>
-<li><strong>一句话说明：</strong> 根据任务与标签，这是一个面向音乐音源分离的音频处理模型，以 285 次点赞进入本期榜单，值得关注其分离质量与实际部署条件。</li>
-</ul>
-<h3>🔧 专用模型（代码、数学、医疗、嵌入）</h3>
-<p>本期样本暂无独立条目；stem-fission 也具有专用音频工具属性，此处不重复收录。</p>
-<h3>📦 微调与量化（社区微调、GGUF、AWQ）</h3>
-<p>本期样本暂无。</p>
-<h2>生态信号</h2>
-<p>本期唯一上榜条目来自 Facebook，关注点落在音乐音源分离，体现了生成之外的音频编辑与处理需求。但单一样本不足以判断某个模型家族持续走强。Hub 页面与论文标签并不等同于开放权重，仍需核验许可证、权重文件和使用条件。当前列表未出现社区微调或量化版本，也没有足够证据比较开源权重与闭源生态的走势。</p>
-<h2>值得探索</h2>
-<p><em>本期仅有一个模型，不额外补入未提供的条目；建议从两个方向研究：</em></p>
-<ol>
-<li><p><strong>应用效果：<a href="https://huggingface.co/facebook/stem-fission">facebook/stem-fission</a></strong><br>若模型提供可用权重或演示，可使用自有或获授权音频，评估不同音源的分离质量，重点检查串音、失真与瞬态细节保留。</p>
-</li>
-<li><p><strong>部署与开放性：<a href="https://huggingface.co/facebook/stem-fission">facebook/stem-fission</a></strong><br>优先核验许可证、支持的音源类别、采样率、推理显存及速度，判断其是否适合研究复现或音频制作流程。</p>
-</li>
-</ol>
-<hr>
-<p><em>本日报由 <a href="https://github.com/leisure3318/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Hugging Face Trending Models Digest 2026-12-31</title>
-      <link>https://leisure3318.github.io/agents-radar/#2026-12-31/ai-hf-en</link>
-      <guid isPermaLink="true">https://leisure3318.github.io/agents-radar/#2026-12-31/ai-hf-en</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hugging Face Trending Models Digest 2026-12-31 Source: Hugging Face Hub | 1 models | Generated: 2026-12-31 02:05 UTC (English digest skipped to save LLM tokens — see the Chinese report for full details.) This digest is auto-generated by agents-radar.</description>
-      <content:encoded><![CDATA[<h1>Hugging Face Trending Models Digest 2026-12-31</h1>
-<blockquote>
-<p>Source: <a href="https://huggingface.co/">Hugging Face Hub</a> | 1 models | Generated: 2026-12-31 02:05 UTC</p>
 </blockquote>
 <hr>
 <p><em>(English digest skipped to save LLM tokens — see the Chinese report for full details.)</em></p>
