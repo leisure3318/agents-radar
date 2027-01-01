@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Copilot CLI连发3版，涉及安装与内存优化",
+      "Claude Code社区聚焦权限与费用边界",
+      "Codex长会话性能与额度透明度引关注",
+      "Gemini CLI更新14条PR，涉及取消与重试",
+      "Qwen Code更新50条PR，推进双引擎迁移",
+      "OpenCode关注内容持久化与多设备连接"
+    ],
+    "ai-agents": [
+      "OpenClaw更新62条Issue、68条PR",
+      "OpenClaw列示3个版本发布记录",
+      "v2026.12.25涵盖189次提交、170个PR",
+      "v2026.12.25被报macOS认证回归",
+      "v2026.11.36定位Gateway长期稳定分支",
+      "OpenClaw现P0迁移故障及共享凭据删除风险"
+    ],
+    "ai-skills": [
+      "skills.sh新发现5项Skill，均来自趋势榜",
+      "竞品分析Skill累计安装11,181次",
+      "竞品分析Skill覆盖定价、评论与UX截图",
+      "商店截图设计Skill累计安装11,180次",
+      "商店截图Skill串联本地化与页面实验",
+      "新上榜Skill覆盖双人配音、图生视频与抠图"
+    ],
+    "ai-trending": [
+      "MiniCPM-o今日新增213 stars，领跑样本",
+      "MiniCPM-o主打视觉、听觉与语音能力",
+      "Hatchet今日新增35 stars，聚焦可靠工作流",
+      "Hatchet以Go构建后台任务与Agent编排引擎",
+      "MiniCPM-o单日增星约为Hatchet的6.1倍",
+      "两仓库总stars记为0，与新增数据矛盾"
+    ],
+    "ai-hn": [
+      "ChatGPT上传本地代码指控获1320分，待核实",
+      "Claude相关证据仓库引537条评论",
+      "Claude许可检查与安全干预引发集中争议",
+      "OpenAI发布数学预印本，涉及NS爆破",
+      "Grok 5宣称AI/SI工作第一，缺独立验证",
+      "Open Game Master推出自托管AI地下城主"
+    ],
+    "ai-arxiv": [
+      "推理蒸馏研究：强教师思考模式或拖累小模型",
+      "BPEByte探索用BPE先验改进字节级模型",
+      "安全论文警示：越狱失败仍可能影响后续行为",
+      "智能体记忆研究用信息约束抑制反馈过拟合",
+      "Newtonometry以41项应用科学任务测Agent",
+      "FullStackArena将动态状态纳入浏览器评测"
+    ],
+    "ai-hf": [
+      "mobius-1-flash获269赞、1,191次下载",
+      "mobius任务字段与多模态标签不一致",
+      "River-1-Base获202赞，下载记录为0",
+      "River-1-Base带自定义代码，部署前需审查",
+      "Agnes-3.1-Flash获198赞，定位图文理解",
+      "Agnes带MoE标签，Flash性能仍待核验"
+    ],
+    "ai-community": [
+      "Claude英国数据驻留选型文章获45赞19评",
+      "Claude Opus 5.6辅助重建印度古迹获36赞",
+      "Agent听从恶意软件指令，文章引24条评论",
+      "交易Agent重复买币，TLA+案例引16条评论",
+      "编码Agent自结审查线程，作者审计3,692条",
+      "Agent测试录制模型响应，回放替代逐次调用"
+    ]
+  },
+  "en": {}
+}
