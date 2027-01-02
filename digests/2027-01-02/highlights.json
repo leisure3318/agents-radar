@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Copilot CLI发3版，仅一版披露具体更新",
+      "OpenCode推出Rust客户端预览版",
+      "Qwen Code发布正式版、nightly及SDK",
+      "Claude Code反馈聚焦数据保全与上下文",
+      "Codex长任务与安全检查引发集中反馈",
+      "Gemini CLI新nightly未确认新增代码"
+    ],
+    "ai-agents": [
+      "OpenClaw新测试版默认让配对设备承载聊天",
+      "Mac、Linux仅执行命令节点升级需查配置",
+      "OpenClaw录得22条Issue、38条PR更新",
+      "OpenClaw仍有33条PR待合并",
+      "命令审批与工作区隔离修复等待推进",
+      "OpenClaw聚焦消息可靠性与会话一致性"
+    ],
+    "ai-skills": [
+      "5个新发现Skill同时进入Trending与Hot",
+      "新上榜Skill集中于Rust后端与Solana",
+      "rust Skill安装量1845，强调领域类型约束",
+      "rust要求Clippy、测试与依赖审计验证",
+      "tokio Skill用有界通道与信号量控制并发",
+      "tokio聚焦后台任务监督、取消与限时排空"
+    ],
+    "ai-trending": [
+      "motty今日新增124 stars，总量待核验",
+      "motty将AI助手与MCP集成进远程连接工具",
+      "motty整合SSH、SFTP与VNC/RDP",
+      "motty采用Go原生桌面，主打无WebView",
+      "motty的MCP角色与授权边界仍待核验",
+      "AI主题搜索无结果，本期仅收录motty"
+    ],
+    "ai-hn": [
+      "Codex被指关闭分析仍上传原始Git差异",
+      "Codex隐私帖获972分，却仅2条评论",
+      "Anthropic邮箱不可更改引发278条评论",
+      "避免AI厂商锁定话题引发259条评论",
+      "OpenAI预印本声称推翻宇宙监督猜想",
+      "LLM推理能耗研究同时衡量水耗与碳排"
+    ],
+    "ai-arxiv": [
+      "Sapience尝试分离情景记忆与泛化学习",
+      "PersonalOSWorld评测跨会话个人智能体",
+      "长期记忆框架拆解检索、扩展与决策",
+      "评测论文质疑仅凭两个总分判定模型胜负",
+      "LoFaR探索RoPE机制与长上下文外推",
+      "RLVR新方法尝试绕开思维链直接评分"
+    ],
+    "ai-hf": [
+      "Ajax-9B-GGUF获324赞、574次下载",
+      "Ajax基于Qwen3.5-9B，带工具调用标签",
+      "Agnes-3.1-Pro主打图文输入、文本输出",
+      "字节DreamLite2获207赞，面向文生图",
+      "MAGI-2接入ComfyUI视频工作流，获287赞",
+      "DreamLite2与MAGI-2下载数均为零"
+    ],
+    "ai-community": [
+      "Ink & Diff获57赞：代码改了，认知没跟上",
+      "9款MCP服务器被测每轮token隐性开销",
+      "模型评测涨分是否代表变强，引发14条评论",
+      "编码Agent护栏v1.4.5吸收社区失效案例",
+      "60条银行流水实验：让AI提问而非猜测",
+      "LLM裁判实验：错误答案变长，评分仍偏高"
+    ]
+  },
+  "en": {}
+}
